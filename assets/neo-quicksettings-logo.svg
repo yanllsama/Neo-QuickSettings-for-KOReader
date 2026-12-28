@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" fill="none">
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#18191B"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" stroke="#0EA5E9" stroke-width="5"/>
+  <!-- Slider 1 -->
+  <rect x="28" y="38" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="28" y="38" width="46" height="6" rx="3" fill="#FFFFFF"/>
+  <circle cx="76" cy="41" r="8.5" fill="#0EA5E9" stroke="#18191B" stroke-width="3.2"/>
+  <!-- Slider 2 -->
+  <rect x="28" y="61" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="28" y="61" width="22" height="6" rx="3" fill="#FFFFFF"/>
+  <circle cx="48" cy="64" r="8.5" fill="#FFFFFF" stroke="#18191B" stroke-width="3.2"/>
+  <!-- Slider 3 -->
+  <rect x="28" y="84" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="28" y="84" width="56" height="6" rx="3" fill="#0EA5E9"/>
+  <circle cx="84" cy="87" r="8.5" fill="#0EA5E9" stroke="#18191B" stroke-width="3.2"/>
+</svg>
