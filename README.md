@@ -13,7 +13,7 @@
       <img src="https://flat.badgen.net/github/last-commit/yanllsama/Neo-QuickSettings-for-KOReader?label=Updated&color=0EA5E9&labelColor=18191B" alt="Updated">
     </a>
     <a href="LICENSE">
-      <img src="https://flat.badgen.net/github/license/yanllsama/Neo-QuickSettings-for-KOReader?label=License&color=0EA5E9&labelColor=18191B" alt="MIT License">
+      <img src="https://flat.badgen.net/github/license/yanllsama/Neo-QuickSettings-for-KOReader?label=License&color=0EA5E9&labelColor=18191B" alt="AGPLv3 License">
     </a>
   </p>
   <p>
@@ -35,7 +35,7 @@
 
 | Version | Author | Compatibility | Languages | License |
 | :---: | :---: | :---: | :---: | :---: |
-| **`v1.21`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (Kobo, Kindle, Android &amp; more) | 13 (`en` `tr` `de` `fr` `es` `it` `pt_BR` `ru` `ar` `ja` `ko` `hi` `zh_CN`) | MIT |
+| **`v1.21`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (Kobo, Kindle, Android &amp; more) | 13 (`en` `tr` `de` `fr` `es` `it` `pt_BR` `ru` `ar` `ja` `ko` `hi` `zh_CN`) | AGPLv3 |
 
 **Neo Quick Settings** (`neo_quicksetting.koplugin`) is a highly customizable, visually rich quick settings panel plugin for **KOReader**. It puts your favorite shortcuts, smooth frontlight & warmth sliders, custom scripts, and favorite groups just a tap away.
 
@@ -107,4 +107,4 @@ Bug reports, icon packs, translations, feature suggestions, and pull requests ar
 
 ## License
 
-MIT (see [`LICENSE`](LICENSE)). Developed by [`yanllsama`](https://github.com/yanllsama).
+GNU AGPLv3 (see [`LICENSE`](LICENSE)) — the same license as KOReader. Developed by [`yanllsama`](https://github.com/yanllsama).
