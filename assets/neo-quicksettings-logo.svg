@@ -1,16 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" fill="none">
-  <rect x="6" y="6" width="116" height="116" rx="28" fill="#18191B"/>
-  <rect x="6" y="6" width="116" height="116" rx="28" stroke="#0EA5E9" stroke-width="5"/>
-  <!-- Slider 1 -->
-  <rect x="28" y="38" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
-  <rect x="28" y="38" width="46" height="6" rx="3" fill="#FFFFFF"/>
-  <circle cx="76" cy="41" r="8.5" fill="#0EA5E9" stroke="#18191B" stroke-width="3.2"/>
-  <!-- Slider 2 -->
-  <rect x="28" y="61" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
-  <rect x="28" y="61" width="22" height="6" rx="3" fill="#FFFFFF"/>
-  <circle cx="48" cy="64" r="8.5" fill="#FFFFFF" stroke="#18191B" stroke-width="3.2"/>
-  <!-- Slider 3 -->
-  <rect x="28" y="84" width="72" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28"/>
-  <rect x="28" y="84" width="56" height="6" rx="3" fill="#0EA5E9"/>
-  <circle cx="84" cy="87" r="8.5" fill="#0EA5E9" stroke="#18191B" stroke-width="3.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="368" viewBox="0 0 224 184">
+  <defs>
+    <clipPath id="clip_v1_classic">
+      <rect x="110" y="12" width="90" height="160" rx="16"/>
+    </clipPath>
+  </defs>
+  
+  <g>
+    <!-- Right-side dark book cover lip -->
+    <rect x="118" y="12" width="90" height="160" rx="16" fill="#0F7A48"/>
+    <!-- Right-side thin white vertical page notch (original signature detail!) -->
+    <rect x="114" y="12" width="90" height="160" rx="16" fill="#FFFFFF"/>
+    <!-- Main front KO badge -->
+    <rect x="110" y="12" width="90" height="160" rx="16" fill="#16A34A"/>
+  </g>
+  <g clip-path="url(#clip_v1_classic)">
+    <!-- Bookmark vertical stem of K with V-notch -->
+    <path d="M 119 10 L 140 10 L 140 76 L 129.5 65 L 119 76 Z" fill="#FFFFFF"/>
+    <!-- Angled K arm -->
+    <path d="M 171 10 L 193 10 L 165 43 L 195 76 L 172 76 L 146 47 Q 142 43 146 39 Z" fill="#FFFFFF"/>
+    <!-- Full circular O aligned 1:1 with NE height (y=84 to y=160) -->
+    <path d="M 155 84 A 38 38 0 1 0 155 160 A 38 38 0 1 0 155 84 Z M 155 103 A 19 19 0 1 1 155 141 A 19 19 0 1 1 155 103 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  </g>
+  <!-- NE letters aligned 1:1 with O (y=84 to y=160) -->
+  <g>
+    <path d="M 14 84 L 27 84 L 46 128 L 46 84 L 58 84 L 58 160 L 45 160 L 26 116 L 26 160 L 14 160 Z" fill="#FFFFFF" stroke="#18191B" stroke-width="5.5" stroke-linejoin="miter" paint-order="stroke fill"/>
+    <path d="M 66 84 L 100 84 L 93 98 L 79 98 L 79 115 L 93 115 L 87 128 L 79 128 L 79 146 L 98 146 L 91 160 L 66 160 Z" fill="#FFFFFF" stroke="#18191B" stroke-width="5.5" stroke-linejoin="miter" paint-order="stroke fill"/>
+  </g>
 </svg>
