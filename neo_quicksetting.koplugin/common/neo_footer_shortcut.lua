@@ -27,16 +27,17 @@ if not ok_nth then NeoTheme = nil end
 local M = {}
 
 local function makeFooterButton(icon_file, theme, show_parent, on_tap, on_hold, ref_btn)
-    local S_4  = Screen:scaleBySize(4)
-    local S_8  = Screen:scaleBySize(8)
+    local S_2  = Screen:scaleBySize(2)
+    local S_5  = Screen:scaleBySize(5)
+    local S_6  = Screen:scaleBySize(6)
     local S_10 = Screen:scaleBySize(10)
     local base_icon = (type(DGENERIC_ICON_SIZE) == "number" and DGENERIC_ICON_SIZE) or 48
-    local small_sz  = math.floor(Screen:scaleBySize(base_icon) * 0.64)
+    local small_sz  = math.floor(Screen:scaleBySize(base_icon) * (ref_btn and 0.64 or 0.44))
 
     local bg     = (theme and (theme.footer_btn_bg or theme.window_bg)) or Blitbuffer.COLOR_WHITE
     local brd    = (theme and (theme.footer_btn_border or theme.border_color)) or Blitbuffer.COLOR_DARK_GRAY
     local bsize  = (theme and theme.footer_btn_border_size ~= nil) and theme.footer_btn_border_size or Size.line.thin
-    local radius = (theme and (theme.footer_btn_radius or theme.btn_radius)) or S_10
+    local radius = (theme and (theme.footer_btn_radius or theme.btn_radius)) or (ref_btn and S_10 or S_6)
 
     -- Match exact visual properties of adjacent KOStyle footer button when present
     local target_w, target_h
@@ -90,10 +91,10 @@ local function makeFooterButton(icon_file, theme, show_parent, on_tap, on_hold, 
             color          = brd,
             background     = bg,
             radius         = radius,
-            padding_top    = S_4,
-            padding_bottom = S_4,
-            padding_left   = S_8,
-            padding_right  = S_8,
+            padding_top    = S_2,
+            padding_bottom = S_2,
+            padding_left   = S_5,
+            padding_right  = S_5,
             iw,
         }
     end
@@ -187,8 +188,8 @@ function M.inject(touch_menu, opts)
     )
     touch_menu._neo_footer_btn = neo_btn
 
-    -- Case 1: KOStyle footer structure -> self.device_info = HorizontalGroup{ theme_btn, span, time_info }
-    if touch_menu._kostyle_active and touch_menu.device_info and type(touch_menu.device_info) == "table" then
+    -- Case 1: Standard KOReader & KOStyle footer structure -> self.device_info = HorizontalGroup{ ..., time_info, ... }
+    if touch_menu.device_info and type(touch_menu.device_info) == "table" then
         local di = touch_menu.device_info
         local time_idx = nil
         for i = 1, #di do
