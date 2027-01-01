@@ -1,0 +1,1662 @@
+# Neo Quick Settings (hi)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Favorites"
+msgstr "पसंदीदा"
+
+msgid "Rounded square"
+msgstr "गोलाकार वर्ग"
+
+msgid "Tabler"
+msgstr "Tabler"
+
+msgid "Show as default tab when menu opens"
+msgstr "मेनू खुलने पर डिफ़ॉल्ट टैब के रूप में दिखाएँ"
+
+msgid "FontAwesome Solid"
+msgstr "FontAwesome Solid"
+
+msgid "Search icon (English word)"
+msgstr "आइकन खोजें (अंग्रेजी शब्द)"
+
+msgid "Go to page"
+msgstr "पृष्ठ पर जाएँ"
+
+msgid "Calendar"
+msgstr "कैलेंडर"
+
+msgid "Tap and hold any book or folder in your library to reveal details."
+msgstr "विवरण देखने के लिए अपनी लाइब्रेरी में किसी भी पुस्तक या फ़ोल्डर पर टैप करके रखें।"
+
+msgid "Restart?"
+msgstr "पुनरारंभ करें?"
+
+msgid "Leave empty to use action title"
+msgstr "कार्रवाई शीर्षक का उपयोग करने के लिए खाली छोड़ें"
+
+msgid "Library View"
+msgstr "लाइब्रेरी दृश्य"
+
+msgid "Temporary search folder cleared!"
+msgstr "अस्थायी खोज फ़ोल्डर साफ़ किया गया!"
+
+msgid "Bluetooth"
+msgstr "ब्लूटूथ"
+
+msgid "What's New"
+msgstr "नया क्या है"
+
+msgid "Sleep"
+msgstr "स्लीप"
+
+msgid "Icon: %1"
+msgstr "आइकन: %1"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Turn on Neo mode to strip KOReader down to its bare essentials.\n\nRemove visual clutter for a focused, distraction-free reading experience. Exit at anytime from Settings."
+msgstr "KOReader को उसकी मूल आवश्यकताओं तक सीमित करने के लिए नियो मोड चालू करें।\n\nकेंद्रित, व्याकुलता-मुक्त पढ़ने के अनुभव के लिए दृश्य अव्यवस्था को हटा दें। सेटिंग्स से कभी भी बाहर निकलें।"
+
+msgid "Night"
+msgstr "रात"
+
+msgid "Go"
+msgstr "जाएँ"
+
+msgid "Delete this Built-in Button"
+msgstr "इस अंतर्निहित बटन को हटा दें"
+
+msgid "Searching and downloading icons... Please wait."
+msgstr "आइकन खोज रहे हैं और डाउनलोड कर रहे हैं... कृपया प्रतीक्षा करें।"
+
+msgid "Neo icon - white background"
+msgstr "नियो आइकन - सफेद पृष्ठभूमि"
+
+msgid "Exported Action"
+msgstr "निर्यात की गई कार्रवाई"
+
+msgid "Context Menu"
+msgstr "संदर्भ मेनू"
+
+msgid "Dark / Solid (Mixed)"
+msgstr "गहरा / ठोस (मिश्रित)"
+
+msgid "Centered Pages"
+msgstr "केंद्रित पृष्ठ"
+
+msgid "Set"
+msgstr "सेट करें"
+
+msgid "Action cleared!"
+msgstr "कार्रवाई साफ़ की गई!"
+
+msgid "Pages and %"
+msgstr "पृष्ठ और %"
+
+msgid "Skip"
+msgstr "छोड़ें"
+
+msgid "Power off?"
+msgstr "पावर ऑफ़ करें?"
+
+msgid "Page Browser"
+msgstr "पृष्ठ ब्राउज़र"
+
+msgid "The place for all your books %1"
+msgstr "आपकी सभी पुस्तकों के लिए स्थान %1"
+
+msgid "List - detailed titles and metadata"
+msgstr "सूची - विस्तृत शीर्षक और मेटाडेटा"
+
+msgid "A simple tab-based bar at the bottom of your library.\nFully customizable to make it your own"
+msgstr "आपकी लाइब्रेरी के निचले भाग में एक साधारण टैब-आधारित बार।\nइसे अपना बनाने के लिए पूरी तरह से अनुकूलन योग्य।"
+
+msgid "Button label"
+msgstr "बटन लेबल"
+
+msgid "Move"
+msgstr "हटाएँ"
+
+msgid "Swipe up from the bottom while reading to open the Page Browser.\n\nSkim through pages or skip chapters, browse the table of contents, manage bookmarks, adjust fonts and more."
+msgstr "पृष्ठ ब्राउज़र खोलने के लिए पढ़ते समय नीचे से ऊपर की ओर स्वाइप करें।\n\nपृष्ठों को स्कैन करें या अध्यायों को छोड़ दें, विषय सूची ब्राउज़ करें, बुकमार्क प्रबंधित करें, फ़ॉन्ट समायोजित करें और बहुत कुछ।"
+
+msgid "All settings in one unified tab.\nCheck for and install Neo UI updates directly from your e-reader."
+msgstr "एक एकीकृत टैब में सभी सेटिंग्स।\nअपने ई-रीडर से सीधे नियो यूआई अपडेट की जांच करें और इंस्टॉल करें।"
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "SimpleUI में सफलतापूर्वक निर्यात किया गया!"
+
+msgid "Exit"
+msgstr "बाहर निकलें"
+
+msgid "Add custom button"
+msgstr "कस्टम बटन जोड़ें"
+
+msgid "Lucide"
+msgstr "Lucide"
+
+msgid "Progress"
+msgstr "प्रगति"
+
+msgid "Yes"
+msgstr "हाँ"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "कस्टम बटन जोड़ें / प्रबंधित करें"
+
+msgid "FileBrowser+"
+msgstr "FileBrowser+"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "Neo Quick Settings"
+msgstr "नियो त्वरित सेटिंग्स"
+
+msgid "Reader"
+msgstr "पाठक"
+
+msgid "Neo Mode"
+msgstr "नियो मोड"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "2 (Medium)"
+msgstr "2 (मध्यम)"
+
+msgid "Label size"
+msgstr "लेबल का आकार"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Quick Settings"
+msgstr "त्वरित सेटिंग्स"
+
+msgid "Choose a different folder"
+msgstr "एक अलग फ़ोल्डर चुनें"
+
+msgid "Rotate"
+msgstr "घुमाएँ"
+
+msgid "Choose a preset for your reading progress bar."
+msgstr "अपनी पढ़ने की प्रगति बार के लिए एक प्रीसेट चुनें।"
+
+msgid "Battery"
+msgstr "बैटरी"
+
+msgid "Saved!"
+msgstr "सहेजा गया!"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "क्या आप वाकई इस पसंदीदा बटन को हटाना चाहते हैं?"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Rename: %1"
+msgstr "नाम बदलें: %1"
+
+msgid "BookFusion plugin is not installed."
+msgstr "BookFusion प्लगइन स्थापित नहीं है।"
+
+msgid "Clear action"
+msgstr "कार्रवाई साफ़ करें"
+
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+msgid "Welcome to Neo UI"
+msgstr "नियो यूआई में आपका स्वागत है"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (आइकन: %2)"
+
+msgid "Label: %1"
+msgstr "लेबल: %1"
+
+msgid "Night Mode"
+msgstr "नाइट मोड"
+
+msgid "Screenshot saved to:"
+msgstr "स्क्रीनशॉट यहाँ सहेजा गया:"
+
+msgid "Favorite Buttons"
+msgstr "पसंदीदा बटन"
+
+msgid "Browse your entire library organized by author or series.\nAccess these views anytime from the navigation bar."
+msgstr "लेखक या श्रृंखला द्वारा व्यवस्थित अपनी संपूर्ण लाइब्रेरी ब्राउज़ करें।\nनेविगेशन बार से किसी भी समय इन दृश्यों तक पहुंचें।"
+
+msgid "Select icon"
+msgstr "आइकन चुनें"
+
+msgid "Remove this button"
+msgstr "यह बटन हटाएँ"
+
+msgid "Chapter Time + %"
+msgstr "अध्याय का समय + %"
+
+msgid "Focus mode control is available in the quicksettings plugin build."
+msgstr "फोकस मोड नियंत्रण त्वरित सेटिंग्स प्लगइन निर्माण में उपलब्ध है।"
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "पसंदीदा बटन जोड़ें / प्रबंधित करें"
+
+msgid "1 (Small)"
+msgstr "1 (छोटा)"
+
+msgid "Hidden"
+msgstr "छिपा हुआ"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "SimpleUI प्लगइन नहीं मिला या सक्रिय नहीं है।"
+
+msgid "Button Appearance Options"
+msgstr "बटन प्रकटन विकल्प"
+
+msgid "No search results found."
+msgstr "कोई खोज परिणाम नहीं मिला।"
+
+msgid "3 (Large)"
+msgstr "3 (बड़ा)"
+
+msgid "A minimal, clean, and simple interface for your e-reader.\n\nSwipe or tap Next to continue."
+msgstr "आपके ई-रीडर के लिए एक न्यूनतम, स्वच्छ और सरल इंटरफ़ेस।\n\nजारी रखने के लिए स्वाइप करें या अगला टैप करें।"
+
+msgid "Prev"
+msgstr "पिछला"
+
+msgid "Phosphor"
+msgstr "Phosphor"
+
+msgid "Icons already exist or could not be downloaded."
+msgstr "आइकन पहले से मौजूद हैं या डाउनलोड नहीं किए जा सके।"
+
+msgid "The best interface is the one you forget is there.\nNow go get lost in a good book."
+msgstr "सबसे अच्छा इंटरफ़ेस वह है जिसे आप भूल जाते हैं कि वह वहां है।\nअब एक अच्छी किताब में खो जाएँ।"
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Icon Search Source"
+msgstr "आइकन खोज स्रोत"
+
+msgid "Mosaic - large cover thumbnails"
+msgstr "मोज़ेक - बड़े कवर थंबनेल"
+
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgid "Button style"
+msgstr "बटन शैली"
+
+msgid "Later"
+msgstr "बाद में"
+
+msgid "Get Started"
+msgstr "शुरू करें"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Icon saved and applied."
+msgstr "आइकन सहेजा गया और लागू किया गया।"
+
+msgid "Button removed."
+msgstr "बटन हटा दिया गया।"
+
+msgid "Neo UI defaults"
+msgstr "नियो यूआई डिफ़ॉल्ट"
+
+msgid "Create this folder and use as home"
+msgstr "यह फ़ोल्डर बनाएँ और होम के रूप में उपयोग करें"
+
+msgid "Swipe down to reach quick settings like brightness, Wi-Fi, night mode, neo mode and more."
+msgstr "चमक, वाई-फाई, नाइट मोड, नियो मोड और बहुत कुछ जैसी त्वरित सेटिंग्स तक पहुंचने के लिए नीचे स्वाइप करें।"
+
+msgid "File Browser"
+msgstr "फ़ाइल ब्राउज़र"
+
+msgid "Boxicons Solid"
+msgstr "Boxicons Solid"
+
+msgid "No icons found."
+msgstr "कोई आइकन नहीं मिला।"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Hidden   (tap to show)"
+msgstr "छिपा हुआ (दिखाने के लिए टैप करें)"
+
+msgid "Collections"
+msgstr "संग्रह"
+
+msgid "?? Search on WEB"
+msgstr "?? वेब पर खोजें"
+
+msgid "Sleep Screen"
+msgstr "स्लीप स्क्रीन"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Book cover - black background"
+msgstr "पुस्तक कवर - काली पृष्ठभूमि"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "सिस्टम क्रियाएँ (SimpleUI शैली)"
+
+msgid "Borderless"
+msgstr "बॉर्डर रहित"
+
+msgid "Book Title"
+msgstr "पुस्तक का शीर्षक"
+
+msgid "Minimal status bar in the library view.\nCustomizable - show only what you need: time, battery, etc."
+msgstr "लाइब्रेरी दृश्य में न्यूनतम स्थिति बार।\nअनुकूलन योग्य - केवल वही दिखाएँ जिसकी आपको आवश्यकता है: समय, बैटरी, आदि।"
+
+msgid "Action: %1"
+msgstr "कार्रवाई: %1"
+
+msgid "Fluent UI"
+msgstr "Fluent UI"
+
+msgid "Pages + Chapter Time + %"
+msgstr "पृष्ठ + अध्याय का समय + %"
+
+msgid "Action: None"
+msgstr "कार्रवाई: कोई नहीं"
+
+msgid "Convert to Fixed Button"
+msgstr "स्थिर बटन में कनवर्ट करें"
+
+msgid "Choose which tabs appear in your navigation bar.\nYou can rearrange or adjust these anytime in Settings."
+msgstr "चुनें कि आपके नेविगेशन बार में कौन से टैब दिखाई दें।\nआप सेटिंग्स में किसी भी समय इन्हें पुनर्व्यवस्थित या समायोजित कर सकते हैं।"
+
+msgid "?? Clear Search History"
+msgstr "?? खोज इतिहास साफ़ करें"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Status Bar"
+msgstr "स्थिति बार"
+
+msgid "24-hour  (15:30)"
+msgstr "24-घंटे (15:30)"
+
+msgid "Stats"
+msgstr "आँकड़े"
+
+msgid "Show brightness slider"
+msgstr "चमक स्लाइडर दिखाएँ"
+
+msgid "An unobtrusive reader view with customizable top clock and bottom progress bar."
+msgstr "अनुकूलन योग्य शीर्ष घड़ी और नीचे प्रगति बार के साथ एक विनीत पाठक दृश्य।"
+
+msgid "Authors"
+msgstr "लेखक"
+
+msgid "Screenshot"
+msgstr "स्क्रीनशॉट"
+
+msgid "Warmth"
+msgstr "गर्माहट"
+
+msgid "Best (Mixed)"
+msgstr "सर्वश्रेष्ठ (मिश्रित)"
+
+msgid "Wi-Fi"
+msgstr "वाई-फ़ाई"
+
+msgid "Swipe to restart"
+msgstr "पुनरारंभ करने के लिए स्वाइप करें"
+
+msgid "Show warmth slider"
+msgstr "गर्माहट स्लाइडर दिखाएँ"
+
+msgid "Circle"
+msgstr "गोला"
+
+msgid "Add/Remove Buttons"
+msgstr "बटन जोड़ें/हटाएँ"
+
+msgid "Navbar Tabs"
+msgstr "नेवबार टैब"
+
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgid "Custom button"
+msgstr "कस्टम बटन"
+
+msgid "Favorite"
+msgstr "पसंदीदा"
+
+msgid "Streak"
+msgstr "सिलसिला"
+
+msgid "Exit?"
+msgstr "बाहर निकलें?"
+
+msgid "Buttons"
+msgstr "बटन"
+
+msgid "Settings & Updates"
+msgstr "सेटिंग्स और अपडेट"
+
+msgid "Sync"
+msgstr "सिंक करें"
+
+msgid "View"
+msgstr "दृश्य"
+
+msgid "Send with LocalSend"
+msgstr "LocalSend के साथ भेजें"
+
+msgid "Unknown"
+msgstr "अज्ञात"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "Reader Progress"
+msgstr "पाठक की प्रगति"
+
+msgid "Enter Button Name"
+msgstr "बटन का नाम दर्ज करें"
+
+msgid "Restart"
+msgstr "पुनरारंभ करें"
+
+msgid "Categorized (KOReader native)"
+msgstr "श्रेणीबद्ध (KOReader मूल)"
+
+msgid "History"
+msgstr "इतिहास"
+
+msgid "Details"
+msgstr "विवरण"
+
+msgid "Home Folder"
+msgstr "होम फ़ोल्डर"
+
+msgid "Keep existing settings"
+msgstr "मौजूदा सेटिंग्स रखें"
+
+msgid "‹ Discard"
+msgstr "‹ त्यागें"
+
+msgid "Swipe to exit"
+msgstr "बाहर निकलने के लिए स्वाइप करें"
+
+msgid "Brightness"
+msgstr "चमक"
+
+msgid "Material Design"
+msgstr "Material Design"
+
+msgid "Where to save the icon?"
+msgstr "आइकन को कहाँ सहेजना है?"
+
+msgid "Authors & Series"
+msgstr "लेखक और श्रृंखला"
+
+msgid "Unknown Author"
+msgstr "अज्ञात लेखक"
+
+msgid "Export to SimpleUI"
+msgstr "SimpleUI में निर्यात करें"
+
+msgid "To Be Read"
+msgstr "पढ़ा जाना बाकी"
+
+msgid "Which time format do you prefer?"
+msgstr "आप कौन सा समय प्रारूप पसंद करते हैं?"
+
+msgid "All Sources (Legacy)"
+msgstr "सभी स्रोत (विरासत)"
+
+msgid "12-hour  (3:30 PM)"
+msgstr "12-घंटे (3:30 PM)"
+
+msgid "? Save changes"
+msgstr "? परिवर्तन सहेजें"
+
+msgid "Icons"
+msgstr "आइकन"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "क्या आप वाकई इस कस्टम बटन को एक स्थिर बटन में कनवर्ट करना चाहते हैं?\n\nइसे कस्टम बटन मेनू से स्थिर बटन सूची में ले जाया जाएगा।"
+
+msgid "Navigation Bar"
+msgstr "नेविगेशन बार"
+
+msgid "Visible ? (tap to hide)"
+msgstr "दृश्यमान ? (छिपाने के लिए टैप करें)"
+
+msgid "Icon size"
+msgstr "आइकन का आकार"
+
+msgid "Series"
+msgstr "श्रृंखला"
+
+msgid "Swipe to start"
+msgstr "शुरू करने के लिए स्वाइप करें"
+
+msgid "Focus"
+msgstr "फोकस"
+
+msgid "Icon: "
+msgstr "आइकन: "
+
+msgid "%d new icons found!"
+msgstr "%d नए आइकन मिले!"
+
+msgid "Internet connection error."
+msgstr "इंटरनेट कनेक्शन त्रुटि।"
+
+msgid "E.g.: custom, default_ico, or new_folder_name"
+msgstr "उदा.: custom, default_ico, या new_folder_name"
+
+msgid "HTTP library not found."
+msgstr "HTTP लाइब्रेरी नहीं मिली।"
+
+msgid "Reboot device?"
+msgstr "डिवाइस को रिबूट करें?"
+
+msgid "You're All Set"
+msgstr "आप पूरी तरह तैयार हैं"
+
+msgid "Neo icon - black background"
+msgstr "नियो आइकन - काली पृष्ठभूमि"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Clean, minimal library with mosaic cover art and list views, reduced clutter, and a streamlined context menu."
+msgstr "मोज़ेक कवर आर्ट और सूची दृश्यों, कम अव्यवस्था और एक सुव्यवस्थित संदर्भ मेनू के साथ स्वच्छ, न्यूनतम लाइब्रेरी।"
+
+msgid "Add to collection"
+msgstr "संग्रह में जोड़ें"
+
+msgid "Search"
+msgstr "खोज"
+
+msgid "Delete this Favorite Button"
+msgstr "इस पसंदीदा बटन को हटा दें"
+
+msgid "Read status"
+msgstr "पढ़ने की स्थिति"
+
+msgid "Time Format"
+msgstr "समय प्रारूप"
+
+msgid "Arrange buttons"
+msgstr "बटन व्यवस्थित करें"
+
+msgid "What should your device show when it goes to sleep?"
+msgstr "स्लीप मोड में जाने पर आपके डिवाइस को क्या दिखाना चाहिए?"
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "(auto)"
+msgstr "(स्वचालित)"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "क्या आप वाकई इस अंतर्निहित बटन को पूरी तरह से हटाना चाहते हैं?"
+
+msgid "Edit Built-in Buttons"
+msgstr "अंतर्निहित बटन संपादित करें"
+
+msgid "Button Rows"
+msgstr "बटन पंक्तियाँ"
+
+msgid "Neo (Rounded Knob)"
+msgstr "नियो (गोलाकार नॉब)"
+
+msgid "Add / Remove"
+msgstr "जोड़ें / हटाएँ"
+
+msgid "Slider Style"
+msgstr "स्लाइडर शैली"
+
+msgid "Change Icon"
+msgstr "आइकन बदलें"
+
+msgid "Buttons Per Row"
+msgstr "प्रति पंक्ति बटन"
+
+msgid "Appearance Options"
+msgstr "प्रकटन विकल्प"
+
+msgid "Yes, Delete"
+msgstr "हाँ, हटाएँ"
+
+msgid "Show / Hide Buttons"
+msgstr "बटन दिखाएँ / छिपाएँ"
+
+msgid "Create New Favorite Menu"
+msgstr "नया पसंदीदा मेनू बनाएँ"
+
+msgid "Notched Bar"
+msgstr "नॉच वाला बार"
+
+msgid "Progress Bar"
+msgstr "प्रगति बार"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "पसंदीदा के लिए प्रति पंक्ति बटन"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "क्रम बदलें (खींचें और छोड़ें)"
+
+msgid "Square Notched"
+msgstr "चौकोर नॉच"
+
+msgid "Change Name"
+msgstr "नाम बदलें"
+
+msgid "Reset All Names and Icons"
+msgstr "सभी नाम और आइकन रीसेट करें"
+
+msgid "Name: "
+msgstr "नाम: "
+
+msgid "Reorder Buttons"
+msgstr "Reorder Buttons"
+
+msgid "No buttons added yet."
+msgstr "No buttons added yet."
+
+msgid "Move Up"
+msgstr "ऊपर जाएँ"
+
+msgid "Move Down"
+msgstr "नीचे जाएँ"
+
+msgid "Outline"
+msgstr "रूपरेखा"
+
+msgid "Fader"
+msgstr "फ़ेडर"
+
+msgid "Dots"
+msgstr "बिंदु"
+
+msgid "Cyber Bar"
+msgstr "साइबर बार"
+
+msgid "Retro Switch"
+msgstr "रेट्रो स्विच"
+
+msgid "Split Rail"
+msgstr "स्प्लिट रेल"
+
+msgid "Stepped Bars"
+msgstr "स्टेप्ड बार"
+
+msgid "Fluid Pill"
+msgstr "फ़्लूइड पिल"
+
+msgid "Battery Indicator"
+msgstr "बैटरी संकेतक"
+
+msgid "Pearls"
+msgstr "मोती"
+
+msgid "Piano Keys"
+msgstr "पियानो कुंजी"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "मेनू आइटम कैप्चर करें (नियो)"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "किसी भी KOReader मेनू पर नेविगेट करें और एक आइटम को देर तक दबाएँ!"
+
+msgid "Action captured successfully!"
+msgstr "कार्रवाई सफलतापूर्वक कैप्चर की गई!"
+
+msgid "Capture cancelled."
+msgstr "कैप्चर रद्द किया गया।"
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "KOReader मेनू से चुनें (कैप्चर मोड)"
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "KOReader मेनू नहीं मिला। कृपया पहले एक किताब खोलें।"
+
+msgid "Menu item not found: "
+msgstr "मेनू आइटम नहीं मिला: "
+
+msgid "Menu: "
+msgstr "मेनू: "
+
+msgid "?? Search Online"
+msgstr "?? ऑनलाइन खोजें"
+
+msgid "?? Filter by Name"
+msgstr "?? नाम से फ़िल्टर करें"
+
+msgid "?  Load More"
+msgstr "?  और लोड करें"
+
+msgid "Choose Icon Source"
+msgstr "आइकन स्रोत चुनें"
+
+msgid "?  Best Mix (Recommended)"
+msgstr "?  बेस्ट मिक्स (अनुशंसित)"
+
+msgid "??  Material Symbols (Google)"
+msgstr "??  Material Symbols (Google)"
+
+msgid "??  Material Symbols Sharp"
+msgstr "??  Material Symbols Sharp"
+
+msgid "??  Material Design Icons"
+msgstr "??  Material Design Icons"
+
+msgid "??  Phosphor Icons"
+msgstr "??  Phosphor Icons"
+
+msgid "??  Tabler Icons"
+msgstr "??  Tabler Icons"
+
+msgid "??  Lucide Icons"
+msgstr "??  Lucide Icons"
+
+msgid "?  Heroicons"
+msgstr "?  Heroicons"
+
+msgid "??  Font Awesome Solid"
+msgstr "??  Font Awesome Solid"
+
+msgid "??  Fluent UI (Microsoft)"
+msgstr "??  Fluent UI (Microsoft)"
+
+msgid "??  Boxicons Solid"
+msgstr "??  Boxicons Solid"
+
+msgid "??  Dark / Solid Mix"
+msgstr "??  डार्क / सॉलिड मिक्स"
+
+msgid "??  All Sources"
+msgstr "??  सभी स्रोत"
+
+msgid "Search icons (English keyword)"
+msgstr "आइकन खोजें (अंग्रेजी कीवर्ड)"
+
+msgid "Searching icons\226\128\166 Please wait."
+msgstr "आइकन खोज रहे हैं... कृपया प्रतीक्षा करें।"
+
+msgid "Connection error. Code: "
+msgstr "कनेक्शन त्रुटि। कोड: "
+
+msgid "No icons found for that query."
+msgstr "उस क्वेरी के लिए कोई आइकन नहीं मिला।"
+
+msgid "%d icons loaded"
+msgstr "%d आइकन लोड किए गए"
+
+msgid " \194\183 Tap \226\172\135 for more"
+msgstr " \194\183 अधिक के लिए \226\172\135 पर टैप करें"
+
+msgid "%d new icons downloaded!"
+msgstr "%d नए आइकन डाउनलोड किए गए!"
+
+msgid "Icons already cached."
+msgstr "आइकन पहले से ही कैश किए गए हैं।"
+
+msgid "Search history cleared."
+msgstr "खोज इतिहास साफ़ किया गया।"
+
+msgid "Filter icons by name"
+msgstr "नाम से आइकन फ़िल्टर करें"
+
+msgid "Type to filter\226\128\166"
+msgstr "फ़िल्टर करने के लिए टाइप करें..."
+
+msgid "Filter: "
+msgstr "फ़िल्टर: "
+
+msgid "Filter: (none)"
+msgstr "फ़िल्टर: (कोई नहीं)"
+
+msgid "Clear"
+msgstr "साफ़ करें"
+
+msgid "Save to folder (name):"
+msgstr "फ़ोल्डर में सहेजें (नाम):"
+
+msgid "E.g.: custom, my_icons"
+msgstr "उदा.: custom, my_icons"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "अंतर्निहित आइकन हटाए नहीं जा सकते।"
+
+msgid "Delete icon?"
+msgstr "आइकन हटाएँ?"
+
+msgid "Icon deleted."
+msgstr "आइकन हटा दिया गया।"
+
+msgid " · Tap ? for more"
+msgstr " · अधिक के लिए ? पर टैप करें"
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "अपने वांछित विकल्प पर नेविगेट करें और इसे देर तक दबाएं!"
+
+msgid "Searching icons… Please wait."
+msgstr "आइकन खोज रहे हैं... कृपया प्रतीक्षा करें।"
+
+msgid "Type to filter…"
+msgstr "फ़िल्टर करने के लिए टाइप करें..."
+
+msgid "Icon Manager"
+msgstr "आइकन प्रबंधक"
+
+msgid "Favorite: "
+msgstr "पसंदीदा: "
+
+msgid "Built-in: "
+msgstr "अंतर्निहित: "
+
+msgid "Icon applied!"
+msgstr "आइकन लागू किया गया!"
+
+msgid "Assign Icon To:"
+msgstr "आइकन असाइन करें:"
+
+msgid "Custom: "
+msgstr "कस्टम: "
+
+msgid "No buttons available."
+msgstr "कोई बटन उपलब्ध नहीं है।"
+
+msgid "Unlocked"
+msgstr "अनलॉक किया गया"
+
+msgid "Lock"
+msgstr "लॉक"
+
+msgid "Locked"
+msgstr "लॉक किया गया"
+
+msgid "Unlock"
+msgstr "अनलॉक"
+
+msgid "This item is locked."
+msgstr "यह आइटम लॉक है।"
+
+msgid "Daha Fazla"
+msgstr "और अधिक"
+
+msgid "Search Online"
+msgstr "ऑनलाइन खोजें"
+
+msgid "Filter"
+msgstr "फ़िल्टर"
+
+msgid "Page"
+msgstr "पृष्ठ"
+
+msgid "Type: Switch Button"
+msgstr "प्रकार: स्विच बटन"
+
+msgid "Type: Normal Button"
+msgstr "प्रकार: सामान्य बटन"
+
+msgid "OFF Icon: "
+msgstr "ऑफ़ आइकन: "
+
+msgid "ON Icon: "
+msgstr "ऑन आइकन: "
+
+msgid "Built-in icons cannot be modified."
+msgstr "अंतर्निहित आइकन को संशोधित नहीं किया जा सकता।"
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "क्या आप फ़ोल्डर और उसके अंदर के सभी आइकन हटाना चाहते हैं?\n"
+
+msgid "Folder deleted."
+msgstr "फ़ोल्डर हटा दिया गया।"
+
+msgid "Icon saved."
+msgstr "आइकन सहेजा गया।"
+
+msgid "Ex: my_icon_name"
+msgstr "उदा: my_icon_name"
+
+msgid "Icon Name (No extension):"
+msgstr "आइकन का नाम (बिना एक्सटेंशन के):"
+
+msgid "Time Goal"
+msgstr "समय लक्ष्य"
+
+msgid "Time goal started: "
+msgstr "समय लक्ष्य शुरू हुआ: "
+
+msgid " min"
+msgstr " मिनट"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "समय लक्ष्य पूरा हुआ!\n\nक्या आप एक नया लक्ष्य निर्धारित करना चाहते हैं?"
+
+msgid "Cancel Goal"
+msgstr "लक्ष्य रद्द करें"
+
+msgid "Change Goal"
+msgstr "लक्ष्य बदलें"
+
+msgid "You have an active time goal ("
+msgstr "आपका एक सक्रिय समय लक्ष्य है ("
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " मिनट शेष)।\n\nक्या आप इसे रद्द करना चाहते हैं?"
+
+msgid "Page Goal"
+msgstr "पृष्ठ लक्ष्य"
+
+msgid "Goal set to chapter end: "
+msgstr "लक्ष्य अध्याय के अंत तक निर्धारित किया गया: "
+
+msgid " pages"
+msgstr " पृष्ठ"
+
+msgid "Page goal started: "
+msgstr "पृष्ठ लक्ष्य शुरू हुआ: "
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "पृष्ठ लक्ष्य पूरा हुआ!\n\nक्या आप एक नया लक्ष्य निर्धारित करना चाहते हैं?"
+
+msgid "You have an active page goal ("
+msgstr "आपका एक सक्रिय पृष्ठ लक्ष्य है ("
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " पृष्ठ शेष)।\n\nक्या आप इसे रद्द करना चाहते हैं?"
+
+msgid "End of Chapter"
+msgstr "अध्याय का अंत"
+
+msgid "Only available while reading a book"
+msgstr "केवल पुस्तक पढ़ते समय उपलब्ध"
+
+msgid "Reading Reminders"
+msgstr "पढ़ने के अनुस्मारक"
+
+msgid "Toast Position"
+msgstr "टोस्ट की स्थिति"
+
+msgid "Top"
+msgstr "ऊपर"
+
+msgid "Center"
+msgstr "केंद्र"
+
+msgid "Bottom"
+msgstr "नीचे"
+
+msgid "Top Left"
+msgstr "ऊपर बाएँ"
+
+msgid "Top Right"
+msgstr "ऊपर दाएँ"
+
+msgid "Bottom Left"
+msgstr "नीचे बाएँ"
+
+msgid "Bottom Right"
+msgstr "नीचे दाएँ"
+
+msgid "Progress Reminders (Time)"
+msgstr "प्रगति अनुस्मारक (समय)"
+
+msgid " minutes"
+msgstr " मिनट"
+
+msgid "Add Custom..."
+msgstr "कस्टम जोड़ें..."
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "कस्टम प्रगति समय (मिनट) जोड़ें"
+
+msgid "Clear Custom"
+msgstr "कस्टम साफ़ करें"
+
+msgid "Progress Reminders (Pages)"
+msgstr "प्रगति अनुस्मारक (पृष्ठ)"
+
+msgid "Add Custom Progress Pages"
+msgstr "कस्टम प्रगति पृष्ठ जोड़ें"
+
+msgid "Time Reminders"
+msgstr "समय अनुस्मारक"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "कस्टम समय अनुस्मारक (मिनट) जोड़ें"
+
+msgid "Page Reminders"
+msgstr "पृष्ठ अनुस्मारक"
+
+msgid "Add Custom Page Reminder"
+msgstr "कस्टम पृष्ठ अनुस्मारक जोड़ें"
+
+msgid "Read time: "
+msgstr "पढ़ने का समय: "
+
+msgid " min\nTime to goal: "
+msgstr " मिनट\nलक्ष्य तक का समय: "
+
+msgid "Time to goal: "
+msgstr "लक्ष्य तक का समय: "
+
+msgid " pages\nPages to goal: "
+msgstr " पृष्ठ\nलक्ष्य तक के पृष्ठ: "
+
+msgid "Read pages: "
+msgstr "पढ़े गए पृष्ठ: "
+
+msgid "Pages to goal: "
+msgstr "लक्ष्य तक के पृष्ठ: "
+
+msgid "Could not determine chapter length"
+msgstr "अध्याय की लंबाई निर्धारित नहीं की जा सकी"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "पढ़ने के समय का लक्ष्य (मिनट)"
+
+msgid "Reading Page Goal"
+msgstr "पढ़ने के पृष्ठ का लक्ष्य"
+
+msgid "Start"
+msgstr "शुरू करें"
+
+msgid "No"
+msgstr "नहीं"
+
+msgid "Show Min/Max Slider Buttons"
+msgstr "न्यूनतम/अधिकतम स्लाइडर बटन दिखाएँ"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "System Language"
+msgstr "सिस्टम भाषा"
+
+msgid "Focus Mode"
+msgstr "???? ???"
+
+msgid "Incognito Mode"
+msgstr "????? ???"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "???? ??? ?? ??? ??? ??????? ??????? ???? ?????"
+
+msgid "Focus Mode module could not be loaded."
+msgstr "???? ??? ??????? ??? ???? ???? ?? ????"
+
+msgid "Focus Mode Enabled."
+msgstr "???? ??? ????? ???? ????"
+
+msgid "Focus Mode Disabled."
+msgstr "???? ??? ????? ???? ????"
+
+msgid "Incognito Mode Enabled."
+msgstr "????? ??? ????? ???? ????"
+
+msgid "Incognito Mode Disabled."
+msgstr "????? ??? ????? ???? ????"
+
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 min"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Extra Large)"
+
+msgid "5 (Huge)"
+msgstr "5 (Huge)"
+
+msgid "A new version is available!"
+msgstr "नया संस्करण उपलब्ध है!"
+
+msgid "About"
+msgstr "परिचय"
+
+msgid "Active · Tap"
+msgstr "Active · Tap"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Add Button or Widget"
+msgstr "बटन या विजेट जोड़ें"
+
+msgid "Add Icon to Slot"
+msgstr "Add Icon to Slot"
+
+msgid "All"
+msgstr "All"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already on the panel."
+msgstr "All buttons are already on the panel."
+
+msgid "All buttons are already visible."
+msgstr "सभी बटन पहले से ही दिखाई दे रहे हैं।"
+
+msgid "Author"
+msgstr "लेखक"
+
+msgid "Automatic update check"
+msgstr "स्वचालित अपडेट जांच"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Backup & Transfer"
+msgstr "बैकअप और ट्रांसफर"
+
+msgid "Backup contains no valid settings."
+msgstr "बैकअप में वैध सेटिंग्स नहीं हैं।"
+
+msgid "Backup exported successfully!"
+msgstr "बैकअप सफलतापूर्वक निर्यात किया गया!"
+
+msgid "Backup file not found."
+msgstr "बैकअप फ़ाइल नहीं मिली।"
+
+msgid "Backup imported successfully!"
+msgstr "बैकअप सफलतापूर्वक आयात किया गया!"
+
+msgid "Best Mix (Recommended)"
+msgstr "Best Mix (Recommended)"
+
+msgid "Built-in"
+msgstr "Built-in"
+
+msgid "Check for Updates"
+msgstr "अपडेट जांचें"
+
+msgid "Checking for updates..."
+msgstr "अपडेट जांचे जा रहे हैं..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "आइकन रंग / कंट्रास्ट चुनें"
+
+msgid "Classic Vertical Knob"
+msgstr "Classic Vertical Knob"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Could not check for updates:"
+msgstr "अपडेट जांचने में विफल:"
+
+msgid "Could not create backup folder."
+msgstr "बैकअप फ़ोल्डर नहीं बन सका।"
+
+msgid "Currently Reading"
+msgstr "Currently Reading"
+
+msgid "Custom Layout "
+msgstr "Custom Layout "
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "एक्शन बटन, स्मूथ स्लाइडर, विजेट और कस्टम आइकन के साथ कस्टमाइज़ करने योग्य क्विक सेटिंग्स पैनल।"
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Day (65% · Neutral)"
+msgstr "दिन (65% · न्यूट्रल)"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Dissolve group"
+msgstr "Dissolve group"
+
+msgid "Downloading and installing update..."
+msgstr "अपडेट डाउनलोड और इंस्टॉल हो रहा है..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "डुअल (अलग स्लाइडर)"
+
+msgid "Editing Profile: "
+msgstr "Editing Profile: "
+
+msgid "Empty"
+msgstr "Empty"
+
+msgid "Evening"
+msgstr "Evening"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "शाम (28% · हल्का गर्म)"
+
+msgid "Export Settings & Layouts"
+msgstr "सेटिंग्स और लेआउट निर्यात करें"
+
+msgid "Export failed: "
+msgstr "निर्यात विफल: "
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Solid"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "Hidden Buttons"
+msgstr "छिपे हुए बटन"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon pack: %1"
+msgstr "Icon pack: %1"
+
+msgid "Icon saved to Iconify folder."
+msgstr "आइकन Iconify फ़ोल्डर में सहेजा गया।"
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify: आइकन स्रोत चुनें"
+
+msgid "Import"
+msgstr "आयात करें"
+
+msgid "Import Settings & Layouts"
+msgstr "सेटिंग्स और लेआउट आयात करें"
+
+msgid "Import failed: "
+msgstr "आयात विफल: "
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "क्या यह बैकअप आयात करें और वर्तमान सेटिंग्स बदलें?"
+
+msgid "In Book"
+msgstr "In Book"
+
+msgid "In Main Menu"
+msgstr "In Main Menu"
+
+msgid "Invalid backup file."
+msgstr "अमान्य बैकअप फ़ाइल।"
+
+msgid "Last Highlight"
+msgstr "Last Highlight"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "लेआउट संपादन मोड"
+
+msgid "Light / Warmth Mode"
+msgstr "लाइट / वार्मथ मोड"
+
+msgid "Load More"
+msgstr "Load More"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Material Design Icons"
+msgstr "Material Design Icons"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Minimal Bar"
+msgstr "Minimal Bar"
+
+msgid "New group"
+msgstr "New group"
+
+msgid "Night (8% · Warm)"
+msgstr "रात (8% · गर्म)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "settings/neo_quicksetting_backups में कोई बैकअप नहीं मिला"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "No highlights yet"
+msgstr "No highlights yet"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Now Reading"
+msgstr "Now Reading"
+
+msgid "Off (0%)"
+msgstr "बंद (0%)"
+
+msgid "Panel theme: %1"
+msgstr "Panel theme: %1"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Icons"
+
+msgid "Please assign an action to this button first."
+msgstr "Please assign an action to this button first."
+
+msgid "Quick Light Presets"
+msgstr "त्वरित लाइट प्रीसेट"
+
+msgid "Reading timer finished!"
+msgstr "Reading timer finished!"
+
+msgid "Recent"
+msgstr "Recent"
+
+msgid "Recent Books"
+msgstr "Recent Books"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Remove from group"
+msgstr "Remove from group"
+
+msgid "Save Layout"
+msgstr "Save Layout"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Save to Current Theme (Order & Icons)"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Search Iconify (English keyword)"
+msgstr "Iconify में खोजें (अंग्रेज़ी शब्द)"
+
+msgid "Segmented Vertical"
+msgstr "Segmented Vertical"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "हटाने के लिए पहले एक आइटम चुनें।"
+
+msgid "Show Min/Max Buttons"
+msgstr "Show Min/Max Buttons"
+
+msgid "Show shortcut next to clock"
+msgstr "घड़ी के पास शॉर्टकट दिखाएं"
+
+msgid "Single (Switchable)"
+msgstr "सिंगल (स्विच करने योग्य)"
+
+msgid "Slider Layout"
+msgstr "Slider Layout"
+
+msgid "Slider Orientation"
+msgstr "Slider Orientation"
+
+msgid "Slider View"
+msgstr "Slider View"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Spacious"
+msgstr "Spacious"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Tall"
+msgstr "Tall"
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Ungroup"
+msgstr "Ungroup"
+
+msgid "Update Now"
+msgstr "अभी अपडेट करें"
+
+msgid "Update failed:"
+msgstr "अपडेट विफल:"
+
+msgid "Updates & About"
+msgstr "अपडेट और परिचय"
+
+msgid "Version"
+msgstr "संस्करण"
+
+msgid "Vertical Slider Style"
+msgstr "Vertical Slider Style"
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Vertical in Grid (1x3)"
+
+msgid "Visible in Quick Settings"
+msgstr "Visible in Quick Settings"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "d"
+msgstr "d"
+
+msgid "iOS Capsule"
+msgstr "iOS Capsule"
+
+msgid "is up to date!"
+msgstr "अप-टू-डेट है!"
+
+msgid "min"
+msgstr "min"
+
+msgid "pg"
+msgstr "pg"
+
+msgid "pg left"
+msgstr "pg left"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "सफलतापूर्वक अपडेट हुआ!\nक्या अभी KOReader पुनरारंभ करें?"
+
+msgid "← Discard"
+msgstr "← Discard"
+
+msgid "✓ Save changes"
+msgstr "✓ Save changes"
+
+msgid "Show shortcut button"
+msgstr "शॉर्टकट बटन दिखाएं"
+
+msgid "Delete this custom layout?"
+msgstr "क्या यह कस्टम लेआउट हटाएं?"
+
+msgid "Delete this style?"
+msgstr "क्या यह शैली हटाएं?"
+
+msgid "Favorite Style"
+msgstr "पसंदीदा शैली"
+
+msgid "Name Custom Layout"
+msgstr "कस्टम लेआउट का नाम दें"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "सिंगल (स्विच और लाइट प्रोफाइल)"
+
+msgid "Vertical in Grid"
+msgstr "ग्रिड में लंबवत"
+
+msgid "All built-in styles restored."
+msgstr "सभी अंतर्निहित शैलियाँ पुनर्स्थापित।"
+
+msgid "Auto Day/Night Light"
+msgstr "ऑटो दिन/रात लाइट"
+
+msgid "Auto Light Hours"
+msgstr "ऑटो लाइट समय"
+
+msgid "Day starts at "
+msgstr "दिन शुरू: "
+
+msgid "Delete this light preset?"
+msgstr "क्या यह लाइट प्रोफाइल हटाएं?"
+
+msgid "Deleted icons restored."
+msgstr "हटाए गए आइकन पुनर्स्थापित किए गए।"
+
+msgid "Last 7 Days"
+msgstr "पिछले 7 दिन"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "अधिकतम 6 कस्टम प्रोफाइल की सीमा।"
+
+msgid "My Preset"
+msgstr "मेरा प्रीसेट"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Quick Settings: संपादन मोड खोलें"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Quick Settings: लाइट प्रोफाइल खोलें"
+
+msgid "Night starts at "
+msgstr "रात शुरू: "
+
+msgid "Restore Deleted Icons"
+msgstr "हटाए गए आइकन पुनर्स्थापित करें"
+
+msgid "Restore Hidden Styles"
+msgstr "छिपी शैलियाँ पुनर्स्थापित करें"
+
+msgid "Save Current"
+msgstr "वर्तमान सहेजें"
+
+msgid "Save Light Preset"
+msgstr "लाइट प्रोफाइल सहेजें"
+
+msgid "Alert Interval (minutes)"
+msgstr "अलर्ट अंतराल (मिनट)"
+
+msgid "Count Up"
+msgstr "सीधी गिनती"
+
+msgid "Countdown"
+msgstr "उल्टी गिनती"
+
+msgid "Countdown Duration (minutes)"
+msgstr "काउंटडाउन अवधि (मिनट)"
+
+msgid "Enter Duration Manually (min)"
+msgstr "अवधि मैन्युअल दर्ज करें (मिनट)"
+
+msgid "Enter Interval Manually (min)"
+msgstr "अंतराल मैन्युअल दर्ज करें (मिनट)"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "1 से 600 मिनट के बीच मान दर्ज करें।"
+
+msgid "Every 15 min"
+msgstr "हर 15 मिनट"
+
+msgid "Every 30 min"
+msgstr "हर 30 मिनट"
+
+msgid "Every Hour (60 min)"
+msgstr "हर घंटे (60 मिनट)"
+
+msgid "OFF"
+msgstr "बंद"
+
+msgid "ON"
+msgstr "चालू"
+
+msgid "Open"
+msgstr "खोलें"
+
+msgid "Open a book"
+msgstr "पुस्तक खोलें"
+
+msgid "Open this book?"
+msgstr "क्या यह पुस्तक खोलें?"
+
+msgid "Reading Timer Settings"
+msgstr "रीडिंग टाइमर सेटिंग्स"
+
+msgid "Reading time: "
+msgstr "पढ़ने का समय: "
+
+msgid "Timer only runs while reading a book."
+msgstr "टाइमर केवल पुस्तक पढ़ते समय चलता है।"
+
+msgid "Turn Timer Off"
+msgstr "टाइमर बंद करें"
+
+msgid "Turn Timer On"
+msgstr "टाइमर चालू करें"
+
+msgid "Advanced Settings"
+msgstr "उन्नत सेटिंग्स"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "कम से कम 2 दिशाएं सक्षम रहनी चाहिए।"
+
+msgid "Down (Inverted Portrait)"
+msgstr "नीचे (उल्टा पोर्ट्रेट)"
+
+msgid "Left (Inverted Landscape)"
+msgstr "बाएं (उल्टा लैंडस्केप)"
+
+msgid "Right (Landscape)"
+msgstr "दाएं (लैंडस्केप)"
+
+msgid "Screen Orientation"
+msgstr "स्क्रीन ओरिएंटेशन"
+
+msgid "Up (Portrait)"
+msgstr "ऊपर (पोर्ट्रेट)"
+
+msgid "Selected icons deleted."
+msgstr "चयनित आइकन हटा दिए गए।"
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "चयनित आइकन हटा दिए जाएंगे। क्या आप जारी रखना चाहते हैं?"

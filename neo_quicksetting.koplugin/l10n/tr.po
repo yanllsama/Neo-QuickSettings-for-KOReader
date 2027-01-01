@@ -1,0 +1,1399 @@
+# Neo Quick Settings (tr)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No buttons available."
+msgstr "Kullanilabilir buton yok."
+
+msgid "Outline"
+msgstr "Dış Çizgi"
+
+msgid "Pearls"
+msgstr "İnciler"
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " sayfa kaldı).\n\nİptal etmek istiyor musunuz?"
+
+msgid " min"
+msgstr " dk"
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "KOReader menüsünden seç (Yakala Modu)"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "Özel Zaman Hatırlatıcı Ekle (dakika)"
+
+msgid "Retro Switch"
+msgstr "Retro Anahtar"
+
+msgid "Top Right"
+msgstr "Sağ Üst"
+
+msgid "Add Custom Progress Pages"
+msgstr "Özel İlerleme Sayfası Ekle"
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Battery Indicator"
+msgstr "Pil Göstergesi"
+
+msgid "Goal set to chapter end: "
+msgstr "Hedef bölüm sonuna ayarlandı: "
+
+msgid "Center"
+msgstr "Orta"
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "Sayfa hedefine ulaşıldı!\n\nYeni bir hedef belirlemek istiyor musunuz?"
+
+msgid "Built-in: "
+msgstr "Yerleşik: "
+
+msgid "Fader"
+msgstr "Karartıcı"
+
+msgid "Only available while reading a book"
+msgstr "Sadece kitap okurken kullanılabilir"
+
+msgid "Reading Page Goal"
+msgstr "Okuma Sayfa Hedefi"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "Zaman hedefine ulaşıldı!\n\nYeni bir hedef belirlemek istiyor musunuz?"
+
+msgid "Favorite: "
+msgstr "Favori: "
+
+msgid " minutes"
+msgstr " dakika"
+
+msgid " min\nTime to goal: "
+msgstr " dk\nHedefe kalan: "
+
+msgid "Bottom Right"
+msgstr "Sağ Alt"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "Okuma Zaman Hedefi (dakika)"
+
+msgid "Read time: "
+msgstr "Okuma süresi: "
+
+msgid "Cyber Bar"
+msgstr "Siber Çubuk"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "End of Chapter"
+msgstr "Bölüm Sonu"
+
+msgid "Dots"
+msgstr "Noktalar"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "Menü Öğesi Yakala (Neo)"
+
+msgid "Read pages: "
+msgstr "Okunan sayfa: "
+
+msgid "Pages to goal: "
+msgstr "Hedefe kalan sayfa: "
+
+msgid "Bottom Left"
+msgstr "Sol Alt"
+
+msgid "Cancel Goal"
+msgstr "Hedefi İptal Et"
+
+msgid "Fluid Pill"
+msgstr "Akışkan Hap"
+
+msgid "Bottom"
+msgstr "Alt"
+
+msgid "Add Custom..."
+msgstr "Özel Ekle..."
+
+msgid "Could not determine chapter length"
+msgstr "Bölüm uzunluğu belirlenemedi"
+
+msgid "No buttons added yet."
+msgstr "Henüz buton eklenmedi."
+
+msgid "Assign Icon To:"
+msgstr "Simge Ata:"
+
+msgid "You have an active page goal ("
+msgstr "Aktif bir sayfa hedefiniz var ("
+
+msgid "Capture cancelled."
+msgstr "Yakalama iptal edildi."
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "KOReader menüsü bulunamadı. Lütfen önce bir kitap açın."
+
+msgid "Menu: "
+msgstr "Menü: "
+
+msgid "Split Rail"
+msgstr "Bölünmüş Ray"
+
+msgid "Progress Reminders (Pages)"
+msgstr "İlerleme Hatırlatıcılari (Sayfa)"
+
+msgid "Progress Reminders (Time)"
+msgstr "İlerleme Hatırlatıcılari (Zaman)"
+
+msgid "Time goal started: "
+msgstr "Zaman hedefi başladı: "
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "İstediğiniz seçenege gidin ve Uzun Basın!"
+
+msgid "Time to goal: "
+msgstr "Hedefe kalan: "
+
+msgid "Time Goal"
+msgstr "Zaman Hedefi"
+
+msgid "Change Goal"
+msgstr "Hedefi Değiştir"
+
+msgid "Top"
+msgstr "Üst"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "You have an active time goal ("
+msgstr "Aktif bir zaman hedefiniz var ("
+
+msgid "Custom: "
+msgstr "Özel: "
+
+msgid "Page Goal"
+msgstr "Sayfa Hedefi"
+
+msgid "Clear Custom"
+msgstr "Özeli Temizle"
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " dk kaldı).\n\nİptal etmek istiyor musunuz?"
+
+msgid "Icon applied!"
+msgstr "Simge uygulandı!"
+
+msgid " pages"
+msgstr " sayfa"
+
+msgid "Piano Keys"
+msgstr "Piyano Tuşları"
+
+msgid "Top Left"
+msgstr "Sol Üst"
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "Özel İlerleme Zamanı Ekle (dakika)"
+
+msgid "Stepped Bars"
+msgstr "Kademeli Çubuklar"
+
+msgid "Page goal started: "
+msgstr "Sayfa hedefi başladı: "
+
+msgid "Add Custom Page Reminder"
+msgstr "Özel Sayfa Hatırlatıcı Ekle"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Icon Manager"
+msgstr "Simge Yöneticisi"
+
+msgid "Reading Reminders"
+msgstr "Okuma Hatırlatıcıları"
+
+msgid "System Language"
+msgstr "Sistem Dili"
+
+msgid "Visible in Quick Settings"
+msgstr "Hızlı Ayarlarda Göster"
+
+msgid "Editing Profile: "
+msgstr "Düzenlenen Profil: "
+
+msgid "In Book"
+msgstr "Kitap İçi"
+
+msgid "In Main Menu"
+msgstr "Ana Menü"
+
+msgid "Show Min/Max Buttons"
+msgstr "Min/Max Butonlarını Göster"
+
+msgid "Show as default tab when menu opens"
+msgstr "Menüde varsayılan sekme olarak göster"
+
+msgid "Buttons"
+msgstr "Butonlar"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Add/Remove Buttons"
+msgstr "Butonları Ekle/Kaldır"
+
+msgid "Favorite Group"
+msgstr "Favori Grubu"
+
+msgid "Custom Button"
+msgstr "Özel Buton"
+
+msgid "Custom Buttons"
+msgstr "Özel Butonlar"
+
+msgid "Built-in Buttons"
+msgstr "Yerleşik Butonlar"
+
+msgid "Create Favorite Button"
+msgstr "Favori Butonu Oluştur"
+
+msgid "Create Custom Button"
+msgstr "Özel Buton Oluştur"
+
+msgid "Name:"
+msgstr "İsim:"
+
+msgid "Icon:"
+msgstr "Simge:"
+
+msgid "Action:"
+msgstr "Eylem:"
+
+msgid "Night Mode"
+msgstr "Gece Modu"
+
+msgid "Delete this Built-in Button"
+msgstr "Bu Yerleşik Butonu Sil"
+
+msgid "Battery"
+msgstr "Pil"
+
+msgid "Add / Remove"
+msgstr "Ekle / Kaldır"
+
+msgid "Convert to Fixed Button"
+msgstr "Sabit Butona Dönüştür"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "SimpleUI eklentisi bulunamadı veya aktif değil."
+
+msgid "Arrange buttons"
+msgstr "Butonları sırala"
+
+msgid "Progress Bar"
+msgstr "İlerleme Çubuğu"
+
+msgid "Set"
+msgstr "Ayarla"
+
+msgid "Restart"
+msgstr "Yeniden Başlat"
+
+msgid "Show brightness slider"
+msgstr "Parlaklık kaydırıcısını göster"
+
+msgid "Search"
+msgstr "Arama"
+
+msgid "Add custom button"
+msgstr "Özel buton ekle"
+
+msgid "← Discard"
+msgstr "← İptal"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "Özel Buton Ekle / Yönet"
+
+msgid "Yes, Delete"
+msgstr "Evet, Sil"
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "SimpleUI'a başarıyla aktarıldı!"
+
+msgid "Delete this Favorite Button"
+msgstr "Bu Favori Butonunu Sil"
+
+msgid "Button Rows"
+msgstr "Buton Satırları"
+
+msgid "Icon size"
+msgstr "Simge boyutu"
+
+msgid "Icon: %1"
+msgstr "Simge: %1"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Export to SimpleUI"
+msgstr "SimpleUI'a Aktar"
+
+msgid "Streak"
+msgstr "Seri"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "3 (Large)"
+msgstr "3 (Büyük)"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "Bu ozel butonu sabit bir butona dönüştürmek istediğinize emin misiniz?\n\nÖzel butonlar menüsünden sabit butonlar listesine taşınacaktır."
+
+msgid "Reset All Names and Icons"
+msgstr "Tüm İsim ve Simgeleri Sıfırla"
+
+msgid "Action cleared!"
+msgstr "Eylem temizlendi!"
+
+msgid "Restart?"
+msgstr "Yeniden Başlat?"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Change Icon"
+msgstr "Simgeyi Değiştir"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "Favoriler İçin Satır Başına Buton"
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "(auto)"
+msgstr "(oto)"
+
+msgid "Swipe to restart"
+msgstr "Yeniden baslatmak için kaydır"
+
+msgid "Create New Favorite Menu"
+msgstr "Yeni Favori Menüsü Oluştur"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "Bu favori butonunu silmek istediğinize emin misiniz?"
+
+msgid "Exported Action"
+msgstr "Dışa Aktarılan Eylem"
+
+msgid "Favorite"
+msgstr "Favori"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "Bu yerleşik butonu tamamen silmek istediğinize emin misiniz?"
+
+msgid "Action captured successfully!"
+msgstr "Eylem başarıyla yakalandı!"
+
+msgid "✓ Save changes"
+msgstr "✓ Değişiklikleri kaydet"
+
+msgid "Button Appearance Options"
+msgstr "Buton Görünüm Seçenekleri"
+
+msgid "Neo Quick Settings"
+msgstr "Neo Hızlı Ayarlar"
+
+msgid "FileBrowser+"
+msgstr "Dosya Tarayıcı+"
+
+msgid "Cancel"
+msgstr "Vazgeç"
+
+msgid "Enter Button Name"
+msgstr "Buton İsmi Girin"
+
+msgid "Night"
+msgstr "Gece"
+
+msgid "Please restart KOReader to apply language changes"
+msgstr "Dil değişikliklerini uygulamak için lütfen KOReader'i yeniden baslatin"
+
+msgid "Borderless"
+msgstr "Çerçevesiz"
+
+msgid "Label size"
+msgstr "Etiket boyutu"
+
+msgid "2 (Medium)"
+msgstr "2 (Orta)"
+
+msgid "Toast Position"
+msgstr "Bildirim Konumu"
+
+msgid "Screenshot"
+msgstr "Ekran Görüntüsü"
+
+msgid "Action: %1"
+msgstr "Eylem: %1"
+
+msgid "Slider Style"
+msgstr "Kaydırıcı Stili"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "Sistem Eylemleri (SimpleUI stili)"
+
+msgid "Exit?"
+msgstr "Çıkış?"
+
+msgid "Appearance Options"
+msgstr "Görünüm Seçenekleri"
+
+msgid "Name: "
+msgstr "İsim: "
+
+msgid "Button removed."
+msgstr "Buton kaldırıldı."
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Remove this button"
+msgstr "Bu butonu kaldır"
+
+msgid "Buttons Per Row"
+msgstr "Satır Başına Buton"
+
+msgid "Swipe to exit"
+msgstr "Çıkmak için kaydır"
+
+msgid "Change Name"
+msgstr "İsmi Değiştir"
+
+msgid "Notched Bar"
+msgstr "Çeltikli Çubuk"
+
+msgid "No icons found."
+msgstr "Simge bulunamadı."
+
+msgid "Show / Hide Buttons"
+msgstr "Butonlari Göster / Gizle"
+
+msgid "Focus Mode"
+msgstr "Odak Modu"
+
+msgid "Menu item not found: "
+msgstr "Menü öğesi bulunamadı: "
+
+msgid "Favorite Buttons"
+msgstr "Favori Butonlar"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Rename: %1"
+msgstr "Yeniden Adlandır: %1"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "Favori Butonlari Ekle / Yönet"
+
+msgid "Action: None"
+msgstr "Eylem: Yok"
+
+msgid "Incognito Mode"
+msgstr "Gizli Mod"
+
+msgid "Button style"
+msgstr "Buton stili"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "Odak Modu için desteklenen ekran bulunamadı."
+
+msgid "Show warmth slider"
+msgstr "Sıcaklık kaydırıcısını göster"
+
+msgid "Power off?"
+msgstr "Kapat?"
+
+msgid "Rotate"
+msgstr "Döndür"
+
+msgid "Time Reminders"
+msgstr "Zaman Hatırlatıcıları"
+
+msgid "BookFusion plugin is not installed."
+msgstr "BookFusion eklentisi yüklü değil."
+
+msgid "Swipe to start"
+msgstr "Başlatmak için kaydır"
+
+msgid "Edit Built-in Buttons"
+msgstr "Yerlesik Butonlari Düzenle"
+
+msgid "Hidden"
+msgstr "Gizli"
+
+msgid "Button label"
+msgstr "Buton etiketi"
+
+msgid "1 (Small)"
+msgstr "1 (Küçük)"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "Sırayı Değiştir (Sürükle & Bırak)"
+
+msgid "Square Notched"
+msgstr "Kare Çeltikli"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "Herhangi bir KOReader menüsüne gidin ve bir öğeye UZUN BASIN!"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Icon: "
+msgstr "Simge: "
+
+msgid "Progress"
+msgstr "İlerleme"
+
+msgid "Rounded square"
+msgstr "Yuvarlatılmış kare"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Label: %1"
+msgstr "Etiket: %1"
+
+msgid "Sleep"
+msgstr "Uyku"
+
+msgid "Reboot device?"
+msgstr "Cihazı yeniden baslat?"
+
+msgid "Leave empty to use action title"
+msgstr "Eylem başlığını kullanmak için boş bırakın"
+
+msgid "Clear action"
+msgstr "Eylemi temizle"
+
+msgid "Calendar"
+msgstr "Takvim"
+
+msgid "Sync"
+msgstr "Eşlenme"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (Simge: %2)"
+
+msgid "Saved!"
+msgstr "Kaydedildi!"
+
+msgid "Circle"
+msgstr "Daire"
+
+msgid "Categorized (KOReader native)"
+msgstr "Kategorize Edilmiş (KOReader yerel)"
+
+msgid "Custom button"
+msgstr "Özel buton"
+
+msgid "Page Reminders"
+msgstr "Sayfa Hatırlatıcıları"
+
+msgid "Focus Mode module could not be loaded."
+msgstr "Odak Modu modülü yüklenemedi."
+
+msgid "Neo (Rounded Knob)"
+msgstr "Neo (Yuvarlak Düğme)"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "%d icons loaded"
+msgstr "%d simge yüklendi"
+
+msgid "%d new icons downloaded!"
+msgstr "%d yeni simge indirildi!"
+
+msgid "All Sources"
+msgstr "Tüm Kaynaklar"
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Best Mix (Recommended)"
+msgstr "En İyi Karma (Önerilen)"
+
+msgid "Boxicons Solid"
+msgstr "Boxicons Dolgulu"
+
+msgid "Brightness"
+msgstr "Parlaklık"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "Yerleşik simgeler silinemez."
+
+msgid "Built-in icons cannot be modified."
+msgstr "Yerleşik simgeler değiştirilemez."
+
+msgid "Choose Icon Source"
+msgstr "Simge Kaynağı Seçin"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Connection error. Code: "
+msgstr "Bağlantı hatası. Kod: "
+
+msgid "Dark / Solid Mix"
+msgstr "Koyu / Dolgulu Karma"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "Klasör ve içindeki TÜM simgeler silinsin mi?\n"
+
+msgid "Delete icon?"
+msgstr "Simge silinsin mi?"
+
+msgid "Ex: my_icon_name"
+msgstr "Örn: benim_simgem"
+
+msgid "Filter"
+msgstr "Filtrele"
+
+msgid "Filter icons by name"
+msgstr "Simgeleri ada göre filtrele"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Focus Mode Disabled."
+msgstr "Odak Modu kapatıldı."
+
+msgid "Focus Mode Enabled."
+msgstr "Odak Modu açıldı."
+
+msgid "Folder deleted."
+msgstr "Klasör silindi."
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Dolgulu"
+
+msgid "Heroicons"
+msgstr "Heroicons"
+
+msgid "HTTP library not found."
+msgstr "HTTP kütüphanesi bulunamadı."
+
+msgid "Icon deleted."
+msgstr "Simge silindi."
+
+msgid "Icon Name (No extension):"
+msgstr "Simge Adı (Uzantısız):"
+
+msgid "Icon saved."
+msgstr "Simge kaydedildi."
+
+msgid "Icons"
+msgstr "Simgeler"
+
+msgid "Icons already cached."
+msgstr "Simgeler zaten önbellekte."
+
+msgid "Incognito Mode Disabled."
+msgstr "Gizli Mod kapatıldı."
+
+msgid "Incognito Mode Enabled."
+msgstr "Gizli Mod açıldı."
+
+msgid "Load More"
+msgstr "Daha Fazla Yükle"
+
+msgid "Lock"
+msgstr "Kilitle"
+
+msgid "Locked"
+msgstr "Kilitlendi"
+
+msgid "Lucide Icons"
+msgstr "Lucide Simgeleri"
+
+msgid "Material Design Icons"
+msgstr "Material Design Simgeleri"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Material Symbols Sharp"
+msgstr "Material Symbols Sharp"
+
+msgid "No icons found for that query."
+msgstr "Bu arama için simge bulunamadı."
+
+msgid "Page"
+msgstr "Sayfa"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Simgeleri"
+
+msgid "Search icons (English keyword)"
+msgstr "Simge ara (İngilizce kelime)"
+
+msgid "Search Online"
+msgstr "Çevrimiçi Ara"
+
+msgid "Searching icons… Please wait."
+msgstr "Simgeler aranıyor… Lütfen bekleyin."
+
+msgid "Select icon"
+msgstr "Simge seç"
+
+msgid "Tabler Icons"
+msgstr "Tabler Simgeleri"
+
+msgid "This item is locked."
+msgstr "Bu öğe kilitli."
+
+msgid "Type to filter…"
+msgstr "Filtrelemek için yazın…"
+
+msgid "Unlock"
+msgstr "Kilidi Aç"
+
+msgid "Unlocked"
+msgstr "Kilit açıldı"
+
+msgid "Warmth"
+msgstr "Sıcaklık"
+
+msgid "Icon pack: %1"
+msgstr "İkon Paketi: %1"
+
+msgid "Please assign an action to this button first."
+msgstr "Önce bu butona bir eylem atayın."
+
+
+msgid "Panel theme: %1"
+msgstr "Panel Teması: %1"
+
+msgid "Classic (Default)"
+msgstr "Klasik (Varsayılan)"
+
+msgid "Minimal Clean (Compact)"
+msgstr "Minimal Sade (Kompakt)"
+
+msgid "One UI Deck (Hero Cards)"
+msgstr "One UI Modern (Geniş Üst Kartlar)"
+
+msgid "Bento Tablet (Asymmetric Grid)"
+msgstr "Bento Tablet (Asimetrik Kutu)"
+
+msgid "Futuristic HUD (Cyber Deck)"
+msgstr "Fütüristik HUD (Komuta Paneli)"
+
+msgid "Retro 90s OS (3D Bevel)"
+msgstr "Retro 90'lar OS (3D Kabartmalı)"
+
+msgid "Minimal Zen (Pure E-Ink)"
+msgstr "Sade Zen (Minimalist E-Ink)"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Layout Edit Mode"
+msgstr "Panel Düzenleme Modu"
+
+msgid "Futuristic HUD"
+msgstr "Fütüristik HUD"
+
+msgid "Simple (Pure E-Ink)"
+msgstr "Sade (Saf E-Ink)"
+
+msgid "Left"
+msgstr "Sola"
+
+msgid "Right"
+msgstr "Sağa"
+
+msgid "Swap"
+msgstr "Yer Değiştir"
+
+msgid "Tap target…"
+msgstr "Hedefe dokun…"
+
+msgid "Stretch"
+msgstr "Genişlet"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Group"
+msgstr "Grupla"
+
+msgid "Ungroup"
+msgstr "Gruptan Çıkar"
+
+msgid "Wide"
+msgstr "Geniş"
+
+msgid "Custom Layout "
+msgstr "Özel Düzen "
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Saved"
+msgstr "Kayıtlı"
+
+msgid "Save to Custom Slot"
+msgstr "Özel Yuvaya Kaydet"
+
+msgid "Save Layout"
+msgstr "Düzeni Kaydet"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Mevcut Temaya Kaydet (Sıralama & İkonlar)"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "Canlı Düzenleme Modu (Ayarlar'a basılı tut)"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Built-in"
+msgstr "Yerleşik"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Ungroup"
+msgstr "Grubu Çöz"
+
+msgid "Remove from group"
+msgstr "Bu öğeyi gruptan çıkar"
+
+msgid "Dissolve group"
+msgstr "Tüm grubu çöz"
+
+msgid "New group"
+msgstr "Yeni grup oluştur"
+
+msgid "Lock"
+msgstr "Kilitle"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+
+msgid "Slider View"
+msgstr "Slider Görünümü"
+
+msgid "Slider Layout"
+msgstr "Slider Yerleşimi"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Spacious"
+msgstr "Ferah"
+
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Izgara İçi Dikey (1×3)"
+
+msgid "Light"
+msgstr "Işık"
+
+msgid "Warm"
+msgstr "Isı"
+
+
+msgid "Slider Orientation"
+msgstr "Slider Yönü"
+
+msgid "Horizontal"
+msgstr "Yatay"
+
+msgid "Vertical Slider Style"
+msgstr "Dikey Slider Görünümü"
+
+msgid "iOS Capsule"
+msgstr "iOS Kapsül"
+
+msgid "Minimal Bar"
+msgstr "Minimal Şerit"
+
+msgid "Segmented Vertical"
+msgstr "Kademeli Dikey"
+
+
+msgid "Tall"
+msgstr "Dikey"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Çok Büyük)"
+
+msgid "5 (Huge)"
+msgstr "5 (Dev)"
+
+
+msgid "Classic Vertical Knob"
+msgstr "Klasik Dikey (Yuvarlak Düğme)"
+
+msgid "Precision Ruler"
+msgstr "Ölçekli Çizgi"
+
+
+msgid "Widgets"
+msgstr "Widgetler"
+
+msgid "Recent Books"
+msgstr "Son Okunan Kitaplar"
+
+msgid "Currently Reading"
+msgstr "Şu An Okunan Kitap"
+
+msgid "Daily Reading Stats"
+msgstr "Günlük Okuma Özeti"
+
+msgid "Light Presets"
+msgstr "Hızlı Işık Profilleri"
+
+msgid "Clock & Battery"
+msgstr "Saat ve Pil Kartı"
+
+msgid "Reading Timer"
+msgstr "Okuma Zamanlayıcısı"
+
+msgid "Last Highlight"
+msgstr "Son Alıntı / Yer İmi"
+
+msgid "Recent"
+msgstr "Son Okunan"
+
+msgid "Now Reading"
+msgstr "Şu An Okunan"
+
+msgid "pg left"
+msgstr "syf kaldı"
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "Day"
+msgstr "Gündüz"
+
+msgid "Evening"
+msgstr "Akşam"
+
+msgid "Night"
+msgstr "Gece"
+
+msgid "Timer"
+msgstr "Zamanlayıcı"
+
+msgid "Active · Tap"
+msgstr "Aktif · Dokun"
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 dk"
+
+msgid "Reading timer finished!"
+msgstr "Okuma zamanlayıcısı doldu!"
+
+msgid "No highlights yet"
+msgstr "Henüz alıntı yok"
+
+msgid "min"
+msgstr "dk"
+
+msgid "pg"
+msgstr "syf"
+
+msgid "d"
+msgstr "gün"
+
+
+msgid "Add Icon to Slot"
+msgstr "Boş Yuvaya Simge Ekle"
+
+msgid "All buttons are already on the panel."
+msgstr "Tüm butonlar zaten panelde ekli."
+
+msgid "A new version is available!"
+msgstr "Yeni bir sürüm mevcut!"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Add Button or Widget"
+msgstr "Buton veya Widget Ekle"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already visible."
+msgstr "Tüm butonlar zaten görünür."
+
+msgid "Author"
+msgstr "Yazar"
+
+msgid "Automatic update check"
+msgstr "Otomatik güncelleme kontrolü"
+
+msgid "Backup & Transfer"
+msgstr "Yedekle ve Aktar"
+
+msgid "Backup contains no valid settings."
+msgstr "Yedekte geçerli ayar bulunamadı."
+
+msgid "Backup exported successfully!"
+msgstr "Yedek başarıyla dışa aktarıldı!"
+
+msgid "Backup file not found."
+msgstr "Yedek dosyası bulunamadı."
+
+msgid "Backup imported successfully!"
+msgstr "Yedek başarıyla içe aktarıldı!"
+
+msgid "Check for Updates"
+msgstr "Güncellemeleri Kontrol Et"
+
+msgid "Checking for updates..."
+msgstr "Güncellemeler kontrol ediliyor..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "Simge Rengi / Kontrast Seç"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Could not check for updates:"
+msgstr "Güncellemeler kontrol edilemedi:"
+
+msgid "Could not create backup folder."
+msgstr "Yedek klasörü oluşturulamadı."
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "Aksiyon butonları, akıcı kaydırıcılar, widgetler ve özel simgelerle özelleştirilebilir hızlı ayarlar paneli."
+
+msgid "Day (65% · Neutral)"
+msgstr "Gündüz (%65 · Doğal)"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Downloading and installing update..."
+msgstr "Güncelleme indiriliyor ve kuruluyor..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "Çift (Ayrı Kaydırıcılar)"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "Akşam (%28 · Yumuşak Sıcak)"
+
+msgid "Export Settings & Layouts"
+msgstr "Ayarları ve Düzenleri Dışa Aktar"
+
+msgid "Export failed: "
+msgstr "Dışa aktarma başarısız: "
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Hidden Buttons"
+msgstr "Gizli Butonlar"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon saved to Iconify folder."
+msgstr "Simge Iconify klasörüne kaydedildi."
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify: Simge Kaynağı Seç"
+
+msgid "Import"
+msgstr "İçe Aktar"
+
+msgid "Import Settings & Layouts"
+msgstr "Ayarları ve Düzenleri İçe Aktar"
+
+msgid "Import failed: "
+msgstr "İçe aktarma başarısız: "
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "Bu yedeği içe aktarıp mevcut düzen ve ayarların üzerine yazılsın mı?"
+
+msgid "Invalid backup file."
+msgstr "Geçersiz yedek dosyası."
+
+msgid "Later"
+msgstr "Sonra"
+
+msgid "Light / Warmth Mode"
+msgstr "Işık / Sıcaklık Modu"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Night (8% · Warm)"
+msgstr "Gece (%8 · Sıcak)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "settings/neo_quicksetting_backups klasöründe yedek bulunamadı"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "Off (0%)"
+msgstr "Kapalı (%0)"
+
+msgid "Quick Light Presets"
+msgstr "Hızlı Işık Profilleri"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Search Iconify (English keyword)"
+msgstr "Iconify'da Ara (İngilizce kelime)"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "Kaldırmak için önce bir öğe seçin."
+
+msgid "Show shortcut next to clock"
+msgstr "Saatin yanında kısayol tuşunu göster"
+
+msgid "Single (Switchable)"
+msgstr "Tek (Geçişli Anahtar)"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Update Now"
+msgstr "Şimdi Güncelle"
+
+msgid "Update failed:"
+msgstr "Güncelleme başarısız:"
+
+msgid "Updates & About"
+msgstr "Güncelleme ve Hakkında"
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "is up to date!"
+msgstr "güncel!"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "başarıyla güncellendi!\nYeni sürümü uygulamak için KOReader yeniden başlatılsın mı?"
+
+msgid "Show shortcut button"
+msgstr "Kısayol tuşunu göster"
+
+msgid "Delete this custom layout?"
+msgstr "Bu özel düzen silinsin mi?"
+
+msgid "Delete this style?"
+msgstr "Bu stil silinsin mi?"
+
+msgid "Favorite Style"
+msgstr "Favori Görünümü"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Name Custom Layout"
+msgstr "Özel Düzene İsim Ver"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "Tek (Anahtar-Işık Profilleri)"
+
+msgid "Vertical in Grid"
+msgstr "Izgara İçi Dikey"
+
+msgid "All built-in styles restored."
+msgstr "Tüm hazır stiller geri yüklendi."
+
+msgid "Auto Day/Night Light"
+msgstr "Otomatik Gündüz/Gece Işığı"
+
+msgid "Auto Light Hours"
+msgstr "Otomatik Işık Saatleri"
+
+msgid "Day starts at "
+msgstr "Gündüz başlangıcı: "
+
+msgid "Delete this light preset?"
+msgstr "Bu ışık profili silinsin mi?"
+
+msgid "Deleted icons restored."
+msgstr "Silinen ikonlar geri yüklendi."
+
+msgid "Last 7 Days"
+msgstr "Son 7 Gün"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "En fazla 6 özel ışık profili eklenebilir."
+
+msgid "My Preset"
+msgstr "Profilim"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Hızlı Ayarlar: Düzenleme Modunu Aç"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Hızlı Ayarlar: Işık Profillerini Aç"
+
+msgid "Night starts at "
+msgstr "Gece başlangıcı: "
+
+msgid "Restore Deleted Icons"
+msgstr "Silinen İkonları Geri Yükle"
+
+msgid "Restore Hidden Styles"
+msgstr "Gizlenen Hazır Stilleri Geri Yükle"
+
+msgid "Save Current"
+msgstr "Mevcut Işığı Kaydet"
+
+msgid "Save Light Preset"
+msgstr "Işık Profili Kaydet"
+
+msgid "Alert Interval (minutes)"
+msgstr "Bildirim Aralığı (dakika)"
+
+msgid "Count Up"
+msgstr "İleriye Sayma"
+
+msgid "Countdown"
+msgstr "Geriye Sayma"
+
+msgid "Countdown Duration (minutes)"
+msgstr "Geriye Sayma Süresi (dakika)"
+
+msgid "Enter Duration Manually (min)"
+msgstr "Süreyi Elle Gir (dk)"
+
+msgid "Enter Interval Manually (min)"
+msgstr "Aralığı Elle Gir (dk)"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "1 ile 600 dakika arasında bir değer girin."
+
+msgid "Every 15 min"
+msgstr "Her 15 dk"
+
+msgid "Every 30 min"
+msgstr "Her 30 dk (Yarım Saat)"
+
+msgid "Every Hour (60 min)"
+msgstr "Her Saat Başı (60 dk)"
+
+msgid "OFF"
+msgstr "KAPALI"
+
+msgid "ON"
+msgstr "AÇIK"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open a book"
+msgstr "Kitap açın"
+
+msgid "Open this book?"
+msgstr "Bu kitap açılsın mı?"
+
+msgid "Reading Timer Settings"
+msgstr "Okuma Zamanlayıcısı Ayarları"
+
+msgid "Reading time: "
+msgstr "Okuma süresi: "
+
+msgid "Timer only runs while reading a book."
+msgstr "Zamanlayıcı yalnızca kitap okurken çalışır."
+
+msgid "Turn Timer Off"
+msgstr "Zamanlayıcıyı Kapat"
+
+msgid "Turn Timer On"
+msgstr "Zamanlayıcıyı Aç"
+
+msgid "Advanced Settings"
+msgstr "Gelişmiş Ayarlar"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "En az 2 yön seçili kalmalıdır."
+
+msgid "Down (Inverted Portrait)"
+msgstr "Aşağı (Ters Dikey)"
+
+msgid "Left (Inverted Landscape)"
+msgstr "Sol (Ters Yatay)"
+
+msgid "Right (Landscape)"
+msgstr "Sağ (Yatay)"
+
+msgid "Screen Orientation"
+msgstr "Ekran Yönü"
+
+msgid "Up (Portrait)"
+msgstr "Yukarı (Dikey)"
+
+msgid "Selected icons deleted."
+msgstr "Seçili ikonlar silindi."
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "Seçtiğiniz ikonlar silinecektir. Devam etmek istiyor musunuz?"
+
+msgid "FileBrowser+ plugin is not installed."
+msgstr "FileBrowser+ eklentisi kurulu değil."
+
+msgid "SSH plugin is not enabled."
+msgstr "SSH eklentisi etkin değil."
+
+msgid "Bluetooth is not supported on this device."
+msgstr "Bu cihazda Bluetooth desteklenmiyor."
+
+msgid "LocalSend plugin is not installed."
+msgstr "LocalSend eklentisi kurulu değil."

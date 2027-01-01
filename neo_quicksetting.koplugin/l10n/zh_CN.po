@@ -1,0 +1,1236 @@
+# Neo Quick Settings (zh_CN)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No buttons available."
+msgstr "没有可用的按钮。"
+
+msgid "Outline"
+msgstr "轮廓"
+
+msgid "Pearls"
+msgstr "珍珠"
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " 页剩余）。\n\n是否要取消？"
+
+msgid " min"
+msgstr " 分钟"
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "从 KOReader 菜单选择（捕获模式）"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "添加自定义时间提醒（分钟）"
+
+msgid "Retro Switch"
+msgstr "复古开关"
+
+msgid "Top Right"
+msgstr "右上角"
+
+msgid "Add Custom Progress Pages"
+msgstr "添加自定义进度页数"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Battery Indicator"
+msgstr "电量指示器"
+
+msgid "Goal set to chapter end: "
+msgstr "目标已设为本章结束："
+
+msgid "Center"
+msgstr "居中"
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "已达到页数目标！\n\n是否要设置新目标？"
+
+msgid "Built-in: "
+msgstr "内置："
+
+msgid "Fader"
+msgstr "渐变"
+
+msgid "Only available while reading a book"
+msgstr "仅在阅读书籍时可用"
+
+msgid "Reading Page Goal"
+msgstr "阅读页数目标"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "已达到时间目标！\n\n是否要设置新目标？"
+
+msgid "Favorite: "
+msgstr "收藏："
+
+msgid " minutes"
+msgstr " 分钟"
+
+msgid " min\nTime to goal: "
+msgstr " 分钟\n距离目标时间："
+
+msgid "Bottom Right"
+msgstr "右下角"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "阅读时间目标（分钟）"
+
+msgid "Read time: "
+msgstr "已读时间："
+
+msgid "Cyber Bar"
+msgstr "赛博条"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "End of Chapter"
+msgstr "本章结束"
+
+msgid "Dots"
+msgstr "点状"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "捕获菜单项 (Neo)"
+
+msgid "Read pages: "
+msgstr "已读页数："
+
+msgid "Pages to goal: "
+msgstr "距离目标页数："
+
+msgid "Bottom Left"
+msgstr "左下角"
+
+msgid "Cancel Goal"
+msgstr "取消目标"
+
+msgid "Fluid Pill"
+msgstr "流体药丸"
+
+msgid "Bottom"
+msgstr "底部"
+
+msgid "Add Custom..."
+msgstr "添加自定义..."
+
+msgid "Could not determine chapter length"
+msgstr "无法确定章节长度"
+
+msgid "No buttons added yet."
+msgstr "尚未添加按钮。"
+
+msgid "Assign Icon To:"
+msgstr "分配图标给："
+
+msgid "You have an active page goal ("
+msgstr "您有一个正在进行的页数目标（"
+
+msgid "Capture cancelled."
+msgstr "捕获已取消。"
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "找不到 KOReader 菜单。请先打开一本书。"
+
+msgid "Menu: "
+msgstr "菜单："
+
+msgid "Split Rail"
+msgstr "分离轨道"
+
+msgid "Progress Reminders (Pages)"
+msgstr "进度提醒（页数）"
+
+msgid "Progress Reminders (Time)"
+msgstr "进度提醒（时间）"
+
+msgid "Time goal started: "
+msgstr "时间目标已开始："
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "导航至所需选项并长按！"
+
+msgid "Time to goal: "
+msgstr "距离目标时间："
+
+msgid "Time Goal"
+msgstr "时间目标"
+
+msgid "Change Goal"
+msgstr "更改目标"
+
+msgid "Top"
+msgstr "顶部"
+
+msgid "No"
+msgstr "否"
+
+msgid "You have an active time goal ("
+msgstr "您有一个正在进行的时间目标（"
+
+msgid "Custom: "
+msgstr "自定义："
+
+msgid "Page Goal"
+msgstr "页数目标"
+
+msgid "Clear Custom"
+msgstr "清除自定义"
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " 分钟剩余）。\n\n是否要取消？"
+
+msgid "Icon applied!"
+msgstr "图标已应用！"
+
+msgid " pages"
+msgstr " 页"
+
+msgid "Piano Keys"
+msgstr "琴键"
+
+msgid "Top Left"
+msgstr "左上角"
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "添加自定义进度时间（分钟）"
+
+msgid "Stepped Bars"
+msgstr "阶梯条"
+
+msgid "Page goal started: "
+msgstr "页数目标已开始："
+
+msgid "Add Custom Page Reminder"
+msgstr "添加自定义页数提醒"
+
+msgid "Night Mode"
+msgstr "夜间模式"
+
+msgid "Delete this Built-in Button"
+msgstr "删除此内置按钮"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "Add / Remove"
+msgstr "添加/移除"
+
+msgid "Convert to Fixed Button"
+msgstr "转换为固定按钮"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "未找到 SimpleUI 插件或未激活。"
+
+msgid "Arrange buttons"
+msgstr "排列按钮"
+
+msgid "Progress Bar"
+msgstr "进度条"
+
+msgid "Set"
+msgstr "设置"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Show brightness slider"
+msgstr "显示亮度滑块"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Add custom button"
+msgstr "添加自定义按钮"
+
+msgid "← Discard"
+msgstr "← 放弃"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "添加/管理自定义按钮"
+
+msgid "Yes, Delete"
+msgstr "是，删除"
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "成功导出至 SimpleUI！"
+
+msgid "Delete this Favorite Button"
+msgstr "删除此收藏按钮"
+
+msgid "Button Rows"
+msgstr "按钮行数"
+
+msgid "Show Min/Max Buttons"
+msgstr "显示最小/最大按钮"
+
+msgid "Icon size"
+msgstr "图标大小"
+
+msgid "Reading Reminders"
+msgstr "阅读提醒"
+
+msgid "Icon: %1"
+msgstr "图标：%1"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Export to SimpleUI"
+msgstr "导出至 SimpleUI"
+
+msgid "Streak"
+msgstr "连续记录"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "3 (Large)"
+msgstr "3（大）"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "您确定要将此自定义按钮转换为固定按钮吗？\n\n它将从自定义按钮菜单移至固定按钮列表。"
+
+msgid "Visible in Quick Settings"
+msgstr "在快捷设置中可见"
+
+msgid "Reset All Names and Icons"
+msgstr "重置所有名称和图标"
+
+msgid "Action cleared!"
+msgstr "操作已清除！"
+
+msgid "Restart?"
+msgstr "重启？"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Change Icon"
+msgstr "更改图标"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "收藏夹每行按钮数"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "(auto)"
+msgstr "（自动）"
+
+msgid "Swipe to restart"
+msgstr "滑动以重启"
+
+msgid "Create New Favorite Menu"
+msgstr "创建新收藏菜单"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "您确定要删除此收藏按钮吗？"
+
+msgid "Icon Manager"
+msgstr "图标管理器"
+
+msgid "Exported Action"
+msgstr "导出的操作"
+
+msgid "Favorite"
+msgstr "收藏"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "您确定要完全删除此内置按钮吗？"
+
+msgid "Action captured successfully!"
+msgstr "操作捕获成功！"
+
+msgid "✓ Save changes"
+msgstr "✓ 保存更改"
+
+msgid "Button Appearance Options"
+msgstr "按钮外观选项"
+
+msgid "Neo Quick Settings"
+msgstr "Neo 快捷设置"
+
+msgid "FileBrowser+"
+msgstr "FileBrowser+"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Enter Button Name"
+msgstr "输入按钮名称"
+
+msgid "Night"
+msgstr "夜晚"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Please restart KOReader to apply language changes"
+msgstr "请重启 KOReader 以应用语言更改"
+
+msgid "Borderless"
+msgstr "无边框"
+
+msgid "Label size"
+msgstr "标签大小"
+
+msgid "2 (Medium)"
+msgstr "2（中）"
+
+msgid "Toast Position"
+msgstr "提示框位置"
+
+msgid "Screenshot"
+msgstr "屏幕截图"
+
+msgid "Action: %1"
+msgstr "操作：%1"
+
+msgid "Slider Style"
+msgstr "滑块样式"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "系统操作（SimpleUI 样式）"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Exit?"
+msgstr "退出？"
+
+msgid "Appearance Options"
+msgstr "外观选项"
+
+msgid "Name: "
+msgstr "名称："
+
+msgid "Button removed."
+msgstr "按钮已移除。"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Remove this button"
+msgstr "移除此按钮"
+
+msgid "Buttons Per Row"
+msgstr "每行按钮数"
+
+msgid "Swipe to exit"
+msgstr "滑动以退出"
+
+msgid "Editing Profile: "
+msgstr "编辑配置文件："
+
+msgid "Change Name"
+msgstr "更改名称"
+
+msgid "Notched Bar"
+msgstr "缺口条"
+
+msgid "No icons found."
+msgstr "未找到图标。"
+
+msgid "Show / Hide Buttons"
+msgstr "显示/隐藏按钮"
+
+msgid "Focus Mode"
+msgstr "专注模式"
+
+msgid "Menu item not found: "
+msgstr "未找到菜单项："
+
+msgid "Favorite Buttons"
+msgstr "收藏按钮"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Rename: %1"
+msgstr "重命名：%1"
+
+msgid "Buttons"
+msgstr "按钮"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "添加/管理收藏按钮"
+
+msgid "Action: None"
+msgstr "操作：无"
+
+msgid "In Main Menu"
+msgstr "在主菜单中"
+
+msgid "Incognito Mode"
+msgstr "无痕模式"
+
+msgid "Button style"
+msgstr "按钮样式"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "未找到专注模式支持的屏幕。"
+
+msgid "Show warmth slider"
+msgstr "显示色温滑块"
+
+msgid "Power off?"
+msgstr "关机？"
+
+msgid "Rotate"
+msgstr "旋转"
+
+msgid "Time Reminders"
+msgstr "时间提醒"
+
+msgid "BookFusion plugin is not installed."
+msgstr "未安装 BookFusion 插件。"
+
+msgid "Swipe to start"
+msgstr "滑动以开始"
+
+msgid "Edit Built-in Buttons"
+msgstr "编辑内置按钮"
+
+msgid "Hidden"
+msgstr "隐藏"
+
+msgid "Button label"
+msgstr "按钮标签"
+
+msgid "1 (Small)"
+msgstr "1（小）"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "更改顺序（拖放）"
+
+msgid "Square Notched"
+msgstr "方形缺口"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "导航至任意 KOReader 菜单并长按某个项目！"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Icon: "
+msgstr "图标："
+
+msgid "Progress"
+msgstr "进度"
+
+msgid "Rounded square"
+msgstr "圆角正方形"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Label: %1"
+msgstr "标签：%1"
+
+msgid "Sleep"
+msgstr "睡眠"
+
+msgid "Reboot device?"
+msgstr "重启设备？"
+
+msgid "Leave empty to use action title"
+msgstr "留空以使用操作标题"
+
+msgid "System Language"
+msgstr "系统语言"
+
+msgid "Clear action"
+msgstr "清除操作"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Sync"
+msgstr "同步"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (图标：%2)"
+
+msgid "Saved!"
+msgstr "已保存！"
+
+msgid "In Book"
+msgstr "阅读中"
+
+msgid "Circle"
+msgstr "圆形"
+
+msgid "Show as default tab when menu opens"
+msgstr "打开时默认标签"
+
+msgid "Categorized (KOReader native)"
+msgstr "分类（KOReader 原生）"
+
+msgid "Custom button"
+msgstr "自定义按钮"
+
+msgid "Page Reminders"
+msgstr "页数提醒"
+
+msgid "Focus Mode module could not be loaded."
+msgstr "无法加载专注模式模块。"
+
+msgid "Neo (Rounded Knob)"
+msgstr "Neo (圆旋钮)"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Add/Remove Buttons"
+msgstr "添加/移除按钮"
+
+
+msgid "%d icons loaded"
+msgstr "%d icons loaded"
+
+msgid "%d new icons downloaded!"
+msgstr "%d new icons downloaded!"
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 min"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Extra Large)"
+
+msgid "5 (Huge)"
+msgstr "5 (Huge)"
+
+msgid "A new version is available!"
+msgstr "有新版本可用！"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Active · Tap"
+msgstr "Active · Tap"
+
+msgid "Add Button or Widget"
+msgstr "添加按钮或小组件"
+
+msgid "Add Icon to Slot"
+msgstr "Add Icon to Slot"
+
+msgid "All"
+msgstr "All"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already on the panel."
+msgstr "All buttons are already on the panel."
+
+msgid "All buttons are already visible."
+msgstr "所有按钮均已可见。"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Automatic update check"
+msgstr "自动检查更新"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Backup & Transfer"
+msgstr "备份与迁移"
+
+msgid "Backup contains no valid settings."
+msgstr "备份中不包含有效设置。"
+
+msgid "Backup exported successfully!"
+msgstr "备份导出成功！"
+
+msgid "Backup file not found."
+msgstr "未找到备份文件。"
+
+msgid "Backup imported successfully!"
+msgstr "备份导入成功！"
+
+msgid "Best Mix (Recommended)"
+msgstr "Best Mix (Recommended)"
+
+msgid "Brightness"
+msgstr "Brightness"
+
+msgid "Built-in"
+msgstr "Built-in"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "Built-in icons cannot be deleted."
+
+msgid "Built-in icons cannot be modified."
+msgstr "Built-in icons cannot be modified."
+
+msgid "Check for Updates"
+msgstr "检查更新"
+
+msgid "Checking for updates..."
+msgstr "正在检查更新..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "选择图标颜色/对比度"
+
+msgid "Classic Vertical Knob"
+msgstr "Classic Vertical Knob"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Connection error. Code: "
+msgstr "Connection error. Code: "
+
+msgid "Could not check for updates:"
+msgstr "无法检查更新："
+
+msgid "Could not create backup folder."
+msgstr "无法创建备份文件夹。"
+
+msgid "Currently Reading"
+msgstr "Currently Reading"
+
+msgid "Custom Layout "
+msgstr "Custom Layout "
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "可自定义的快捷设置面板，支持功能按钮、流畅滑块、小组件和自定义图标。"
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Day (65% · Neutral)"
+msgstr "白天 (65% · 自然)"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "Delete folder and ALL icons inside?\n"
+
+msgid "Delete icon?"
+msgstr "Delete icon?"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Dissolve group"
+msgstr "Dissolve group"
+
+msgid "Downloading and installing update..."
+msgstr "正在下载并安装更新..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "双滑块（独立）"
+
+msgid "Empty"
+msgstr "Empty"
+
+msgid "Evening"
+msgstr "Evening"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "傍晚 (28% · 柔和)"
+
+msgid "Ex: my_icon_name"
+msgstr "Ex: my_icon_name"
+
+msgid "Export Settings & Layouts"
+msgstr "导出设置和布局"
+
+msgid "Export failed: "
+msgstr "导出失败："
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Filter icons by name"
+msgstr "Filter icons by name"
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Focus Mode Disabled."
+msgstr "Focus Mode Disabled."
+
+msgid "Focus Mode Enabled."
+msgstr "Focus Mode Enabled."
+
+msgid "Folder deleted."
+msgstr "Folder deleted."
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Solid"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "HTTP library not found."
+msgstr "HTTP library not found."
+
+msgid "Hidden Buttons"
+msgstr "隐藏的按钮"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon Name (No extension):"
+msgstr "Icon Name (No extension):"
+
+msgid "Icon deleted."
+msgstr "Icon deleted."
+
+msgid "Icon pack: %1"
+msgstr "Icon pack: %1"
+
+msgid "Icon saved to Iconify folder."
+msgstr "图标已保存到 Iconify 文件夹。"
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify：选择图标来源"
+
+msgid "Icons"
+msgstr "Icons"
+
+msgid "Icons already cached."
+msgstr "Icons already cached."
+
+msgid "Import"
+msgstr "导入"
+
+msgid "Import Settings & Layouts"
+msgstr "导入设置和布局"
+
+msgid "Import failed: "
+msgstr "导入失败："
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "导入此备份并替换当前布局和设置吗？"
+
+msgid "Incognito Mode Disabled."
+msgstr "Incognito Mode Disabled."
+
+msgid "Incognito Mode Enabled."
+msgstr "Incognito Mode Enabled."
+
+msgid "Invalid backup file."
+msgstr "无效的备份文件。"
+
+msgid "Last Highlight"
+msgstr "Last Highlight"
+
+msgid "Later"
+msgstr "稍后"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "布局编辑模式"
+
+msgid "Light / Warmth Mode"
+msgstr "亮度/色温模式"
+
+msgid "Load More"
+msgstr "Load More"
+
+msgid "Lock"
+msgstr "Lock"
+
+msgid "Locked"
+msgstr "Locked"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Material Design Icons"
+msgstr "Material Design Icons"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Minimal Bar"
+msgstr "Minimal Bar"
+
+msgid "New group"
+msgstr "New group"
+
+msgid "Night (8% · Warm)"
+msgstr "夜间 (8% · 暖光)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "在 settings/neo_quicksetting_backups 中未找到备份"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "No highlights yet"
+msgstr "No highlights yet"
+
+msgid "No icons found for that query."
+msgstr "No icons found for that query."
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Now Reading"
+msgstr "Now Reading"
+
+msgid "Off (0%)"
+msgstr "关闭 (0%)"
+
+msgid "Panel theme: %1"
+msgstr "Panel theme: %1"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Icons"
+
+msgid "Please assign an action to this button first."
+msgstr "Please assign an action to this button first."
+
+msgid "Quick Light Presets"
+msgstr "快捷亮度预设"
+
+msgid "Reading timer finished!"
+msgstr "Reading timer finished!"
+
+msgid "Recent"
+msgstr "Recent"
+
+msgid "Recent Books"
+msgstr "Recent Books"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Remove from group"
+msgstr "Remove from group"
+
+msgid "Save Layout"
+msgstr "Save Layout"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Save to Current Theme (Order & Icons)"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Search Iconify (English keyword)"
+msgstr "搜索 Iconify（英文关键词）"
+
+msgid "Search Online"
+msgstr "Search Online"
+
+msgid "Searching icons… Please wait."
+msgstr "Searching icons… Please wait."
+
+msgid "Segmented Vertical"
+msgstr "Segmented Vertical"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "请先选择要移除的项目。"
+
+msgid "Show shortcut next to clock"
+msgstr "在时钟旁显示快捷按钮"
+
+msgid "Single (Switchable)"
+msgstr "单滑块（可切换）"
+
+msgid "Slider Layout"
+msgstr "Slider Layout"
+
+msgid "Slider Orientation"
+msgstr "Slider Orientation"
+
+msgid "Slider View"
+msgstr "Slider View"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Spacious"
+msgstr "Spacious"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Tall"
+msgstr "Tall"
+
+msgid "This item is locked."
+msgstr "This item is locked."
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Type to filter…"
+msgstr "Type to filter…"
+
+msgid "Ungroup"
+msgstr "Ungroup"
+
+msgid "Unlock"
+msgstr "Unlock"
+
+msgid "Unlocked"
+msgstr "Unlocked"
+
+msgid "Update Now"
+msgstr "立即更新"
+
+msgid "Update failed:"
+msgstr "更新失败："
+
+msgid "Updates & About"
+msgstr "更新与关于"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Vertical Slider Style"
+msgstr "Vertical Slider Style"
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Vertical in Grid (1x3)"
+
+msgid "Warmth"
+msgstr "Warmth"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "d"
+msgstr "d"
+
+msgid "iOS Capsule"
+msgstr "iOS Capsule"
+
+msgid "is up to date!"
+msgstr "已是最新版本！"
+
+msgid "min"
+msgstr "min"
+
+msgid "pg"
+msgstr "pg"
+
+msgid "pg left"
+msgstr "pg left"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "更新成功！\n立即重启 KOReader 以应用新版本吗？"
+
+msgid "Show shortcut button"
+msgstr "显示快捷按钮"
+
+msgid "Delete this custom layout?"
+msgstr "删除此自定义布局？"
+
+msgid "Delete this style?"
+msgstr "删除此样式？"
+
+msgid "Favorite Style"
+msgstr "收藏夹样式"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Name Custom Layout"
+msgstr "命名自定义布局"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "单滑块（开关与亮度预设）"
+
+msgid "Vertical in Grid"
+msgstr "网格内纵向"
+
+msgid "All built-in styles restored."
+msgstr "所有内置样式已恢复。"
+
+msgid "Auto Day/Night Light"
+msgstr "自动日夜亮度"
+
+msgid "Auto Light Hours"
+msgstr "自动亮度时间"
+
+msgid "Day starts at "
+msgstr "白天开始于 "
+
+msgid "Delete this light preset?"
+msgstr "删除此亮度预设？"
+
+msgid "Deleted icons restored."
+msgstr "已删除的图标已恢复。"
+
+msgid "Last 7 Days"
+msgstr "最近7天"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "最多支持 6 个自定义预设。"
+
+msgid "My Preset"
+msgstr "我的预设"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Quick Settings：打开编辑模式"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Quick Settings：打开亮度预设"
+
+msgid "Night starts at "
+msgstr "夜间开始于 "
+
+msgid "Restore Deleted Icons"
+msgstr "恢复已删除的图标"
+
+msgid "Restore Hidden Styles"
+msgstr "恢复隐藏样式"
+
+msgid "Save Current"
+msgstr "保存当前亮度"
+
+msgid "Save Light Preset"
+msgstr "保存亮度预设"
+
+msgid "Alert Interval (minutes)"
+msgstr "提醒间隔（分钟）"
+
+msgid "Count Up"
+msgstr "正计时"
+
+msgid "Countdown"
+msgstr "倒计时"
+
+msgid "Countdown Duration (minutes)"
+msgstr "倒计时时长（分钟）"
+
+msgid "Enter Duration Manually (min)"
+msgstr "手动输入时长（分钟）"
+
+msgid "Enter Interval Manually (min)"
+msgstr "手动输入间隔（分钟）"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "请输入 1 到 600 分钟之间的值。"
+
+msgid "Every 15 min"
+msgstr "每 15 分钟"
+
+msgid "Every 30 min"
+msgstr "每 30 分钟"
+
+msgid "Every Hour (60 min)"
+msgstr "每小时（60分钟）"
+
+msgid "OFF"
+msgstr "关"
+
+msgid "ON"
+msgstr "开"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open a book"
+msgstr "请打开书籍"
+
+msgid "Open this book?"
+msgstr "打开这本书吗？"
+
+msgid "Reading Timer Settings"
+msgstr "阅读计时器设置"
+
+msgid "Reading time: "
+msgstr "阅读时长："
+
+msgid "Timer only runs while reading a book."
+msgstr "计时器仅在阅读书籍时运行。"
+
+msgid "Turn Timer Off"
+msgstr "关闭计时器"
+
+msgid "Turn Timer On"
+msgstr "开启计时器"
+
+msgid "Advanced Settings"
+msgstr "高级设置"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "至少需要保留 2 个方向。"
+
+msgid "Down (Inverted Portrait)"
+msgstr "向下（倒置竖屏）"
+
+msgid "Left (Inverted Landscape)"
+msgstr "向左（倒置横屏）"
+
+msgid "Right (Landscape)"
+msgstr "向右（横屏）"
+
+msgid "Screen Orientation"
+msgstr "屏幕方向"
+
+msgid "Up (Portrait)"
+msgstr "向上（竖屏）"
+
+msgid "Selected icons deleted."
+msgstr "已删除选中的图标。"
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "选中的图标将被删除。是否继续？"

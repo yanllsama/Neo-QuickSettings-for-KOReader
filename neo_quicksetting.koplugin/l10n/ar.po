@@ -1,0 +1,1236 @@
+# Neo Quick Settings (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No buttons available."
+msgstr "لا توجد أزرار متاحة."
+
+msgid "Outline"
+msgstr "مخطط"
+
+msgid "Pearls"
+msgstr "لآلئ"
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " صفحة متبقية).\n\nهل تريد إلغاءه؟"
+
+msgid " min"
+msgstr " دقيقة"
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "اختر من قائمة KOReader (وضع الالتقاط)"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "إضافة تذكير وقت مخصص (بالدقائق)"
+
+msgid "Retro Switch"
+msgstr "مفتاح كلاسيكي"
+
+msgid "Top Right"
+msgstr "أعلى اليمين"
+
+msgid "Add Custom Progress Pages"
+msgstr "إضافة صفحات تقدم مخصصة"
+
+msgid "Start"
+msgstr "ابدأ"
+
+msgid "Battery Indicator"
+msgstr "مؤشر البطارية"
+
+msgid "Goal set to chapter end: "
+msgstr "تم تعيين الهدف لنهاية الفصل: "
+
+msgid "Center"
+msgstr "الوسط"
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "تم الوصول لهدف الصفحات!\n\nهل تريد تعيين هدف جديد؟"
+
+msgid "Built-in: "
+msgstr "مدمج: "
+
+msgid "Fader"
+msgstr "متلاشي"
+
+msgid "Only available while reading a book"
+msgstr "متاح فقط أثناء قراءة كتاب"
+
+msgid "Reading Page Goal"
+msgstr "هدف صفحات القراءة"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "تم الوصول لهدف الوقت!\n\nهل تريد تعيين هدف جديد؟"
+
+msgid "Favorite: "
+msgstr "المفضلة: "
+
+msgid " minutes"
+msgstr " دقائق"
+
+msgid " min\nTime to goal: "
+msgstr " دقيقة\nالوقت للهدف: "
+
+msgid "Bottom Right"
+msgstr "أسفل اليمين"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "هدف وقت القراءة (بالدقائق)"
+
+msgid "Read time: "
+msgstr "وقت القراءة: "
+
+msgid "Cyber Bar"
+msgstr "شريط سايبر"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "End of Chapter"
+msgstr "نهاية الفصل"
+
+msgid "Dots"
+msgstr "نقاط"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "التقاط عنصر القائمة (Neo)"
+
+msgid "Read pages: "
+msgstr "الصفحات المقروءة: "
+
+msgid "Pages to goal: "
+msgstr "الصفحات للهدف: "
+
+msgid "Bottom Left"
+msgstr "أسفل اليسار"
+
+msgid "Cancel Goal"
+msgstr "إلغاء الهدف"
+
+msgid "Fluid Pill"
+msgstr "حبة سائلة"
+
+msgid "Bottom"
+msgstr "أسفل"
+
+msgid "Add Custom..."
+msgstr "إضافة مخصص..."
+
+msgid "Could not determine chapter length"
+msgstr "تعذر تحديد طول الفصل"
+
+msgid "No buttons added yet."
+msgstr "لم تتم إضافة أي أزرار بعد."
+
+msgid "Assign Icon To:"
+msgstr "تعيين أيقونة لـ:"
+
+msgid "You have an active page goal ("
+msgstr "لديك هدف صفحات نشط ("
+
+msgid "Capture cancelled."
+msgstr "تم إلغاء الالتقاط."
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "تعذر العثور على قائمة KOReader. يرجى فتح كتاب أولاً."
+
+msgid "Menu: "
+msgstr "القائمة: "
+
+msgid "Split Rail"
+msgstr "سكة مقسمة"
+
+msgid "Progress Reminders (Pages)"
+msgstr "تذكيرات التقدم (الصفحات)"
+
+msgid "Progress Reminders (Time)"
+msgstr "تذكيرات التقدم (الوقت)"
+
+msgid "Time goal started: "
+msgstr "بدأ هدف الوقت: "
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "انتقل إلى الخيار المطلوب واضغط عليه مطولاً!"
+
+msgid "Time to goal: "
+msgstr "الوقت للهدف: "
+
+msgid "Time Goal"
+msgstr "هدف الوقت"
+
+msgid "Change Goal"
+msgstr "تغيير الهدف"
+
+msgid "Top"
+msgstr "أعلى"
+
+msgid "No"
+msgstr "لا"
+
+msgid "You have an active time goal ("
+msgstr "لديك هدف وقت نشط ("
+
+msgid "Custom: "
+msgstr "مخصص: "
+
+msgid "Page Goal"
+msgstr "هدف الصفحات"
+
+msgid "Clear Custom"
+msgstr "مسح المخصص"
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " دقيقة متبقية).\n\nهل تريد إلغاءه؟"
+
+msgid "Icon applied!"
+msgstr "تم تطبيق الأيقونة!"
+
+msgid " pages"
+msgstr " صفحات"
+
+msgid "Piano Keys"
+msgstr "مفاتيح بيانو"
+
+msgid "Top Left"
+msgstr "أعلى اليسار"
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "إضافة وقت تقدم مخصص (بالدقائق)"
+
+msgid "Stepped Bars"
+msgstr "أشرطة متدرجة"
+
+msgid "Page goal started: "
+msgstr "بدأ هدف الصفحات: "
+
+msgid "Add Custom Page Reminder"
+msgstr "إضافة تذكير صفحات مخصص"
+
+msgid "Night Mode"
+msgstr "الوضع الليلي"
+
+msgid "Delete this Built-in Button"
+msgstr "حذف هذا الزر المدمج"
+
+msgid "Battery"
+msgstr "البطارية"
+
+msgid "Add / Remove"
+msgstr "إضافة / إزالة"
+
+msgid "Convert to Fixed Button"
+msgstr "تحويل إلى زر ثابت"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "إضافة SimpleUI غير موجودة أو غير نشطة."
+
+msgid "Arrange buttons"
+msgstr "ترتيب الأزرار"
+
+msgid "Progress Bar"
+msgstr "شريط التقدم"
+
+msgid "Set"
+msgstr "تعيين"
+
+msgid "Restart"
+msgstr "إعادة تشغيل"
+
+msgid "Show brightness slider"
+msgstr "إظهار شريط السطوع"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Add custom button"
+msgstr "إضافة زر مخصص"
+
+msgid "← Discard"
+msgstr "← تجاهل"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "إضافة / إدارة الأزرار المخصصة"
+
+msgid "Yes, Delete"
+msgstr "نعم، احذف"
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "تم التصدير إلى SimpleUI بنجاح!"
+
+msgid "Delete this Favorite Button"
+msgstr "حذف هذا الزر المفضل"
+
+msgid "Button Rows"
+msgstr "صفوف الأزرار"
+
+msgid "Show Min/Max Buttons"
+msgstr "إظهار أزرار الحد الأدنى/الأقصى"
+
+msgid "Icon size"
+msgstr "حجم الأيقونة"
+
+msgid "Reading Reminders"
+msgstr "تذكيرات القراءة"
+
+msgid "Icon: %1"
+msgstr "الأيقونة: %1"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Export to SimpleUI"
+msgstr "التصدير إلى SimpleUI"
+
+msgid "Streak"
+msgstr "سلسلة"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "3 (Large)"
+msgstr "3 (كبير)"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "هل أنت متأكد أنك تريد تحويل هذا الزر المخصص إلى زر ثابت؟\n\nسيتم نقله من قائمة الأزرار المخصصة إلى قائمة الأزرار الثابتة."
+
+msgid "Visible in Quick Settings"
+msgstr "مرئي في الإعدادات السريعة"
+
+msgid "Reset All Names and Icons"
+msgstr "إعادة تعيين جميع الأسماء والأيقونات"
+
+msgid "Action cleared!"
+msgstr "تم مسح الإجراء!"
+
+msgid "Restart?"
+msgstr "إعادة تشغيل؟"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Change Icon"
+msgstr "تغيير الأيقونة"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "عدد الأزرار في الصف للمفضلة"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid "(auto)"
+msgstr "(تلقائي)"
+
+msgid "Swipe to restart"
+msgstr "اسحب لإعادة التشغيل"
+
+msgid "Create New Favorite Menu"
+msgstr "إنشاء قائمة مفضلة جديدة"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "هل أنت متأكد أنك تريد حذف هذا الزر المفضل؟"
+
+msgid "Icon Manager"
+msgstr "مدير الأيقونات"
+
+msgid "Exported Action"
+msgstr "الإجراء المُصَدَّر"
+
+msgid "Favorite"
+msgstr "المفضلة"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "هل أنت متأكد أنك تريد حذف هذا الزر المدمج تمامًا؟"
+
+msgid "Action captured successfully!"
+msgstr "تم التقاط الإجراء بنجاح!"
+
+msgid "✓ Save changes"
+msgstr "✓ حفظ التغييرات"
+
+msgid "Button Appearance Options"
+msgstr "خيارات مظهر الزر"
+
+msgid "Neo Quick Settings"
+msgstr "الإعدادات السريعة Neo"
+
+msgid "FileBrowser+"
+msgstr "FileBrowser+"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Enter Button Name"
+msgstr "أدخل اسم الزر"
+
+msgid "Night"
+msgstr "ليلي"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Please restart KOReader to apply language changes"
+msgstr "يرجى إعادة تشغيل KOReader لتطبيق تغييرات اللغة"
+
+msgid "Borderless"
+msgstr "بدون حدود"
+
+msgid "Label size"
+msgstr "حجم التسمية"
+
+msgid "2 (Medium)"
+msgstr "2 (متوسط)"
+
+msgid "Toast Position"
+msgstr "موضع الإشعار"
+
+msgid "Screenshot"
+msgstr "لقطة شاشة"
+
+msgid "Action: %1"
+msgstr "الإجراء: %1"
+
+msgid "Slider Style"
+msgstr "نمط شريط التمرير"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "إجراءات النظام (نمط SimpleUI)"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Exit?"
+msgstr "خروج؟"
+
+msgid "Appearance Options"
+msgstr "خيارات المظهر"
+
+msgid "Name: "
+msgstr "الاسم: "
+
+msgid "Button removed."
+msgstr "تم إزالة الزر."
+
+msgid "Reset"
+msgstr "إعادة تعيين"
+
+msgid "Remove this button"
+msgstr "إزالة هذا الزر"
+
+msgid "Buttons Per Row"
+msgstr "عدد الأزرار في الصف"
+
+msgid "Swipe to exit"
+msgstr "اسحب للخروج"
+
+msgid "Editing Profile: "
+msgstr "تحرير الملف الشخصي: "
+
+msgid "Change Name"
+msgstr "تغيير الاسم"
+
+msgid "Notched Bar"
+msgstr "شريط مثلم"
+
+msgid "No icons found."
+msgstr "لم يتم العثور على أيقونات."
+
+msgid "Show / Hide Buttons"
+msgstr "إظهار / إخفاء الأزرار"
+
+msgid "Focus Mode"
+msgstr "وضع التركيز"
+
+msgid "Menu item not found: "
+msgstr "لم يتم العثور على عنصر القائمة: "
+
+msgid "Favorite Buttons"
+msgstr "الأزرار المفضلة"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Rename: %1"
+msgstr "إعادة تسمية: %1"
+
+msgid "Buttons"
+msgstr "أزرار"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "إضافة / إدارة الأزرار المفضلة"
+
+msgid "Action: None"
+msgstr "الإجراء: لا شيء"
+
+msgid "In Main Menu"
+msgstr "في القائمة الرئيسية"
+
+msgid "Incognito Mode"
+msgstr "وضع التصفح المتخفي"
+
+msgid "Button style"
+msgstr "نمط الزر"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "لم يتم العثور على شاشة مدعومة لوضع التركيز."
+
+msgid "Show warmth slider"
+msgstr "إظهار شريط الدفء"
+
+msgid "Power off?"
+msgstr "إيقاف التشغيل؟"
+
+msgid "Rotate"
+msgstr "تدوير"
+
+msgid "Time Reminders"
+msgstr "تذكيرات الوقت"
+
+msgid "BookFusion plugin is not installed."
+msgstr "إضافة BookFusion غير مثبتة."
+
+msgid "Swipe to start"
+msgstr "اسحب للبدء"
+
+msgid "Edit Built-in Buttons"
+msgstr "تحرير الأزرار المدمجة"
+
+msgid "Hidden"
+msgstr "مخفي"
+
+msgid "Button label"
+msgstr "تسمية الزر"
+
+msgid "1 (Small)"
+msgstr "1 (صغير)"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "تغيير الترتيب (سحب وإفلات)"
+
+msgid "Square Notched"
+msgstr "مربع مثلم"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "انتقل إلى أي قائمة في KOReader واضغط مطولاً على أي عنصر!"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Icon: "
+msgstr "الأيقونة: "
+
+msgid "Progress"
+msgstr "التقدم"
+
+msgid "Rounded square"
+msgstr "مربع دائري الحواف"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Label: %1"
+msgstr "التسمية: %1"
+
+msgid "Sleep"
+msgstr "سكون"
+
+msgid "Reboot device?"
+msgstr "إعادة تشغيل الجهاز؟"
+
+msgid "Leave empty to use action title"
+msgstr "اتركه فارغًا لاستخدام عنوان الإجراء"
+
+msgid "System Language"
+msgstr "لغة النظام"
+
+msgid "Clear action"
+msgstr "مسح الإجراء"
+
+msgid "Calendar"
+msgstr "التقويم"
+
+msgid "Sync"
+msgstr "مزامنة"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (الأيقونة: %2)"
+
+msgid "Saved!"
+msgstr "تم الحفظ!"
+
+msgid "In Book"
+msgstr "في الكتاب"
+
+msgid "Circle"
+msgstr "دائرة"
+
+msgid "Show as default tab when menu opens"
+msgstr "التبويب الافتراضي عند الفتح"
+
+msgid "Categorized (KOReader native)"
+msgstr "مصنفة (أساسي في KOReader)"
+
+msgid "Custom button"
+msgstr "زر مخصص"
+
+msgid "Page Reminders"
+msgstr "تذكيرات الصفحات"
+
+msgid "Focus Mode module could not be loaded."
+msgstr "تعذر تحميل وحدة وضع التركيز."
+
+msgid "Neo (Rounded Knob)"
+msgstr "Neo (مقبض دائري)"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Add/Remove Buttons"
+msgstr "إضافة/إزالة الأزرار"
+
+
+msgid "%d icons loaded"
+msgstr "%d icons loaded"
+
+msgid "%d new icons downloaded!"
+msgstr "%d new icons downloaded!"
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 min"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Extra Large)"
+
+msgid "5 (Huge)"
+msgstr "5 (Huge)"
+
+msgid "A new version is available!"
+msgstr "يتوفر إصدار جديد!"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Active · Tap"
+msgstr "Active · Tap"
+
+msgid "Add Button or Widget"
+msgstr "إضافة زر أو أداة"
+
+msgid "Add Icon to Slot"
+msgstr "Add Icon to Slot"
+
+msgid "All"
+msgstr "All"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already on the panel."
+msgstr "All buttons are already on the panel."
+
+msgid "All buttons are already visible."
+msgstr "جميع الأزرار مرئية بالفعل."
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Author"
+msgstr "المؤلف"
+
+msgid "Automatic update check"
+msgstr "فحص تلقائي للتحديثات"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Backup & Transfer"
+msgstr "النسخ الاحتياطي والنقل"
+
+msgid "Backup contains no valid settings."
+msgstr "لا تحتوي النسخة على إعدادات صالحة."
+
+msgid "Backup exported successfully!"
+msgstr "تم تصدير النسخة الاحتياطية بنجاح!"
+
+msgid "Backup file not found."
+msgstr "ملف النسخة الاحتياطية غير موجود."
+
+msgid "Backup imported successfully!"
+msgstr "تم استيراد النسخة الاحتياطية بنجاح!"
+
+msgid "Best Mix (Recommended)"
+msgstr "Best Mix (Recommended)"
+
+msgid "Brightness"
+msgstr "Brightness"
+
+msgid "Built-in"
+msgstr "Built-in"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "Built-in icons cannot be deleted."
+
+msgid "Built-in icons cannot be modified."
+msgstr "Built-in icons cannot be modified."
+
+msgid "Check for Updates"
+msgstr "التحقق من التحديثات"
+
+msgid "Checking for updates..."
+msgstr "جارٍ التحقق من التحديثات..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "اختر لون / تباين الأيقونة"
+
+msgid "Classic Vertical Knob"
+msgstr "Classic Vertical Knob"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Connection error. Code: "
+msgstr "Connection error. Code: "
+
+msgid "Could not check for updates:"
+msgstr "تعذر التحقق من التحديثات:"
+
+msgid "Could not create backup folder."
+msgstr "تعذر إنشاء مجلد النسخ الاحتياطي."
+
+msgid "Currently Reading"
+msgstr "Currently Reading"
+
+msgid "Custom Layout "
+msgstr "Custom Layout "
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "لوحة إعدادات سريعة قابلة للتخصيص مع أزرار وأشرطة تمرير سلسة وأدوات وأيقونات مخصصة."
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Day (65% · Neutral)"
+msgstr "نهاري (65% · محايد)"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "Delete folder and ALL icons inside?\n"
+
+msgid "Delete icon?"
+msgstr "Delete icon?"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Dissolve group"
+msgstr "Dissolve group"
+
+msgid "Downloading and installing update..."
+msgstr "جارٍ التنزيل والتثبيت..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "مزدوج (أشرطة منفصلة)"
+
+msgid "Empty"
+msgstr "Empty"
+
+msgid "Evening"
+msgstr "Evening"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "مسائي (28% · دافئ ناعم)"
+
+msgid "Ex: my_icon_name"
+msgstr "Ex: my_icon_name"
+
+msgid "Export Settings & Layouts"
+msgstr "تصدير الإعدادات والتخطيطات"
+
+msgid "Export failed: "
+msgstr "فشل التصدير: "
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Filter icons by name"
+msgstr "Filter icons by name"
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Focus Mode Disabled."
+msgstr "Focus Mode Disabled."
+
+msgid "Focus Mode Enabled."
+msgstr "Focus Mode Enabled."
+
+msgid "Folder deleted."
+msgstr "Folder deleted."
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Solid"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "HTTP library not found."
+msgstr "HTTP library not found."
+
+msgid "Hidden Buttons"
+msgstr "الأزرار المخفية"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon Name (No extension):"
+msgstr "Icon Name (No extension):"
+
+msgid "Icon deleted."
+msgstr "Icon deleted."
+
+msgid "Icon pack: %1"
+msgstr "Icon pack: %1"
+
+msgid "Icon saved to Iconify folder."
+msgstr "تم حفظ الأيقونة في مجلد Iconify."
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify: اختر مصدر الأيقونة"
+
+msgid "Icons"
+msgstr "Icons"
+
+msgid "Icons already cached."
+msgstr "Icons already cached."
+
+msgid "Import"
+msgstr "استيراد"
+
+msgid "Import Settings & Layouts"
+msgstr "استيراد الإعدادات والتخطيطات"
+
+msgid "Import failed: "
+msgstr "فشل الاستيراد: "
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "هل تريد استيراد هذه النسخة واستبدال الإعدادات الحالية؟"
+
+msgid "Incognito Mode Disabled."
+msgstr "Incognito Mode Disabled."
+
+msgid "Incognito Mode Enabled."
+msgstr "Incognito Mode Enabled."
+
+msgid "Invalid backup file."
+msgstr "ملف نسخة احتياطية غير صالح."
+
+msgid "Last Highlight"
+msgstr "Last Highlight"
+
+msgid "Later"
+msgstr "لاحقاً"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "وضع تعديل التخطيط"
+
+msgid "Light / Warmth Mode"
+msgstr "وضع الإضاءة / الدفء"
+
+msgid "Load More"
+msgstr "Load More"
+
+msgid "Lock"
+msgstr "Lock"
+
+msgid "Locked"
+msgstr "Locked"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Material Design Icons"
+msgstr "Material Design Icons"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Minimal Bar"
+msgstr "Minimal Bar"
+
+msgid "New group"
+msgstr "New group"
+
+msgid "Night (8% · Warm)"
+msgstr "ليلي (8% · دافئ)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "لم يتم العثور على نسخ احتياطية في settings/neo_quicksetting_backups"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "No highlights yet"
+msgstr "No highlights yet"
+
+msgid "No icons found for that query."
+msgstr "No icons found for that query."
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Now Reading"
+msgstr "Now Reading"
+
+msgid "Off (0%)"
+msgstr "إيقاف (0%)"
+
+msgid "Panel theme: %1"
+msgstr "Panel theme: %1"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Icons"
+
+msgid "Please assign an action to this button first."
+msgstr "Please assign an action to this button first."
+
+msgid "Quick Light Presets"
+msgstr "إعدادات الإضاءة السريعة"
+
+msgid "Reading timer finished!"
+msgstr "Reading timer finished!"
+
+msgid "Recent"
+msgstr "Recent"
+
+msgid "Recent Books"
+msgstr "Recent Books"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Remove from group"
+msgstr "Remove from group"
+
+msgid "Save Layout"
+msgstr "Save Layout"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Save to Current Theme (Order & Icons)"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Search Iconify (English keyword)"
+msgstr "البحث في Iconify (بالإنجليزية)"
+
+msgid "Search Online"
+msgstr "Search Online"
+
+msgid "Searching icons… Please wait."
+msgstr "Searching icons… Please wait."
+
+msgid "Segmented Vertical"
+msgstr "Segmented Vertical"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "حدد عنصرًا أولاً لإزالته."
+
+msgid "Show shortcut next to clock"
+msgstr "إظهار الاختصار بجانب الساعة"
+
+msgid "Single (Switchable)"
+msgstr "فردي (قابل للتبديل)"
+
+msgid "Slider Layout"
+msgstr "Slider Layout"
+
+msgid "Slider Orientation"
+msgstr "Slider Orientation"
+
+msgid "Slider View"
+msgstr "Slider View"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Spacious"
+msgstr "Spacious"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Tall"
+msgstr "Tall"
+
+msgid "This item is locked."
+msgstr "This item is locked."
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Type to filter…"
+msgstr "Type to filter…"
+
+msgid "Ungroup"
+msgstr "Ungroup"
+
+msgid "Unlock"
+msgstr "Unlock"
+
+msgid "Unlocked"
+msgstr "Unlocked"
+
+msgid "Update Now"
+msgstr "تحديث الآن"
+
+msgid "Update failed:"
+msgstr "فشل التحديث:"
+
+msgid "Updates & About"
+msgstr "التحديثات وحول"
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "Vertical Slider Style"
+msgstr "Vertical Slider Style"
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Vertical in Grid (1x3)"
+
+msgid "Warmth"
+msgstr "Warmth"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "d"
+msgstr "d"
+
+msgid "iOS Capsule"
+msgstr "iOS Capsule"
+
+msgid "is up to date!"
+msgstr "محدّث!"
+
+msgid "min"
+msgstr "min"
+
+msgid "pg"
+msgstr "pg"
+
+msgid "pg left"
+msgstr "pg left"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "تم التحديث بنجاح!\nهل تريد إعادة تشغيل KOReader الآن؟"
+
+msgid "Show shortcut button"
+msgstr "إظهار زر الاختصار"
+
+msgid "Delete this custom layout?"
+msgstr "حذف هذا التخطيط المخصص؟"
+
+msgid "Delete this style?"
+msgstr "حذف هذا النمط؟"
+
+msgid "Favorite Style"
+msgstr "نمط المفضلة"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Name Custom Layout"
+msgstr "تسمية التخطيط المخصص"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "فردي (مفتاح وإعدادات الإضاءة)"
+
+msgid "Vertical in Grid"
+msgstr "عمودي في الشبكة"
+
+msgid "All built-in styles restored."
+msgstr "تمت استعادة جميع الأنماط."
+
+msgid "Auto Day/Night Light"
+msgstr "إضاءة ليل/نهار تلقائية"
+
+msgid "Auto Light Hours"
+msgstr "ساعات الإضاءة التلقائية"
+
+msgid "Day starts at "
+msgstr "يبدأ النهار الساعة "
+
+msgid "Delete this light preset?"
+msgstr "حذف ملف الإضاءة هذا؟"
+
+msgid "Deleted icons restored."
+msgstr "تمت استعادة الأيقونات المحذوفة."
+
+msgid "Last 7 Days"
+msgstr "آخر 7 أيام"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "تم الوصول إلى الحد الأقصى 6 ملفات."
+
+msgid "My Preset"
+msgstr "ملفي"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Quick Settings: فتح وضع التعديل"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Quick Settings: فتح إعدادات الإضاءة"
+
+msgid "Night starts at "
+msgstr "يبدأ الليل الساعة "
+
+msgid "Restore Deleted Icons"
+msgstr "استعادة الأيقونات المحذوفة"
+
+msgid "Restore Hidden Styles"
+msgstr "استعادة الأنماط المخفية"
+
+msgid "Save Current"
+msgstr "حفظ الحالي"
+
+msgid "Save Light Preset"
+msgstr "حفظ ملف الإضاءة"
+
+msgid "Alert Interval (minutes)"
+msgstr "فاصل التنبيه (دقائق)"
+
+msgid "Count Up"
+msgstr "العد التصاعدي"
+
+msgid "Countdown"
+msgstr "العد التنازلي"
+
+msgid "Countdown Duration (minutes)"
+msgstr "مدة العد التنازلي (دقائق)"
+
+msgid "Enter Duration Manually (min)"
+msgstr "إدخال المدة يدوياً (دقيقة)"
+
+msgid "Enter Interval Manually (min)"
+msgstr "إدخال الفاصل يدوياً (دقيقة)"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "أدخل قيمة بين 1 و600 دقيقة."
+
+msgid "Every 15 min"
+msgstr "كل 15 دقيقة"
+
+msgid "Every 30 min"
+msgstr "كل 30 دقيقة"
+
+msgid "Every Hour (60 min)"
+msgstr "كل ساعة (60 دقيقة)"
+
+msgid "OFF"
+msgstr "إيقاف"
+
+msgid "ON"
+msgstr "تشغيل"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Open a book"
+msgstr "افتح كتاباً"
+
+msgid "Open this book?"
+msgstr "هل تريد فتح هذا الكتاب؟"
+
+msgid "Reading Timer Settings"
+msgstr "إعدادات مؤقت القراءة"
+
+msgid "Reading time: "
+msgstr "مدة القراءة: "
+
+msgid "Timer only runs while reading a book."
+msgstr "يعمل المؤقت فقط أثناء قراءة كتاب."
+
+msgid "Turn Timer Off"
+msgstr "إيقاف المؤقت"
+
+msgid "Turn Timer On"
+msgstr "تشغيل المؤقت"
+
+msgid "Advanced Settings"
+msgstr "إعدادات متقدمة"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "يجب إبقاء اتجاهين على الأقل مفعلين."
+
+msgid "Down (Inverted Portrait)"
+msgstr "أسفل (عمودي مقلوب)"
+
+msgid "Left (Inverted Landscape)"
+msgstr "يسار (أفقي مقلوب)"
+
+msgid "Right (Landscape)"
+msgstr "يمين (أفقي)"
+
+msgid "Screen Orientation"
+msgstr "اتجاه الشاشة"
+
+msgid "Up (Portrait)"
+msgstr "أعلى (عمودي)"
+
+msgid "Selected icons deleted."
+msgstr "تم حذف الأيقونات المحددة."
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "سيتم حذف الأيقونات المحددة. هل تريد المتابعة؟"

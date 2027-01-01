@@ -1,0 +1,1236 @@
+# Neo Quick Settings (ru)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No buttons available."
+msgstr "Нет доступных кнопок."
+
+msgid "Outline"
+msgstr "Контур"
+
+msgid "Pearls"
+msgstr "Жемчужины"
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " страниц).\n\nХотите отменить?"
+
+msgid " min"
+msgstr " мин"
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "Выберите из меню KOReader (Режим захвата)"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "Добавить пользовательское напоминание по времени (в минутах)"
+
+msgid "Retro Switch"
+msgstr "Ретро переключатель"
+
+msgid "Top Right"
+msgstr "Вверху справа"
+
+msgid "Add Custom Progress Pages"
+msgstr "Добавить пользовательские страницы прогресса"
+
+msgid "Start"
+msgstr "Старт"
+
+msgid "Battery Indicator"
+msgstr "Индикатор батареи"
+
+msgid "Goal set to chapter end: "
+msgstr "Цель установлена на конец главы: "
+
+msgid "Center"
+msgstr "По центру"
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "Цель по страницам достигнута!\n\nХотите установить новую цель?"
+
+msgid "Built-in: "
+msgstr "Встроенные: "
+
+msgid "Fader"
+msgstr "Фейдер"
+
+msgid "Only available while reading a book"
+msgstr "Доступно только при чтении книги"
+
+msgid "Reading Page Goal"
+msgstr "Цель чтения (страницы)"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "Цель по времени достигнута!\n\nХотите установить новую цель?"
+
+msgid "Favorite: "
+msgstr "Избранное: "
+
+msgid " minutes"
+msgstr " минут"
+
+msgid " min\nTime to goal: "
+msgstr " мин\nВремени до цели: "
+
+msgid "Bottom Right"
+msgstr "Внизу справа"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "Цель времени чтения (в минутах)"
+
+msgid "Read time: "
+msgstr "Время чтения: "
+
+msgid "Cyber Bar"
+msgstr "Кибер-бар"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "End of Chapter"
+msgstr "Конец главы"
+
+msgid "Dots"
+msgstr "Точки"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "Захват элемента меню (Neo)"
+
+msgid "Read pages: "
+msgstr "Прочитано страниц: "
+
+msgid "Pages to goal: "
+msgstr "Страниц до цели: "
+
+msgid "Bottom Left"
+msgstr "Внизу слева"
+
+msgid "Cancel Goal"
+msgstr "Отменить цель"
+
+msgid "Fluid Pill"
+msgstr "Плавающая капсула"
+
+msgid "Bottom"
+msgstr "Внизу"
+
+msgid "Add Custom..."
+msgstr "Добавить пользовательскую..."
+
+msgid "Could not determine chapter length"
+msgstr "Не удалось определить длину главы"
+
+msgid "No buttons added yet."
+msgstr "Кнопки пока не добавлены."
+
+msgid "Assign Icon To:"
+msgstr "Назначить значок для:"
+
+msgid "You have an active page goal ("
+msgstr "У вас активна цель по страницам ("
+
+msgid "Capture cancelled."
+msgstr "Захват отменен."
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "Не удалось найти меню KOReader. Пожалуйста, сначала откройте книгу."
+
+msgid "Menu: "
+msgstr "Меню: "
+
+msgid "Split Rail"
+msgstr "Раздельная полоса"
+
+msgid "Progress Reminders (Pages)"
+msgstr "Напоминания о прогрессе (страницы)"
+
+msgid "Progress Reminders (Time)"
+msgstr "Напоминания о прогрессе (время)"
+
+msgid "Time goal started: "
+msgstr "Цель по времени начата: "
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "Перейдите к нужному параметру и нажмите и удерживайте его!"
+
+msgid "Time to goal: "
+msgstr "Времени до цели: "
+
+msgid "Time Goal"
+msgstr "Цель по времени"
+
+msgid "Change Goal"
+msgstr "Изменить цель"
+
+msgid "Top"
+msgstr "Вверху"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "You have an active time goal ("
+msgstr "У вас активна цель по времени ("
+
+msgid "Custom: "
+msgstr "Пользовательские: "
+
+msgid "Page Goal"
+msgstr "Цель по страницам"
+
+msgid "Clear Custom"
+msgstr "Очистить пользовательские"
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " мин).\n\nХотите отменить?"
+
+msgid "Icon applied!"
+msgstr "Значок применен!"
+
+msgid " pages"
+msgstr " страниц"
+
+msgid "Piano Keys"
+msgstr "Клавиши пианино"
+
+msgid "Top Left"
+msgstr "Вверху слева"
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "Добавить пользовательское время прогресса (в минутах)"
+
+msgid "Stepped Bars"
+msgstr "Ступенчатые полосы"
+
+msgid "Page goal started: "
+msgstr "Цель по страницам начата: "
+
+msgid "Add Custom Page Reminder"
+msgstr "Добавить пользовательское напоминание по страницам"
+
+msgid "Night Mode"
+msgstr "Ночной режим"
+
+msgid "Delete this Built-in Button"
+msgstr "Удалить эту встроенную кнопку"
+
+msgid "Battery"
+msgstr "Батарея"
+
+msgid "Add / Remove"
+msgstr "Добавить / Удалить"
+
+msgid "Convert to Fixed Button"
+msgstr "Преобразовать в фиксированную кнопку"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "Плагин SimpleUI не найден или не активен."
+
+msgid "Arrange buttons"
+msgstr "Упорядочить кнопки"
+
+msgid "Progress Bar"
+msgstr "Индикатор прогресса"
+
+msgid "Set"
+msgstr "Установить"
+
+msgid "Restart"
+msgstr "Перезапустить"
+
+msgid "Show brightness slider"
+msgstr "Показывать ползунок яркости"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Add custom button"
+msgstr "Добавить пользовательскую кнопку"
+
+msgid "← Discard"
+msgstr "← Отменить"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "Добавить / Управление пользовательскими кнопками"
+
+msgid "Yes, Delete"
+msgstr "Да, удалить"
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "Успешно экспортировано в SimpleUI!"
+
+msgid "Delete this Favorite Button"
+msgstr "Удалить эту кнопку избранного"
+
+msgid "Button Rows"
+msgstr "Ряды кнопок"
+
+msgid "Show Min/Max Buttons"
+msgstr "Показывать кнопки мин/макс"
+
+msgid "Icon size"
+msgstr "Размер значка"
+
+msgid "Reading Reminders"
+msgstr "Напоминания о чтении"
+
+msgid "Icon: %1"
+msgstr "Значок: %1"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Export to SimpleUI"
+msgstr "Экспорт в SimpleUI"
+
+msgid "Streak"
+msgstr "Серия"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "3 (Large)"
+msgstr "3 (Крупный)"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "Вы уверены, что хотите преобразовать эту пользовательскую кнопку в фиксированную?\n\nОна будет перемещена из меню пользовательских кнопок в список фиксированных."
+
+msgid "Visible in Quick Settings"
+msgstr "Видима в быстрых настройках"
+
+msgid "Reset All Names and Icons"
+msgstr "Сбросить все названия и значки"
+
+msgid "Action cleared!"
+msgstr "Действие очищено!"
+
+msgid "Restart?"
+msgstr "Перезапустить?"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Change Icon"
+msgstr "Изменить значок"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "Кнопок в ряду для избранного"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "(auto)"
+msgstr "(авто)"
+
+msgid "Swipe to restart"
+msgstr "Проведите для перезапуска"
+
+msgid "Create New Favorite Menu"
+msgstr "Создать новое меню избранного"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "Вы уверены, что хотите удалить эту кнопку избранного?"
+
+msgid "Icon Manager"
+msgstr "Менеджер значков"
+
+msgid "Exported Action"
+msgstr "Экспортированное действие"
+
+msgid "Favorite"
+msgstr "Избранное"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "Вы уверены, что хотите полностью удалить эту встроенную кнопку?"
+
+msgid "Action captured successfully!"
+msgstr "Действие успешно захвачено!"
+
+msgid "✓ Save changes"
+msgstr "✓ Сохранить изменения"
+
+msgid "Button Appearance Options"
+msgstr "Параметры внешнего вида кнопок"
+
+msgid "Neo Quick Settings"
+msgstr "Быстрые настройки Neo"
+
+msgid "FileBrowser+"
+msgstr "FileBrowser+"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Enter Button Name"
+msgstr "Введите название кнопки"
+
+msgid "Night"
+msgstr "Ночь"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Please restart KOReader to apply language changes"
+msgstr "Пожалуйста, перезапустите KOReader, чтобы применить изменения языка"
+
+msgid "Borderless"
+msgstr "Без рамок"
+
+msgid "Label size"
+msgstr "Размер метки"
+
+msgid "2 (Medium)"
+msgstr "2 (Средний)"
+
+msgid "Toast Position"
+msgstr "Позиция уведомлений"
+
+msgid "Screenshot"
+msgstr "Скриншот"
+
+msgid "Action: %1"
+msgstr "Действие: %1"
+
+msgid "Slider Style"
+msgstr "Стиль ползунка"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "Системные действия (в стиле SimpleUI)"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Exit?"
+msgstr "Выйти?"
+
+msgid "Appearance Options"
+msgstr "Параметры внешнего вида"
+
+msgid "Name: "
+msgstr "Название: "
+
+msgid "Button removed."
+msgstr "Кнопка удалена."
+
+msgid "Reset"
+msgstr "Сброс"
+
+msgid "Remove this button"
+msgstr "Удалить эту кнопку"
+
+msgid "Buttons Per Row"
+msgstr "Кнопок в ряду"
+
+msgid "Swipe to exit"
+msgstr "Проведите для выхода"
+
+msgid "Editing Profile: "
+msgstr "Редактирование профиля: "
+
+msgid "Change Name"
+msgstr "Изменить название"
+
+msgid "Notched Bar"
+msgstr "Полоса с выемками"
+
+msgid "No icons found."
+msgstr "Значки не найдены."
+
+msgid "Show / Hide Buttons"
+msgstr "Показать / скрыть кнопки"
+
+msgid "Focus Mode"
+msgstr "Режим фокуса"
+
+msgid "Menu item not found: "
+msgstr "Элемент меню не найден: "
+
+msgid "Favorite Buttons"
+msgstr "Кнопки избранного"
+
+msgid "Custom"
+msgstr "Пользовательские"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Rename: %1"
+msgstr "Переименовать: %1"
+
+msgid "Buttons"
+msgstr "Кнопки"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "Добавить / Управление кнопками избранного"
+
+msgid "Action: None"
+msgstr "Действие: Нет"
+
+msgid "In Main Menu"
+msgstr "В главном меню"
+
+msgid "Incognito Mode"
+msgstr "Режим инкогнито"
+
+msgid "Button style"
+msgstr "Стиль кнопок"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "Для режима фокуса не найден поддерживаемый экран."
+
+msgid "Show warmth slider"
+msgstr "Показывать ползунок теплоты"
+
+msgid "Power off?"
+msgstr "Выключить?"
+
+msgid "Rotate"
+msgstr "Повернуть"
+
+msgid "Time Reminders"
+msgstr "Напоминания по времени"
+
+msgid "BookFusion plugin is not installed."
+msgstr "Плагин BookFusion не установлен."
+
+msgid "Swipe to start"
+msgstr "Проведите для запуска"
+
+msgid "Edit Built-in Buttons"
+msgstr "Изменить встроенные кнопки"
+
+msgid "Hidden"
+msgstr "Скрыто"
+
+msgid "Button label"
+msgstr "Метка кнопки"
+
+msgid "1 (Small)"
+msgstr "1 (Мелкий)"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "Изменить порядок (перетаскивание)"
+
+msgid "Square Notched"
+msgstr "Квадратная с выемками"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "Перейдите в любое меню KOReader и НАЖМИТЕ И УДЕРЖИВАЙТЕ элемент!"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Icon: "
+msgstr "Значок: "
+
+msgid "Progress"
+msgstr "Прогресс"
+
+msgid "Rounded square"
+msgstr "Скругленный квадрат"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Label: %1"
+msgstr "Метка: %1"
+
+msgid "Sleep"
+msgstr "Спящий режим"
+
+msgid "Reboot device?"
+msgstr "Перезагрузить устройство?"
+
+msgid "Leave empty to use action title"
+msgstr "Оставьте пустым для использования названия действия"
+
+msgid "System Language"
+msgstr "Язык системы"
+
+msgid "Clear action"
+msgstr "Очистить действие"
+
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "Sync"
+msgstr "Синхронизация"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (Значок: %2)"
+
+msgid "Saved!"
+msgstr "Сохранено!"
+
+msgid "In Book"
+msgstr "В книге"
+
+msgid "Circle"
+msgstr "Круг"
+
+msgid "Show as default tab when menu opens"
+msgstr "Вкладка по умолчанию при открытии"
+
+msgid "Categorized (KOReader native)"
+msgstr "По категориям (родное KOReader)"
+
+msgid "Custom button"
+msgstr "Пользовательская кнопка"
+
+msgid "Page Reminders"
+msgstr "Напоминания по страницам"
+
+msgid "Focus Mode module could not be loaded."
+msgstr "Не удалось загрузить модуль режима фокуса."
+
+msgid "Neo (Rounded Knob)"
+msgstr "Neo (Скругленная кнопка)"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Add/Remove Buttons"
+msgstr "Добавить/Удалить кнопки"
+
+
+msgid "%d icons loaded"
+msgstr "%d icons loaded"
+
+msgid "%d new icons downloaded!"
+msgstr "%d new icons downloaded!"
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 min"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Extra Large)"
+
+msgid "5 (Huge)"
+msgstr "5 (Huge)"
+
+msgid "A new version is available!"
+msgstr "Доступна новая версия!"
+
+msgid "About"
+msgstr "О плагине"
+
+msgid "Active · Tap"
+msgstr "Active · Tap"
+
+msgid "Add Button or Widget"
+msgstr "Добавить кнопку или виджет"
+
+msgid "Add Icon to Slot"
+msgstr "Add Icon to Slot"
+
+msgid "All"
+msgstr "All"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already on the panel."
+msgstr "All buttons are already on the panel."
+
+msgid "All buttons are already visible."
+msgstr "Все кнопки уже видны."
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Automatic update check"
+msgstr "Автопроверка обновлений"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Backup & Transfer"
+msgstr "Резервная копия и перенос"
+
+msgid "Backup contains no valid settings."
+msgstr "Копия не содержит допустимых настроек."
+
+msgid "Backup exported successfully!"
+msgstr "Резервная копия успешно экспортирована!"
+
+msgid "Backup file not found."
+msgstr "Файл резервной копии не найден."
+
+msgid "Backup imported successfully!"
+msgstr "Резервная копия успешно импортирована!"
+
+msgid "Best Mix (Recommended)"
+msgstr "Best Mix (Recommended)"
+
+msgid "Brightness"
+msgstr "Brightness"
+
+msgid "Built-in"
+msgstr "Built-in"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "Built-in icons cannot be deleted."
+
+msgid "Built-in icons cannot be modified."
+msgstr "Built-in icons cannot be modified."
+
+msgid "Check for Updates"
+msgstr "Проверить обновления"
+
+msgid "Checking for updates..."
+msgstr "Проверка обновлений..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "Выберите цвет / контраст значка"
+
+msgid "Classic Vertical Knob"
+msgstr "Classic Vertical Knob"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Connection error. Code: "
+msgstr "Connection error. Code: "
+
+msgid "Could not check for updates:"
+msgstr "Не удалось проверить обновления:"
+
+msgid "Could not create backup folder."
+msgstr "Не удалось создать папку резервных копий."
+
+msgid "Currently Reading"
+msgstr "Currently Reading"
+
+msgid "Custom Layout "
+msgstr "Custom Layout "
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "Настраиваемая панель быстрых настроек с кнопками, плавными ползунками, виджетами и значками."
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Day (65% · Neutral)"
+msgstr "День (65% · Нейтральный)"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "Delete folder and ALL icons inside?\n"
+
+msgid "Delete icon?"
+msgstr "Delete icon?"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Dissolve group"
+msgstr "Dissolve group"
+
+msgid "Downloading and installing update..."
+msgstr "Загрузка и установка обновления..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "Двойной (отдельные ползунки)"
+
+msgid "Empty"
+msgstr "Empty"
+
+msgid "Evening"
+msgstr "Evening"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "Вечер (28% · Мягкий)"
+
+msgid "Ex: my_icon_name"
+msgstr "Ex: my_icon_name"
+
+msgid "Export Settings & Layouts"
+msgstr "Экспорт настроек и макетов"
+
+msgid "Export failed: "
+msgstr "Ошибка экспорта: "
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Filter icons by name"
+msgstr "Filter icons by name"
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Focus Mode Disabled."
+msgstr "Focus Mode Disabled."
+
+msgid "Focus Mode Enabled."
+msgstr "Focus Mode Enabled."
+
+msgid "Folder deleted."
+msgstr "Folder deleted."
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Solid"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "HTTP library not found."
+msgstr "HTTP library not found."
+
+msgid "Hidden Buttons"
+msgstr "Скрытые кнопки"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon Name (No extension):"
+msgstr "Icon Name (No extension):"
+
+msgid "Icon deleted."
+msgstr "Icon deleted."
+
+msgid "Icon pack: %1"
+msgstr "Icon pack: %1"
+
+msgid "Icon saved to Iconify folder."
+msgstr "Значок сохранён в папку Iconify."
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify: Выбрать источник"
+
+msgid "Icons"
+msgstr "Icons"
+
+msgid "Icons already cached."
+msgstr "Icons already cached."
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid "Import Settings & Layouts"
+msgstr "Импорт настроек и макетов"
+
+msgid "Import failed: "
+msgstr "Ошибка импорта: "
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "Импортировать эту копию и заменить текущие настройки?"
+
+msgid "Incognito Mode Disabled."
+msgstr "Incognito Mode Disabled."
+
+msgid "Incognito Mode Enabled."
+msgstr "Incognito Mode Enabled."
+
+msgid "Invalid backup file."
+msgstr "Неверный файл резервной копии."
+
+msgid "Last Highlight"
+msgstr "Last Highlight"
+
+msgid "Later"
+msgstr "Позже"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "Режим редактирования макета"
+
+msgid "Light / Warmth Mode"
+msgstr "Режим света / теплоты"
+
+msgid "Load More"
+msgstr "Load More"
+
+msgid "Lock"
+msgstr "Lock"
+
+msgid "Locked"
+msgstr "Locked"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Material Design Icons"
+msgstr "Material Design Icons"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Minimal Bar"
+msgstr "Minimal Bar"
+
+msgid "New group"
+msgstr "New group"
+
+msgid "Night (8% · Warm)"
+msgstr "Ночь (8% · Тёплый)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "Резервные копии не найдены в settings/neo_quicksetting_backups"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "No highlights yet"
+msgstr "No highlights yet"
+
+msgid "No icons found for that query."
+msgstr "No icons found for that query."
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Now Reading"
+msgstr "Now Reading"
+
+msgid "Off (0%)"
+msgstr "Выкл. (0%)"
+
+msgid "Panel theme: %1"
+msgstr "Panel theme: %1"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Icons"
+
+msgid "Please assign an action to this button first."
+msgstr "Please assign an action to this button first."
+
+msgid "Quick Light Presets"
+msgstr "Быстрые профили подсветки"
+
+msgid "Reading timer finished!"
+msgstr "Reading timer finished!"
+
+msgid "Recent"
+msgstr "Recent"
+
+msgid "Recent Books"
+msgstr "Recent Books"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Remove from group"
+msgstr "Remove from group"
+
+msgid "Save Layout"
+msgstr "Save Layout"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Save to Current Theme (Order & Icons)"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Search Iconify (English keyword)"
+msgstr "Поиск в Iconify (на английском)"
+
+msgid "Search Online"
+msgstr "Search Online"
+
+msgid "Searching icons… Please wait."
+msgstr "Searching icons… Please wait."
+
+msgid "Segmented Vertical"
+msgstr "Segmented Vertical"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "Сначала выберите элемент для удаления."
+
+msgid "Show shortcut next to clock"
+msgstr "Показать ярлык рядом с часами"
+
+msgid "Single (Switchable)"
+msgstr "Одинарный (переключаемый)"
+
+msgid "Slider Layout"
+msgstr "Slider Layout"
+
+msgid "Slider Orientation"
+msgstr "Slider Orientation"
+
+msgid "Slider View"
+msgstr "Slider View"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Spacious"
+msgstr "Spacious"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Tall"
+msgstr "Tall"
+
+msgid "This item is locked."
+msgstr "This item is locked."
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Type to filter…"
+msgstr "Type to filter…"
+
+msgid "Ungroup"
+msgstr "Ungroup"
+
+msgid "Unlock"
+msgstr "Unlock"
+
+msgid "Unlocked"
+msgstr "Unlocked"
+
+msgid "Update Now"
+msgstr "Обновить сейчас"
+
+msgid "Update failed:"
+msgstr "Ошибка обновления:"
+
+msgid "Updates & About"
+msgstr "Обновления и О плагине"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Vertical Slider Style"
+msgstr "Vertical Slider Style"
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Vertical in Grid (1x3)"
+
+msgid "Warmth"
+msgstr "Warmth"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "d"
+msgstr "d"
+
+msgid "iOS Capsule"
+msgstr "iOS Capsule"
+
+msgid "is up to date!"
+msgstr "актуальна!"
+
+msgid "min"
+msgstr "min"
+
+msgid "pg"
+msgstr "pg"
+
+msgid "pg left"
+msgstr "pg left"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "успешно обновлено!\nПерезапустить KOReader сейчас?"
+
+msgid "Show shortcut button"
+msgstr "Показать кнопку ярлыка"
+
+msgid "Delete this custom layout?"
+msgstr "Удалить этот макет?"
+
+msgid "Delete this style?"
+msgstr "Удалить этот стиль?"
+
+msgid "Favorite Style"
+msgstr "Стиль избранного"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Name Custom Layout"
+msgstr "Назвать пользовательский макет"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "Одинарный (переключатель и профили)"
+
+msgid "Vertical in Grid"
+msgstr "Вертикально в сетке"
+
+msgid "All built-in styles restored."
+msgstr "Все стили восстановлены."
+
+msgid "Auto Day/Night Light"
+msgstr "Авто свет День/Ночь"
+
+msgid "Auto Light Hours"
+msgstr "Часы автосвета"
+
+msgid "Day starts at "
+msgstr "День начинается в "
+
+msgid "Delete this light preset?"
+msgstr "Удалить этот профиль?"
+
+msgid "Deleted icons restored."
+msgstr "Удалённые значки восстановлены."
+
+msgid "Last 7 Days"
+msgstr "Последние 7 дней"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "Максимум 6 пользовательских профилей."
+
+msgid "My Preset"
+msgstr "Мой профиль"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Quick Settings: Режим редактирования"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Quick Settings: Открыть профили света"
+
+msgid "Night starts at "
+msgstr "Ночь начинается в "
+
+msgid "Restore Deleted Icons"
+msgstr "Восстановить удалённые значки"
+
+msgid "Restore Hidden Styles"
+msgstr "Восстановить скрытые стили"
+
+msgid "Save Current"
+msgstr "Сохранить текущее"
+
+msgid "Save Light Preset"
+msgstr "Сохранить профиль"
+
+msgid "Alert Interval (minutes)"
+msgstr "Интервал оповещения (мин)"
+
+msgid "Count Up"
+msgstr "Секундомер"
+
+msgid "Countdown"
+msgstr "Обратный отсчёт"
+
+msgid "Countdown Duration (minutes)"
+msgstr "Длительность отсчёта (мин)"
+
+msgid "Enter Duration Manually (min)"
+msgstr "Ввести вручную (мин)"
+
+msgid "Enter Interval Manually (min)"
+msgstr "Интервал вручную (мин)"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "Введите значение от 1 до 600 минут."
+
+msgid "Every 15 min"
+msgstr "Каждые 15 мин"
+
+msgid "Every 30 min"
+msgstr "Каждые 30 мин"
+
+msgid "Every Hour (60 min)"
+msgstr "Каждый час (60 мин)"
+
+msgid "OFF"
+msgstr "ВЫКЛ"
+
+msgid "ON"
+msgstr "ВКЛ"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Open a book"
+msgstr "Откройте книгу"
+
+msgid "Open this book?"
+msgstr "Открыть эту книгу?"
+
+msgid "Reading Timer Settings"
+msgstr "Настройки таймера чтения"
+
+msgid "Reading time: "
+msgstr "Время чтения: "
+
+msgid "Timer only runs while reading a book."
+msgstr "Таймер работает только при чтении книги."
+
+msgid "Turn Timer Off"
+msgstr "Выключить таймер"
+
+msgid "Turn Timer On"
+msgstr "Включить таймер"
+
+msgid "Advanced Settings"
+msgstr "Расширенные настройки"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "Должны быть включены минимум 2 ориентации."
+
+msgid "Down (Inverted Portrait)"
+msgstr "Вниз (Перевёрнутый)"
+
+msgid "Left (Inverted Landscape)"
+msgstr "Влево (Перевёрнутый альбомный)"
+
+msgid "Right (Landscape)"
+msgstr "Вправо (Альбомный)"
+
+msgid "Screen Orientation"
+msgstr "Ориентация экрана"
+
+msgid "Up (Portrait)"
+msgstr "Вверх (Портрет)"
+
+msgid "Selected icons deleted."
+msgstr "Выбранные значки удалены."
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "Выбранные значки будут удалены. Продолжить?"

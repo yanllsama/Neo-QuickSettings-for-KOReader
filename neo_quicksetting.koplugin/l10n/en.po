@@ -1,0 +1,1662 @@
+# Neo Quick Settings (en)
+msgid ""
+msgstr ""
+"Project-Id-Version: neo_quicksetting\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Rounded square"
+msgstr "Rounded square"
+
+msgid "Tabler"
+msgstr "Tabler"
+
+msgid "Show as default tab when menu opens"
+msgstr "Show as default tab when menu opens"
+
+msgid "FontAwesome Solid"
+msgstr "FontAwesome Solid"
+
+msgid "Search icon (English word)"
+msgstr "Search icon (English word)"
+
+msgid "Go to page"
+msgstr "Go to page"
+
+msgid "Calendar"
+msgstr "Calendar"
+
+msgid "Tap and hold any book or folder in your library to reveal details."
+msgstr "Tap and hold any book or folder in your library to reveal details."
+
+msgid "Restart?"
+msgstr "Restart?"
+
+msgid "Leave empty to use action title"
+msgstr "Leave empty to use action title"
+
+msgid "Library View"
+msgstr "Library View"
+
+msgid "Temporary search folder cleared!"
+msgstr "Temporary search folder cleared!"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "What's New"
+msgstr "What's New"
+
+msgid "Sleep"
+msgstr "Sleep"
+
+msgid "Icon: %1"
+msgstr "Icon: %1"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Turn on Neo mode to strip KOReader down to its bare essentials.\n\nRemove visual clutter for a focused, distraction-free reading experience. Exit at anytime from Settings."
+msgstr "Turn on Neo mode to strip KOReader down to its bare essentials.\n\nRemove visual clutter for a focused, distraction-free reading experience. Exit at anytime from Settings."
+
+msgid "Night"
+msgstr "Night"
+
+msgid "Go"
+msgstr "Go"
+
+msgid "Delete this Built-in Button"
+msgstr "Delete this Built-in Button"
+
+msgid "Searching and downloading icons... Please wait."
+msgstr "Searching and downloading icons... Please wait."
+
+msgid "Neo icon - white background"
+msgstr "Neo icon - white background"
+
+msgid "Exported Action"
+msgstr "Exported Action"
+
+msgid "Context Menu"
+msgstr "Context Menu"
+
+msgid "Dark / Solid (Mixed)"
+msgstr "Dark / Solid (Mixed)"
+
+msgid "Centered Pages"
+msgstr "Centered Pages"
+
+msgid "Set"
+msgstr "Set"
+
+msgid "Action cleared!"
+msgstr "Action cleared!"
+
+msgid "Pages and %"
+msgstr "Pages and %"
+
+msgid "Skip"
+msgstr "Skip"
+
+msgid "Power off?"
+msgstr "Power off?"
+
+msgid "Page Browser"
+msgstr "Page Browser"
+
+msgid "The place for all your books %1"
+msgstr "The place for all your books %1"
+
+msgid "List - detailed titles and metadata"
+msgstr "List - detailed titles and metadata"
+
+msgid "A simple tab-based bar at the bottom of your library.\nFully customizable to make it your own"
+msgstr "A simple tab-based bar at the bottom of your library.\nFully customizable to make it your own"
+
+msgid "Button label"
+msgstr "Button label"
+
+msgid "Move"
+msgstr "Move"
+
+msgid "Swipe up from the bottom while reading to open the Page Browser.\n\nSkim through pages or skip chapters, browse the table of contents, manage bookmarks, adjust fonts and more."
+msgstr "Swipe up from the bottom while reading to open the Page Browser.\n\nSkim through pages or skip chapters, browse the table of contents, manage bookmarks, adjust fonts and more."
+
+msgid "All settings in one unified tab.\nCheck for and install Neo UI updates directly from your e-reader."
+msgstr "All settings in one unified tab.\nCheck for and install Neo UI updates directly from your e-reader."
+
+msgid "Successfully exported to SimpleUI!"
+msgstr "Successfully exported to SimpleUI!"
+
+msgid "Exit"
+msgstr "Exit"
+
+msgid "Add custom button"
+msgstr "Add custom button"
+
+msgid "Lucide"
+msgstr "Lucide"
+
+msgid "Progress"
+msgstr "Progress"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "Add / Manage Custom Buttons"
+msgstr "Add / Manage Custom Buttons"
+
+msgid "FileBrowser+"
+msgstr "FileBrowser+"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "Neo Quick Settings"
+msgstr "Neo Quick Settings"
+
+msgid "Reader"
+msgstr "Reader"
+
+msgid "Neo Mode"
+msgstr "Neo Mode"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "2 (Medium)"
+msgstr "2 (Medium)"
+
+msgid "Label size"
+msgstr "Label size"
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Quick Settings"
+msgstr "Quick Settings"
+
+msgid "Choose a different folder"
+msgstr "Choose a different folder"
+
+msgid "Rotate"
+msgstr "Rotate"
+
+msgid "Choose a preset for your reading progress bar."
+msgstr "Choose a preset for your reading progress bar."
+
+msgid "Battery"
+msgstr "Battery"
+
+msgid "Saved!"
+msgstr "Saved!"
+
+msgid "Are you sure you want to delete this favorite button?"
+msgstr "Are you sure you want to delete this favorite button?"
+
+msgid "OPDS"
+msgstr "OPDS"
+
+msgid "Rename: %1"
+msgstr "Rename: %1"
+
+msgid "BookFusion plugin is not installed."
+msgstr "BookFusion plugin is not installed."
+
+msgid "Clear action"
+msgstr "Clear action"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Welcome to Neo UI"
+msgstr "Welcome to Neo UI"
+
+msgid "%1 (Icon: %2)"
+msgstr "%1 (Icon: %2)"
+
+msgid "Label: %1"
+msgstr "Label: %1"
+
+msgid "Night Mode"
+msgstr "Night Mode"
+
+msgid "Screenshot saved to:"
+msgstr "Screenshot saved to:"
+
+msgid "Favorite Buttons"
+msgstr "Favorite Buttons"
+
+msgid "Browse your entire library organized by author or series.\nAccess these views anytime from the navigation bar."
+msgstr "Browse your entire library organized by author or series.\nAccess these views anytime from the navigation bar."
+
+msgid "Select icon"
+msgstr "Select icon"
+
+msgid "Remove this button"
+msgstr "Remove this button"
+
+msgid "Chapter Time + %"
+msgstr "Chapter Time + %"
+
+msgid "Focus mode control is available in the quicksettings plugin build."
+msgstr "Focus mode control is available in the quicksettings plugin build."
+
+msgid "KOSync"
+msgstr "KOSync"
+
+msgid "Add / Manage Favorite Buttons"
+msgstr "Add / Manage Favorite Buttons"
+
+msgid "1 (Small)"
+msgstr "1 (Small)"
+
+msgid "Hidden"
+msgstr "Hidden"
+
+msgid "SimpleUI plugin not found or not active."
+msgstr "SimpleUI plugin not found or not active."
+
+msgid "Button Appearance Options"
+msgstr "Button Appearance Options"
+
+msgid "No search results found."
+msgstr "No search results found."
+
+msgid "3 (Large)"
+msgstr "3 (Large)"
+
+msgid "A minimal, clean, and simple interface for your e-reader.\n\nSwipe or tap Next to continue."
+msgstr "A minimal, clean, and simple interface for your e-reader.\n\nSwipe or tap Next to continue."
+
+msgid "Prev"
+msgstr "Prev"
+
+msgid "Phosphor"
+msgstr "Phosphor"
+
+msgid "Icons already exist or could not be downloaded."
+msgstr "Icons already exist or could not be downloaded."
+
+msgid "The best interface is the one you forget is there.\nNow go get lost in a good book."
+msgstr "The best interface is the one you forget is there.\nNow go get lost in a good book."
+
+msgid "LocalSend"
+msgstr "LocalSend"
+
+msgid "Icon Search Source"
+msgstr "Icon Search Source"
+
+msgid "Mosaic - large cover thumbnails"
+msgstr "Mosaic - large cover thumbnails"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Button style"
+msgstr "Button style"
+
+msgid "Later"
+msgstr "Later"
+
+msgid "Get Started"
+msgstr "Get Started"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Icon saved and applied."
+msgstr "Icon saved and applied."
+
+msgid "Button removed."
+msgstr "Button removed."
+
+msgid "Neo UI defaults"
+msgstr "Neo UI defaults"
+
+msgid "Create this folder and use as home"
+msgstr "Create this folder and use as home"
+
+msgid "Swipe down to reach quick settings like brightness, Wi-Fi, night mode, neo mode and more."
+msgstr "Swipe down to reach quick settings like brightness, Wi-Fi, night mode, neo mode and more."
+
+msgid "File Browser"
+msgstr "File Browser"
+
+msgid "Boxicons Solid"
+msgstr "Boxicons Solid"
+
+msgid "No icons found."
+msgstr "No icons found."
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Hidden   (tap to show)"
+msgstr "Hidden   (tap to show)"
+
+msgid "Collections"
+msgstr "Collections"
+
+msgid "?? Search on WEB"
+msgstr "?? Search on WEB"
+
+msgid "Sleep Screen"
+msgstr "Sleep Screen"
+
+msgid "BookFusion"
+msgstr "BookFusion"
+
+msgid "Book cover - black background"
+msgstr "Book cover - black background"
+
+msgid "System Actions (SimpleUI style)"
+msgstr "System Actions (SimpleUI style)"
+
+msgid "Borderless"
+msgstr "Borderless"
+
+msgid "Book Title"
+msgstr "Book Title"
+
+msgid "Minimal status bar in the library view.\nCustomizable - show only what you need: time, battery, etc."
+msgstr "Minimal status bar in the library view.\nCustomizable - show only what you need: time, battery, etc."
+
+msgid "Action: %1"
+msgstr "Action: %1"
+
+msgid "Fluent UI"
+msgstr "Fluent UI"
+
+msgid "Pages + Chapter Time + %"
+msgstr "Pages + Chapter Time + %"
+
+msgid "Action: None"
+msgstr "Action: None"
+
+msgid "Convert to Fixed Button"
+msgstr "Convert to Fixed Button"
+
+msgid "Choose which tabs appear in your navigation bar.\nYou can rearrange or adjust these anytime in Settings."
+msgstr "Choose which tabs appear in your navigation bar.\nYou can rearrange or adjust these anytime in Settings."
+
+msgid "?? Clear Search History"
+msgstr "?? Clear Search History"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Status Bar"
+msgstr "Status Bar"
+
+msgid "24-hour  (15:30)"
+msgstr "24-hour  (15:30)"
+
+msgid "Stats"
+msgstr "Stats"
+
+msgid "Show brightness slider"
+msgstr "Show brightness slider"
+
+msgid "An unobtrusive reader view with customizable top clock and bottom progress bar."
+msgstr "An unobtrusive reader view with customizable top clock and bottom progress bar."
+
+msgid "Authors"
+msgstr "Authors"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Warmth"
+msgstr "Warmth"
+
+msgid "Best (Mixed)"
+msgstr "Best (Mixed)"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Swipe to restart"
+msgstr "Swipe to restart"
+
+msgid "Show warmth slider"
+msgstr "Show warmth slider"
+
+msgid "Circle"
+msgstr "Circle"
+
+msgid "Add/Remove Buttons"
+msgstr "Add/Remove Buttons"
+
+msgid "Navbar Tabs"
+msgstr "Navbar Tabs"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Custom button"
+msgstr "Custom button"
+
+msgid "Favorite"
+msgstr "Favorite"
+
+msgid "Streak"
+msgstr "Streak"
+
+msgid "Exit?"
+msgstr "Exit?"
+
+msgid "Buttons"
+msgstr "Buttons"
+
+msgid "Settings & Updates"
+msgstr "Settings & Updates"
+
+msgid "Sync"
+msgstr "Sync"
+
+msgid "View"
+msgstr "View"
+
+msgid "Send with LocalSend"
+msgstr "Send with LocalSend"
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "Reader Progress"
+msgstr "Reader Progress"
+
+msgid "Enter Button Name"
+msgstr "Enter Button Name"
+
+msgid "Restart"
+msgstr "Restart"
+
+msgid "Categorized (KOReader native)"
+msgstr "Categorized (KOReader native)"
+
+msgid "History"
+msgstr "History"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Home Folder"
+msgstr "Home Folder"
+
+msgid "Keep existing settings"
+msgstr "Keep existing settings"
+
+msgid "‹ Discard"
+msgstr "‹ Discard"
+
+msgid "Swipe to exit"
+msgstr "Swipe to exit"
+
+msgid "Brightness"
+msgstr "Brightness"
+
+msgid "Material Design"
+msgstr "Material Design"
+
+msgid "Where to save the icon?"
+msgstr "Where to save the icon?"
+
+msgid "Authors & Series"
+msgstr "Authors & Series"
+
+msgid "Unknown Author"
+msgstr "Unknown Author"
+
+msgid "Export to SimpleUI"
+msgstr "Export to SimpleUI"
+
+msgid "To Be Read"
+msgstr "To Be Read"
+
+msgid "Which time format do you prefer?"
+msgstr "Which time format do you prefer?"
+
+msgid "All Sources (Legacy)"
+msgstr "All Sources (Legacy)"
+
+msgid "12-hour  (3:30 PM)"
+msgstr "12-hour  (3:30 PM)"
+
+msgid "? Save changes"
+msgstr "? Save changes"
+
+msgid "Icons"
+msgstr "Icons"
+
+msgid "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+msgstr "Are you sure you want to convert this custom button to a fixed button?\n\nIt will be moved from the custom buttons menu to the fixed buttons list."
+
+msgid "Navigation Bar"
+msgstr "Navigation Bar"
+
+msgid "Visible ? (tap to hide)"
+msgstr "Visible ? (tap to hide)"
+
+msgid "Icon size"
+msgstr "Icon size"
+
+msgid "Series"
+msgstr "Series"
+
+msgid "Swipe to start"
+msgstr "Swipe to start"
+
+msgid "Focus"
+msgstr "Focus"
+
+msgid "Icon: "
+msgstr "Icon: "
+
+msgid "%d new icons found!"
+msgstr "%d new icons found!"
+
+msgid "Internet connection error."
+msgstr "Internet connection error."
+
+msgid "E.g.: custom, default_ico, or new_folder_name"
+msgstr "E.g.: custom, default_ico, or new_folder_name"
+
+msgid "HTTP library not found."
+msgstr "HTTP library not found."
+
+msgid "Reboot device?"
+msgstr "Reboot device?"
+
+msgid "You're All Set"
+msgstr "You're All Set"
+
+msgid "Neo icon - black background"
+msgstr "Neo icon - black background"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Clean, minimal library with mosaic cover art and list views, reduced clutter, and a streamlined context menu."
+msgstr "Clean, minimal library with mosaic cover art and list views, reduced clutter, and a streamlined context menu."
+
+msgid "Add to collection"
+msgstr "Add to collection"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Delete this Favorite Button"
+msgstr "Delete this Favorite Button"
+
+msgid "Read status"
+msgstr "Read status"
+
+msgid "Time Format"
+msgstr "Time Format"
+
+msgid "Arrange buttons"
+msgstr "Arrange buttons"
+
+msgid "What should your device show when it goes to sleep?"
+msgstr "What should your device show when it goes to sleep?"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "(auto)"
+msgstr "(auto)"
+
+msgid "Are you sure you want to completely delete this built-in button?"
+msgstr "Are you sure you want to completely delete this built-in button?"
+
+msgid "Edit Built-in Buttons"
+msgstr "Edit Built-in Buttons"
+
+msgid "Button Rows"
+msgstr "Button Rows"
+
+msgid "Neo (Rounded Knob)"
+msgstr "Neo (Rounded Knob)"
+
+msgid "Add / Remove"
+msgstr "Add / Remove"
+
+msgid "Slider Style"
+msgstr "Slider Style"
+
+msgid "Change Icon"
+msgstr "Change Icon"
+
+msgid "Buttons Per Row"
+msgstr "Buttons Per Row"
+
+msgid "Appearance Options"
+msgstr "Appearance Options"
+
+msgid "Yes, Delete"
+msgstr "Yes, Delete"
+
+msgid "Show / Hide Buttons"
+msgstr "Show / Hide Buttons"
+
+msgid "Create New Favorite Menu"
+msgstr "Create New Favorite Menu"
+
+msgid "Notched Bar"
+msgstr "Notched Bar"
+
+msgid "Progress Bar"
+msgstr "Progress Bar"
+
+msgid "Buttons Per Row for Favorites"
+msgstr "Buttons Per Row for Favorites"
+
+msgid "Change Order (Drag & Drop)"
+msgstr "Change Order (Drag & Drop)"
+
+msgid "Square Notched"
+msgstr "Square Notched"
+
+msgid "Change Name"
+msgstr "Change Name"
+
+msgid "Reset All Names and Icons"
+msgstr "Reset All Names and Icons"
+
+msgid "Name: "
+msgstr "Name: "
+
+msgid "Reorder Buttons"
+msgstr "Reorder Buttons"
+
+msgid "No buttons added yet."
+msgstr "No buttons added yet."
+
+msgid "Move Up"
+msgstr "Move Up"
+
+msgid "Move Down"
+msgstr "Move Down"
+
+msgid "Outline"
+msgstr "Outline"
+
+msgid "Fader"
+msgstr "Fader"
+
+msgid "Dots"
+msgstr "Dots"
+
+msgid "Cyber Bar"
+msgstr "Cyber Bar"
+
+msgid "Retro Switch"
+msgstr "Retro Switch"
+
+msgid "Split Rail"
+msgstr "Split Rail"
+
+msgid "Stepped Bars"
+msgstr "Stepped Bars"
+
+msgid "Fluid Pill"
+msgstr "Fluid Pill"
+
+msgid "Battery Indicator"
+msgstr "Battery Indicator"
+
+msgid "Pearls"
+msgstr "Pearls"
+
+msgid "Piano Keys"
+msgstr "Piano Keys"
+
+msgid "Capture Menu Item (Neo)"
+msgstr "Capture Menu Item (Neo)"
+
+msgid "Navigate to any KOReader menu and LONG PRESS an item!"
+msgstr "Navigate to any KOReader menu and LONG PRESS an item!"
+
+msgid "Action captured successfully!"
+msgstr "Action captured successfully!"
+
+msgid "Capture cancelled."
+msgstr "Capture cancelled."
+
+msgid "Select from KOReader menu (Capture Mode)"
+msgstr "Select from KOReader menu (Capture Mode)"
+
+msgid "Could not find KOReader menu. Please open a book first."
+msgstr "Could not find KOReader menu. Please open a book first."
+
+msgid "Menu item not found: "
+msgstr "Menu item not found: "
+
+msgid "Menu: "
+msgstr "Menu: "
+
+msgid "?? Search Online"
+msgstr "?? Search Online"
+
+msgid "?? Filter by Name"
+msgstr "?? Filter by Name"
+
+msgid "?  Load More"
+msgstr "?  Load More"
+
+msgid "Choose Icon Source"
+msgstr "Choose Icon Source"
+
+msgid "?  Best Mix (Recommended)"
+msgstr "?  Best Mix (Recommended)"
+
+msgid "??  Material Symbols (Google)"
+msgstr "??  Material Symbols (Google)"
+
+msgid "??  Material Symbols Sharp"
+msgstr "??  Material Symbols Sharp"
+
+msgid "??  Material Design Icons"
+msgstr "??  Material Design Icons"
+
+msgid "??  Phosphor Icons"
+msgstr "??  Phosphor Icons"
+
+msgid "??  Tabler Icons"
+msgstr "??  Tabler Icons"
+
+msgid "??  Lucide Icons"
+msgstr "??  Lucide Icons"
+
+msgid "?  Heroicons"
+msgstr "?  Heroicons"
+
+msgid "??  Font Awesome Solid"
+msgstr "??  Font Awesome Solid"
+
+msgid "??  Fluent UI (Microsoft)"
+msgstr "??  Fluent UI (Microsoft)"
+
+msgid "??  Boxicons Solid"
+msgstr "??  Boxicons Solid"
+
+msgid "??  Dark / Solid Mix"
+msgstr "??  Dark / Solid Mix"
+
+msgid "??  All Sources"
+msgstr "??  All Sources"
+
+msgid "Search icons (English keyword)"
+msgstr "Search icons (English keyword)"
+
+msgid "Searching icons\226\128\166 Please wait."
+msgstr "Searching icons\226\128\166 Please wait."
+
+msgid "Connection error. Code: "
+msgstr "Connection error. Code: "
+
+msgid "No icons found for that query."
+msgstr "No icons found for that query."
+
+msgid "%d icons loaded"
+msgstr "%d icons loaded"
+
+msgid " \194\183 Tap \226\172\135 for more"
+msgstr " \194\183 Tap \226\172\135 for more"
+
+msgid "%d new icons downloaded!"
+msgstr "%d new icons downloaded!"
+
+msgid "Icons already cached."
+msgstr "Icons already cached."
+
+msgid "Search history cleared."
+msgstr "Search history cleared."
+
+msgid "Filter icons by name"
+msgstr "Filter icons by name"
+
+msgid "Type to filter\226\128\166"
+msgstr "Type to filter\226\128\166"
+
+msgid "Filter: "
+msgstr "Filter: "
+
+msgid "Filter: (none)"
+msgstr "Filter: (none)"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Save to folder (name):"
+msgstr "Save to folder (name):"
+
+msgid "E.g.: custom, my_icons"
+msgstr "E.g.: custom, my_icons"
+
+msgid "Built-in icons cannot be deleted."
+msgstr "Built-in icons cannot be deleted."
+
+msgid "Delete icon?"
+msgstr "Delete icon?"
+
+msgid "Icon deleted."
+msgstr "Icon deleted."
+
+msgid " · Tap ? for more"
+msgstr " · Tap ? for more"
+
+msgid "Navigate to your desired option and Long Press it!"
+msgstr "Navigate to your desired option and Long Press it!"
+
+msgid "Searching icons… Please wait."
+msgstr "Searching icons… Please wait."
+
+msgid "Type to filter…"
+msgstr "Type to filter…"
+
+msgid "Icon Manager"
+msgstr "Icon Manager"
+
+msgid "Favorite: "
+msgstr "Favorite: "
+
+msgid "Built-in: "
+msgstr "Built-in: "
+
+msgid "Icon applied!"
+msgstr "Icon applied!"
+
+msgid "Assign Icon To:"
+msgstr "Assign Icon To:"
+
+msgid "Custom: "
+msgstr "Custom: "
+
+msgid "No buttons available."
+msgstr "No buttons available."
+
+msgid "Unlocked"
+msgstr "Unlocked"
+
+msgid "Lock"
+msgstr "Lock"
+
+msgid "Locked"
+msgstr "Locked"
+
+msgid "Unlock"
+msgstr "Unlock"
+
+msgid "This item is locked."
+msgstr "This item is locked."
+
+msgid "Daha Fazla"
+msgstr "Daha Fazla"
+
+msgid "Search Online"
+msgstr "Search Online"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Page"
+msgstr "Page"
+
+msgid "Type: Switch Button"
+msgstr "Type: Switch Button"
+
+msgid "Type: Normal Button"
+msgstr "Type: Normal Button"
+
+msgid "OFF Icon: "
+msgstr "OFF Icon: "
+
+msgid "ON Icon: "
+msgstr "ON Icon: "
+
+msgid "Built-in icons cannot be modified."
+msgstr "Built-in icons cannot be modified."
+
+msgid "Delete folder and ALL icons inside?\n"
+msgstr "Delete folder and ALL icons inside?\n"
+
+msgid "Folder deleted."
+msgstr "Folder deleted."
+
+msgid "Icon saved."
+msgstr "Icon saved."
+
+msgid "Ex: my_icon_name"
+msgstr "Ex: my_icon_name"
+
+msgid "Icon Name (No extension):"
+msgstr "Icon Name (No extension):"
+
+msgid "Time Goal"
+msgstr "Time Goal"
+
+msgid "Time goal started: "
+msgstr "Time goal started: "
+
+msgid " min"
+msgstr " min"
+
+msgid "Time goal reached!\n\nDo you want to set a new goal?"
+msgstr "Time goal reached!\n\nDo you want to set a new goal?"
+
+msgid "Cancel Goal"
+msgstr "Cancel Goal"
+
+msgid "Change Goal"
+msgstr "Change Goal"
+
+msgid "You have an active time goal ("
+msgstr "You have an active time goal ("
+
+msgid " min remaining).\n\nDo you want to cancel it?"
+msgstr " min remaining).\n\nDo you want to cancel it?"
+
+msgid "Page Goal"
+msgstr "Page Goal"
+
+msgid "Goal set to chapter end: "
+msgstr "Goal set to chapter end: "
+
+msgid " pages"
+msgstr " pages"
+
+msgid "Page goal started: "
+msgstr "Page goal started: "
+
+msgid "Page goal reached!\n\nDo you want to set a new goal?"
+msgstr "Page goal reached!\n\nDo you want to set a new goal?"
+
+msgid "You have an active page goal ("
+msgstr "You have an active page goal ("
+
+msgid " pages remaining).\n\nDo you want to cancel it?"
+msgstr " pages remaining).\n\nDo you want to cancel it?"
+
+msgid "End of Chapter"
+msgstr "End of Chapter"
+
+msgid "Only available while reading a book"
+msgstr "Only available while reading a book"
+
+msgid "Reading Reminders"
+msgstr "Reading Reminders"
+
+msgid "Toast Position"
+msgstr "Toast Position"
+
+msgid "Top"
+msgstr "Top"
+
+msgid "Center"
+msgstr "Center"
+
+msgid "Bottom"
+msgstr "Bottom"
+
+msgid "Top Left"
+msgstr "Top Left"
+
+msgid "Top Right"
+msgstr "Top Right"
+
+msgid "Bottom Left"
+msgstr "Bottom Left"
+
+msgid "Bottom Right"
+msgstr "Bottom Right"
+
+msgid "Progress Reminders (Time)"
+msgstr "Progress Reminders (Time)"
+
+msgid " minutes"
+msgstr " minutes"
+
+msgid "Add Custom..."
+msgstr "Add Custom..."
+
+msgid "Add Custom Progress Time (minutes)"
+msgstr "Add Custom Progress Time (minutes)"
+
+msgid "Clear Custom"
+msgstr "Clear Custom"
+
+msgid "Progress Reminders (Pages)"
+msgstr "Progress Reminders (Pages)"
+
+msgid "Add Custom Progress Pages"
+msgstr "Add Custom Progress Pages"
+
+msgid "Time Reminders"
+msgstr "Time Reminders"
+
+msgid "Add Custom Time Reminder (minutes)"
+msgstr "Add Custom Time Reminder (minutes)"
+
+msgid "Page Reminders"
+msgstr "Page Reminders"
+
+msgid "Add Custom Page Reminder"
+msgstr "Add Custom Page Reminder"
+
+msgid "Read time: "
+msgstr "Read time: "
+
+msgid " min\nTime to goal: "
+msgstr " min\nTime to goal: "
+
+msgid "Time to goal: "
+msgstr "Time to goal: "
+
+msgid " pages\nPages to goal: "
+msgstr " pages\nPages to goal: "
+
+msgid "Read pages: "
+msgstr "Read pages: "
+
+msgid "Pages to goal: "
+msgstr "Pages to goal: "
+
+msgid "Could not determine chapter length"
+msgstr "Could not determine chapter length"
+
+msgid "Reading Time Goal (minutes)"
+msgstr "Reading Time Goal (minutes)"
+
+msgid "Reading Page Goal"
+msgstr "Reading Page Goal"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "No"
+msgstr "No"
+
+msgid "Show Min/Max Slider Buttons"
+msgstr "Show Min/Max Slider Buttons"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "System Language"
+msgstr "System Language"
+
+msgid "Focus Mode"
+msgstr "Focus Mode"
+
+msgid "Incognito Mode"
+msgstr "Incognito Mode"
+
+msgid "No supported screen found for Focus Mode."
+msgstr "No supported screen found for Focus Mode."
+
+msgid "Focus Mode module could not be loaded."
+msgstr "Focus Mode module could not be loaded."
+
+msgid "Focus Mode Enabled."
+msgstr "Focus Mode Enabled."
+
+msgid "Focus Mode Disabled."
+msgstr "Focus Mode Disabled."
+
+msgid "Incognito Mode Enabled."
+msgstr "Incognito Mode Enabled."
+
+msgid "Incognito Mode Disabled."
+msgstr "Incognito Mode Disabled."
+
+
+msgid "15 / 30 / 45 min"
+msgstr "15 / 30 / 45 min"
+
+msgid "4 (Extra Large)"
+msgstr "4 (Extra Large)"
+
+msgid "5 (Huge)"
+msgstr "5 (Huge)"
+
+msgid "A new version is available!"
+msgstr "A new version is available!"
+
+msgid "About"
+msgstr "About"
+
+msgid "Active · Tap"
+msgstr "Active · Tap"
+
+msgid "Add"
+msgstr "Add"
+
+msgid "Add Button or Widget"
+msgstr "Add Button or Widget"
+
+msgid "Add Icon to Slot"
+msgstr "Add Icon to Slot"
+
+msgid "All"
+msgstr "All"
+
+msgid "All Iconify Sources"
+msgstr "All Iconify Sources"
+
+msgid "All buttons are already on the panel."
+msgstr "All buttons are already on the panel."
+
+msgid "All buttons are already visible."
+msgstr "All buttons are already visible."
+
+msgid "Author"
+msgstr "Author"
+
+msgid "Automatic update check"
+msgstr "Automatic update check"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Backup & Transfer"
+msgstr "Backup & Transfer"
+
+msgid "Backup contains no valid settings."
+msgstr "Backup contains no valid settings."
+
+msgid "Backup exported successfully!"
+msgstr "Backup exported successfully!"
+
+msgid "Backup file not found."
+msgstr "Backup file not found."
+
+msgid "Backup imported successfully!"
+msgstr "Backup imported successfully!"
+
+msgid "Best Mix (Recommended)"
+msgstr "Best Mix (Recommended)"
+
+msgid "Built-in"
+msgstr "Built-in"
+
+msgid "Check for Updates"
+msgstr "Check for Updates"
+
+msgid "Checking for updates..."
+msgstr "Checking for updates..."
+
+msgid "Choose Icon Color / Contrast"
+msgstr "Choose Icon Color / Contrast"
+
+msgid "Classic Vertical Knob"
+msgstr "Classic Vertical Knob"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Could not check for updates:"
+msgstr "Could not check for updates:"
+
+msgid "Could not create backup folder."
+msgstr "Could not create backup folder."
+
+msgid "Currently Reading"
+msgstr "Currently Reading"
+
+msgid "Custom Layout "
+msgstr "Custom Layout "
+
+msgid "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+msgstr "Customizable quick settings panel with action buttons, smooth sliders, widgets and custom icons."
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Day (65% · Neutral)"
+msgstr "Day (65% · Neutral)"
+
+msgid "Delete Favorite Menu"
+msgstr "Delete Favorite Menu"
+
+msgid "Delete this favorite menu?"
+msgstr "Delete this favorite menu?"
+
+msgid "Dissolve group"
+msgstr "Dissolve group"
+
+msgid "Downloading and installing update..."
+msgstr "Downloading and installing update..."
+
+msgid "Dual (Separate Sliders)"
+msgstr "Dual (Separate Sliders)"
+
+msgid "Editing Profile: "
+msgstr "Editing Profile: "
+
+msgid "Empty"
+msgstr "Empty"
+
+msgid "Evening"
+msgstr "Evening"
+
+msgid "Evening (28% · Soft Warm)"
+msgstr "Evening (28% · Soft Warm)"
+
+msgid "Export Settings & Layouts"
+msgstr "Export Settings & Layouts"
+
+msgid "Export failed: "
+msgstr "Export failed: "
+
+msgid "Fluent Color (Color E-Ink)"
+msgstr "Fluent Color (Color E-Ink)"
+
+msgid "Fluent UI (Microsoft)"
+msgstr "Fluent UI (Microsoft)"
+
+msgid "Font Awesome Solid"
+msgstr "Font Awesome Solid"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "Hidden Buttons"
+msgstr "Hidden Buttons"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "HugeIcons"
+msgstr "HugeIcons"
+
+msgid "Icon pack: %1"
+msgstr "Icon pack: %1"
+
+msgid "Icon saved to Iconify folder."
+msgstr "Icon saved to Iconify folder."
+
+msgid "Iconify: Choose Icon Source"
+msgstr "Iconify: Choose Icon Source"
+
+msgid "Import"
+msgstr "Import"
+
+msgid "Import Settings & Layouts"
+msgstr "Import Settings & Layouts"
+
+msgid "Import failed: "
+msgstr "Import failed: "
+
+msgid "Import this backup and replace current layouts and settings?"
+msgstr "Import this backup and replace current layouts and settings?"
+
+msgid "In Book"
+msgstr "In Book"
+
+msgid "In Main Menu"
+msgstr "In Main Menu"
+
+msgid "Invalid backup file."
+msgstr "Invalid backup file."
+
+msgid "Last Highlight"
+msgstr "Last Highlight"
+
+msgid "Layout Edit Mode (Hold Settings button)"
+msgstr "Layout Edit Mode (Hold Settings button)"
+
+msgid "Light / Warmth Mode"
+msgstr "Light / Warmth Mode"
+
+msgid "Load More"
+msgstr "Load More"
+
+msgid "Lucide Icons (Clean Line)"
+msgstr "Lucide Icons (Clean Line)"
+
+msgid "Material Design Icons"
+msgstr "Material Design Icons"
+
+msgid "Material Symbols (Google)"
+msgstr "Material Symbols (Google)"
+
+msgid "Max 6 buttons per group"
+msgstr "Max 6 buttons per group"
+
+msgid "Minimal Bar"
+msgstr "Minimal Bar"
+
+msgid "New group"
+msgstr "New group"
+
+msgid "Night (8% · Warm)"
+msgstr "Night (8% · Warm)"
+
+msgid "No backups found in settings/neo_quicksetting_backups"
+msgstr "No backups found in settings/neo_quicksetting_backups"
+
+msgid "No book"
+msgstr "No book"
+
+msgid "No highlights yet"
+msgstr "No highlights yet"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Now Reading"
+msgstr "Now Reading"
+
+msgid "Off (0%)"
+msgstr "Off (0%)"
+
+msgid "Panel theme: %1"
+msgstr "Panel theme: %1"
+
+msgid "Phosphor Icons"
+msgstr "Phosphor Icons"
+
+msgid "Please assign an action to this button first."
+msgstr "Please assign an action to this button first."
+
+msgid "Quick Light Presets"
+msgstr "Quick Light Presets"
+
+msgid "Reading timer finished!"
+msgstr "Reading timer finished!"
+
+msgid "Recent"
+msgstr "Recent"
+
+msgid "Recent Books"
+msgstr "Recent Books"
+
+msgid "Remix Icon"
+msgstr "Remix Icon"
+
+msgid "Remove from group"
+msgstr "Remove from group"
+
+msgid "Save Layout"
+msgstr "Save Layout"
+
+msgid "Save to Current Theme (Order & Icons)"
+msgstr "Save to Current Theme (Order & Icons)"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Search Iconify (English keyword)"
+msgstr "Search Iconify (English keyword)"
+
+msgid "Segmented Vertical"
+msgstr "Segmented Vertical"
+
+msgid "Select Buttons Inside"
+msgstr "Select Buttons Inside"
+
+msgid "Select an item first to remove it."
+msgstr "Select an item first to remove it."
+
+msgid "Show Min/Max Buttons"
+msgstr "Show Min/Max Buttons"
+
+msgid "Show shortcut next to clock"
+msgstr "Show shortcut next to clock"
+
+msgid "Single (Switchable)"
+msgstr "Single (Switchable)"
+
+msgid "Slider Layout"
+msgstr "Slider Layout"
+
+msgid "Slider Orientation"
+msgstr "Slider Orientation"
+
+msgid "Slider View"
+msgstr "Slider View"
+
+msgid "Solar Icons"
+msgstr "Solar Icons"
+
+msgid "Spacious"
+msgstr "Spacious"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Tabler Icons (Modern Line)"
+msgstr "Tabler Icons (Modern Line)"
+
+msgid "Tall"
+msgstr "Tall"
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Ungroup"
+msgstr "Ungroup"
+
+msgid "Update Now"
+msgstr "Update Now"
+
+msgid "Update failed:"
+msgstr "Update failed:"
+
+msgid "Updates & About"
+msgstr "Updates & About"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Vertical Slider Style"
+msgstr "Vertical Slider Style"
+
+msgid "Vertical in Grid (1x3)"
+msgstr "Vertical in Grid (1x3)"
+
+msgid "Visible in Quick Settings"
+msgstr "Visible in Quick Settings"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "d"
+msgstr "d"
+
+msgid "iOS Capsule"
+msgstr "iOS Capsule"
+
+msgid "is up to date!"
+msgstr "is up to date!"
+
+msgid "min"
+msgstr "min"
+
+msgid "pg"
+msgstr "pg"
+
+msgid "pg left"
+msgstr "pg left"
+
+msgid "updated successfully!\nRestart KOReader now to apply the new version?"
+msgstr "updated successfully!\nRestart KOReader now to apply the new version?"
+
+msgid "← Discard"
+msgstr "← Discard"
+
+msgid "✓ Save changes"
+msgstr "✓ Save changes"
+
+msgid "Show shortcut button"
+msgstr "Show shortcut button"
+
+msgid "Delete this custom layout?"
+msgstr "Delete this custom layout?"
+
+msgid "Delete this style?"
+msgstr "Delete this style?"
+
+msgid "Favorite Style"
+msgstr "Favorite Style"
+
+msgid "Name Custom Layout"
+msgstr "Name Custom Layout"
+
+msgid "Single (Switch & Light Presets)"
+msgstr "Single (Switch & Light Presets)"
+
+msgid "Vertical in Grid"
+msgstr "Vertical in Grid"
+
+msgid "All built-in styles restored."
+msgstr "All built-in styles restored."
+
+msgid "Auto Day/Night Light"
+msgstr "Auto Day/Night Light"
+
+msgid "Auto Light Hours"
+msgstr "Auto Light Hours"
+
+msgid "Day starts at "
+msgstr "Day starts at "
+
+msgid "Delete this light preset?"
+msgstr "Delete this light preset?"
+
+msgid "Deleted icons restored."
+msgstr "Deleted icons restored."
+
+msgid "Last 7 Days"
+msgstr "Last 7 Days"
+
+msgid "Maximum 6 custom light presets reached."
+msgstr "Maximum 6 custom light presets reached."
+
+msgid "My Preset"
+msgstr "My Preset"
+
+msgid "Neo Quick Settings: Open Edit Mode"
+msgstr "Neo Quick Settings: Open Edit Mode"
+
+msgid "Neo Quick Settings: Open Light Presets"
+msgstr "Neo Quick Settings: Open Light Presets"
+
+msgid "Night starts at "
+msgstr "Night starts at "
+
+msgid "Restore Deleted Icons"
+msgstr "Restore Deleted Icons"
+
+msgid "Restore Hidden Styles"
+msgstr "Restore Hidden Styles"
+
+msgid "Save Current"
+msgstr "Save Current"
+
+msgid "Save Light Preset"
+msgstr "Save Light Preset"
+
+msgid "Alert Interval (minutes)"
+msgstr "Alert Interval (minutes)"
+
+msgid "Count Up"
+msgstr "Count Up"
+
+msgid "Countdown"
+msgstr "Countdown"
+
+msgid "Countdown Duration (minutes)"
+msgstr "Countdown Duration (minutes)"
+
+msgid "Enter Duration Manually (min)"
+msgstr "Enter Duration Manually (min)"
+
+msgid "Enter Interval Manually (min)"
+msgstr "Enter Interval Manually (min)"
+
+msgid "Enter a value between 1 and 600 minutes."
+msgstr "Enter a value between 1 and 600 minutes."
+
+msgid "Every 15 min"
+msgstr "Every 15 min"
+
+msgid "Every 30 min"
+msgstr "Every 30 min"
+
+msgid "Every Hour (60 min)"
+msgstr "Every Hour (60 min)"
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Open"
+msgstr "Open"
+
+msgid "Open a book"
+msgstr "Open a book"
+
+msgid "Open this book?"
+msgstr "Open this book?"
+
+msgid "Reading Timer Settings"
+msgstr "Reading Timer Settings"
+
+msgid "Reading time: "
+msgstr "Reading time: "
+
+msgid "Timer only runs while reading a book."
+msgstr "Timer only runs while reading a book."
+
+msgid "Turn Timer Off"
+msgstr "Turn Timer Off"
+
+msgid "Turn Timer On"
+msgstr "Turn Timer On"
+
+msgid "Advanced Settings"
+msgstr "Advanced Settings"
+
+msgid "At least 2 orientations must remain enabled."
+msgstr "At least 2 orientations must remain enabled."
+
+msgid "Down (Inverted Portrait)"
+msgstr "Down (Inverted Portrait)"
+
+msgid "Left (Inverted Landscape)"
+msgstr "Left (Inverted Landscape)"
+
+msgid "Right (Landscape)"
+msgstr "Right (Landscape)"
+
+msgid "Screen Orientation"
+msgstr "Screen Orientation"
+
+msgid "Up (Portrait)"
+msgstr "Up (Portrait)"
+
+msgid "Selected icons deleted."
+msgstr "Selected icons deleted."
+
+msgid "Selected icons will be deleted. Do you want to continue?"
+msgstr "Selected icons will be deleted. Do you want to continue?"
