@@ -37,7 +37,7 @@
 
 | Version | Author | Compatibility | Languages | License |
 | :---: | :---: | :---: | :---: | :---: |
-| **`v1.30`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (Kobo, Kindle, PocketBook, Android &amp; more) | 13 (`en` `tr` `de` `fr` `es` `it` `pt_BR` `ru` `ar` `ja` `ko` `hi` `zh_CN`) | AGPLv3 |
+| **`v2.00`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (Kobo, Kindle, PocketBook, Android &amp; more) | 13 (`en` `tr` `de` `fr` `es` `it` `pt_BR` `ru` `ar` `ja` `ko` `hi` `zh_CN`) | AGPLv3 |
 
 > [!WARNING]
 > **Work in Progress / Active Development:** Neo Quick Settings is still actively being developed and expanded. Because KOReader runs across many different e-reader models, resolutions, and setups, you may occasionally encounter bugs or layout quirks. **Please do not hesitate to report any bugs, crashes, or unexpected behavior** on [GitHub Issues](https://github.com/yanllsama/Neo-QuickSettings-for-KOReader/issues) — every report helps make the plugin better for everyone!
